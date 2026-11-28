@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T02:28:39.292Z",
+  "updatedAt": "2026-11-28T18:45:25.444Z",
   "note": "Cache de descoberta (repos/queries). Postgres/Redis = futuro se volume exigir.",
   "queries": {
     "code-skill-md-skills-path": {
@@ -32,7 +32,7 @@
   "repos": {
     "addyosmani/agent-skills": {
       "firstSeenAt": "2026-11-12T18:46:12.854Z",
-      "lastCheckedAt": "2026-11-28T02:28:31.448Z",
+      "lastCheckedAt": "2026-11-28T18:45:19.102Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -567,7 +567,7 @@
     },
     "aaron-he-zhu/aaron-marketing-skills": {
       "firstSeenAt": "2026-11-13T18:28:46.044Z",
-      "lastCheckedAt": "2026-11-28T02:28:30.609Z",
+      "lastCheckedAt": "2026-11-28T18:45:19.102Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -950,14 +950,14 @@
     },
     "917dhj/deeppapernote": {
       "firstSeenAt": "2026-11-14T16:55:13.999Z",
-      "lastCheckedAt": "2026-11-21T17:55:15.281Z",
+      "lastCheckedAt": "2026-11-28T18:45:19.101Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 1420,
-      "pushedAt": "2026-11-19T10:27:35Z"
+      "stars": 1460,
+      "pushedAt": "2026-11-28T10:34:44Z"
     },
     "acciowork/agent-skills": {
       "firstSeenAt": "2026-11-14T16:55:14.797Z",
@@ -972,29 +972,29 @@
     },
     "adithya-s-k/manim_skill": {
       "firstSeenAt": "2026-11-14T16:55:15.604Z",
-      "lastCheckedAt": "2026-11-21T17:55:16.113Z",
+      "lastCheckedAt": "2026-11-28T18:45:19.928Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 1351,
+      "stars": 1378,
       "pushedAt": "2026-01-23T16:30:42Z"
     },
     "aedev-tools/adobe-agent-skills": {
       "firstSeenAt": "2026-11-14T16:55:16.460Z",
-      "lastCheckedAt": "2026-11-21T17:55:16.920Z",
+      "lastCheckedAt": "2026-11-28T18:45:20.832Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "skillsPathOk": true,
-      "stars": 118,
+      "stars": 120,
       "pushedAt": "2026-03-02T10:04:41Z"
     },
     "aerovato/container": {
       "firstSeenAt": "2026-11-14T16:55:17.267Z",
-      "lastCheckedAt": "2026-11-21T17:55:17.764Z",
+      "lastCheckedAt": "2026-11-28T18:45:21.654Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -1060,14 +1060,14 @@
     },
     "aidevgtm/gtm-cofounder": {
       "firstSeenAt": "2026-11-14T16:55:22.384Z",
-      "lastCheckedAt": "2026-11-21T17:55:18.662Z",
+      "lastCheckedAt": "2026-11-28T18:45:22.513Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
       "stars": 344,
-      "pushedAt": "2026-11-16T15:59:57Z"
+      "pushedAt": "2026-11-23T18:24:24Z"
     },
     "aipexstudio/aipex": {
       "firstSeenAt": "2026-11-14T16:55:23.220Z",
@@ -1115,18 +1115,18 @@
     },
     "alexyc9381/court-skill": {
       "firstSeenAt": "2026-11-14T16:55:26.429Z",
-      "lastCheckedAt": "2026-11-21T17:55:19.454Z",
+      "lastCheckedAt": "2026-11-28T18:45:23.358Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 424,
+      "stars": 464,
       "pushedAt": "2026-10-04T00:49:54Z"
     },
     "algorand-devrel/algorand-agent-skills": {
       "firstSeenAt": "2026-11-14T16:55:27.274Z",
-      "lastCheckedAt": "2026-11-21T17:55:20.711Z",
+      "lastCheckedAt": "2026-11-28T18:45:24.635Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -1137,14 +1137,14 @@
     },
     "alibaba/skill-up": {
       "firstSeenAt": "2026-11-14T16:55:28.173Z",
-      "lastCheckedAt": "2026-11-21T17:55:21.548Z",
+      "lastCheckedAt": "2026-11-28T18:45:25.436Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "skillsPathOk": true,
-      "stars": 1509,
-      "pushedAt": "2026-11-20T02:05:34Z"
+      "stars": 1531,
+      "pushedAt": "2026-11-27T08:26:33Z"
     },
     "a554b554/reactant": {
       "firstSeenAt": "2026-11-15T17:38:08.180Z",

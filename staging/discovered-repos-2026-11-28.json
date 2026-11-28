@@ -2,144 +2,126 @@
   "date": "2026-11-28",
   "newDynamic": [
     {
-      "id": "discovered-abpaul-phxstack",
+      "id": "discovered-917dhj-deeppapernote",
       "type": "github-repo-skills",
-      "repo": "abpaul/phxstack",
+      "repo": "917dhj/deeppapernote",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-11-28"
     },
     {
-      "id": "discovered-aiscientists-dev-flowtrace",
+      "id": "discovered-adithya-s-k-manim_skill",
       "type": "github-repo-skills",
-      "repo": "aiscientists-dev/flowtrace",
+      "repo": "adithya-s-k/manim_skill",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-11-28"
     },
     {
-      "id": "discovered-ajnart-self-host",
+      "id": "discovered-aedev-tools-adobe-agent-skills",
       "type": "github-repo-skills",
-      "repo": "ajnart/self-host",
+      "repo": "aedev-tools/adobe-agent-skills",
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
       "discoveredAt": "2026-11-28"
     },
     {
-      "id": "discovered-ancoleman-ai-design-components",
+      "id": "discovered-aerovato-container",
       "type": "github-repo-skills",
-      "repo": "ancoleman/ai-design-components",
+      "repo": "aerovato/container",
+      "path": "skills",
+      "defaultLicense": "BSD-3-Clause",
+      "enabled": true,
+      "discoveredAt": "2026-11-28"
+    },
+    {
+      "id": "discovered-aidevgtm-gtm-cofounder",
+      "type": "github-repo-skills",
+      "repo": "aidevgtm/gtm-cofounder",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-11-28"
     },
     {
-      "id": "discovered-andyhuo520-vibe-knowledge",
+      "id": "discovered-alexyc9381-court-skill",
       "type": "github-repo-skills",
-      "repo": "andyhuo520/vibe-knowledge",
+      "repo": "alexyc9381/court-skill",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-11-28"
     },
     {
-      "id": "discovered-anombyte93-prd-taskmaster",
+      "id": "discovered-algorand-devrel-algorand-agent-skills",
       "type": "github-repo-skills",
-      "repo": "anombyte93/prd-taskmaster",
+      "repo": "algorand-devrel/algorand-agent-skills",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-11-28"
     },
     {
-      "id": "discovered-antvis-ava",
+      "id": "discovered-alibaba-skill-up",
       "type": "github-repo-skills",
-      "repo": "antvis/ava",
+      "repo": "alibaba/skill-up",
       "path": "skills",
-      "defaultLicense": "MIT",
-      "enabled": true,
-      "discoveredAt": "2026-11-28"
-    },
-    {
-      "id": "discovered-anysiteio-agent-skills",
-      "type": "github-repo-skills",
-      "repo": "anysiteio/agent-skills",
-      "path": "skills",
-      "defaultLicense": "MIT",
+      "defaultLicense": "Apache-2.0",
       "enabled": true,
       "discoveredAt": "2026-11-28"
     }
   ],
   "inspected": [
     {
-      "repo": "2016judea/brick-mortar-skills",
-      "skillsPathOk": true,
-      "license": null,
-      "stars": 0
-    },
-    {
-      "repo": "abpaul/phxstack",
+      "repo": "917dhj/deeppapernote",
       "skillsPathOk": true,
       "license": "MIT",
-      "stars": 0
+      "stars": 1460
     },
     {
-      "repo": "aiscientists-dev/flowtrace",
+      "repo": "adithya-s-k/manim_skill",
       "skillsPathOk": true,
       "license": "MIT",
-      "stars": 484
+      "stars": 1378
     },
     {
-      "repo": "ajnart/self-host",
+      "repo": "aedev-tools/adobe-agent-skills",
       "skillsPathOk": true,
       "license": "Apache-2.0",
-      "stars": 1606
+      "stars": 120
     },
     {
-      "repo": "alencarljfrj/ui-skills",
+      "repo": "aerovato/container",
       "skillsPathOk": true,
-      "license": null,
-      "stars": 1
+      "license": "BSD-3-Clause",
+      "stars": 392
     },
     {
-      "repo": "alexjustesen/obdb-skills",
-      "skillsPathOk": true,
-      "license": null,
-      "stars": 0
-    },
-    {
-      "repo": "ancoleman/ai-design-components",
+      "repo": "aidevgtm/gtm-cofounder",
       "skillsPathOk": true,
       "license": "MIT",
-      "stars": 534
+      "stars": 344
     },
     {
-      "repo": "andyhuo520/vibe-knowledge",
+      "repo": "alexyc9381/court-skill",
       "skillsPathOk": true,
       "license": "MIT",
-      "stars": 850
+      "stars": 464
     },
     {
-      "repo": "anombyte93/prd-taskmaster",
+      "repo": "algorand-devrel/algorand-agent-skills",
       "skillsPathOk": true,
       "license": "MIT",
-      "stars": 613
+      "stars": 34
     },
     {
-      "repo": "antvis/ava",
+      "repo": "alibaba/skill-up",
       "skillsPathOk": true,
-      "license": "MIT",
-      "stars": 1676
-    },
-    {
-      "repo": "anysiteio/agent-skills",
-      "skillsPathOk": true,
-      "license": "MIT",
-      "stars": 20
+      "license": "Apache-2.0",
+      "stars": 1531
     }
   ],
   "skipped": [
@@ -164,16 +146,16 @@
       "reason": "status=rejected"
     },
     {
+      "repo": "2016judea/brick-mortar-skills",
+      "reason": "status=rejected"
+    },
+    {
       "repo": "24601/surreal-skills",
       "reason": "recheck em 7d"
     },
     {
       "repo": "24kchengye/human-skill-tree",
       "reason": "status=rejected"
-    },
-    {
-      "repo": "917dhj/deeppapernote",
-      "reason": "recheck em 7d"
     },
     {
       "repo": "a554b554/reactant",
@@ -194,6 +176,10 @@
     {
       "repo": "abdulhayykhan/aegis",
       "reason": "status=rejected"
+    },
+    {
+      "repo": "abpaul/phxstack",
+      "reason": "recheck em 7d"
     },
     {
       "repo": "acciowork/agent-skills",
@@ -224,15 +210,7 @@
       "reason": "status=rejected"
     },
     {
-      "repo": "adithya-s-k/manim_skill",
-      "reason": "recheck em 7d"
-    },
-    {
       "repo": "adrianco/retort",
-      "reason": "recheck em 7d"
-    },
-    {
-      "repo": "aedev-tools/adobe-agent-skills",
       "reason": "recheck em 7d"
     },
     {
@@ -241,10 +219,6 @@
     },
     {
       "repo": "aerospike/agent-skills",
-      "reason": "recheck em 7d"
-    },
-    {
-      "repo": "aerovato/container",
       "reason": "recheck em 7d"
     },
     {
@@ -332,10 +306,6 @@
       "reason": "status=rejected"
     },
     {
-      "repo": "aidevgtm/gtm-cofounder",
-      "reason": "recheck em 7d"
-    },
-    {
       "repo": "aipexstudio/aipex",
       "reason": "status=rejected"
     },
@@ -348,11 +318,19 @@
       "reason": "status=rejected"
     },
     {
+      "repo": "aiscientists-dev/flowtrace",
+      "reason": "recheck em 7d"
+    },
+    {
       "repo": "aiskillstore/marketplace",
       "reason": "status=rejected"
     },
     {
       "repo": "aiworkskills/wechat-article-skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "ajnart/self-host",
       "reason": "recheck em 7d"
     },
     {
@@ -428,6 +406,10 @@
       "reason": "status=rejected"
     },
     {
+      "repo": "alencarljfrj/ui-skills",
+      "reason": "status=rejected"
+    },
+    {
       "repo": "alephaitech/workbuddyguide",
       "reason": "status=rejected"
     },
@@ -444,103 +426,18 @@
       "reason": "status=rejected"
     },
     {
-      "repo": "alexyc9381/court-skill",
-      "reason": "recheck em 7d"
+      "repo": "alexjustesen/obdb-skills",
+      "reason": "status=rejected"
     },
     {
       "repo": "algoderiv/agent-skills",
       "reason": "status=rejected"
     },
     {
-      "repo": "algorand-devrel/algorand-agent-skills",
-      "reason": "recheck em 7d"
-    },
-    {
       "repo": "alibaba/open-code-review",
       "reason": "recheck em 7d"
-    },
-    {
-      "repo": "alibaba/skill-up",
-      "reason": "recheck em 7d"
-    },
-    {
-      "repo": "alibaba/zvec",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "alirezarezvani/claude-code-skill-factory",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "alirezarezvani/claude-skills",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "altrupets/monorepo",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "amanning3390/deepswarm",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "amelnagdy/delegate-skills",
-      "reason": "recheck em 7d"
-    },
-    {
-      "repo": "amontlabs/lcu",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "amstaff666/figma-pilot",
-      "reason": "recheck em 7d"
-    },
-    {
-      "repo": "anbeime/skill",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "andrefetch/postal",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "ankaboot-source/supabase-selfhost-ops",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "answerzhao/agent-skills",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "antfu/skills",
-      "reason": "recheck em 7d"
-    },
-    {
-      "repo": "anthropics/skills",
-      "reason": "já na policy allowlist"
-    },
-    {
-      "repo": "antonbabenko/terraform-skill",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "antvis/l7",
-      "reason": "recheck em 7d"
     }
   ],
-  "rejected": [
-    {
-      "repo": "2016judea/brick-mortar-skills",
-      "reason": "licença SPDX fora da allowlist / ausente"
-    },
-    {
-      "repo": "alencarljfrj/ui-skills",
-      "reason": "licença SPDX fora da allowlist / ausente"
-    },
-    {
-      "repo": "alexjustesen/obdb-skills",
-      "reason": "licença SPDX fora da allowlist / ausente"
-    }
-  ],
+  "rejected": [],
   "note": "Descoberta GitHub-only. Google/SERP = fora. Banco grande = futuro."
 }

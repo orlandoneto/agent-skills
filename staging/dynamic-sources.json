@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T02:28:39.292Z",
+  "updatedAt": "2026-11-28T18:45:25.444Z",
   "policyVersion": 1,
   "note": "Fontes descobertas automaticamente. Crawl mescla com policy.sourcesAllowlist. Postgres = futuro.",
   "sources": [
@@ -37,7 +37,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-21"
+      "discoveredAt": "2026-11-28"
     },
     {
       "id": "discovered-a554b554-reactant",
@@ -73,7 +73,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-21"
+      "discoveredAt": "2026-11-28"
     },
     {
       "id": "discovered-adrianco-retort",
@@ -91,7 +91,7 @@
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
-      "discoveredAt": "2026-11-21"
+      "discoveredAt": "2026-11-28"
     },
     {
       "id": "discovered-aerospike-agent-skills",
@@ -109,7 +109,7 @@
       "path": "skills",
       "defaultLicense": "BSD-3-Clause",
       "enabled": true,
-      "discoveredAt": "2026-11-21"
+      "discoveredAt": "2026-11-28"
     },
     {
       "id": "discovered-aetheria-labs1-storefront-skills",
@@ -208,7 +208,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-21"
+      "discoveredAt": "2026-11-28"
     },
     {
       "id": "discovered-aiscientists-dev-flowtrace",
@@ -262,7 +262,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-21"
+      "discoveredAt": "2026-11-28"
     },
     {
       "id": "discovered-algorand-devrel-algorand-agent-skills",
@@ -271,7 +271,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-21"
+      "discoveredAt": "2026-11-28"
     },
     {
       "id": "discovered-alibaba-open-code-review",
@@ -289,7 +289,7 @@
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
-      "discoveredAt": "2026-11-21"
+      "discoveredAt": "2026-11-28"
     },
     {
       "id": "discovered-amelnagdy-delegate-skills",
