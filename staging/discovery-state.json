@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T18:45:25.444Z",
+  "updatedAt": "2026-11-29T01:01:48.099Z",
   "note": "Cache de descoberta (repos/queries). Postgres/Redis = futuro se volume exigir.",
   "queries": {
     "code-skill-md-skills-path": {
@@ -32,7 +32,7 @@
   "repos": {
     "addyosmani/agent-skills": {
       "firstSeenAt": "2026-11-12T18:46:12.854Z",
-      "lastCheckedAt": "2026-11-28T18:45:19.102Z",
+      "lastCheckedAt": "2026-11-29T01:01:45.651Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -195,7 +195,7 @@
     },
     "anthropics/skills": {
       "firstSeenAt": "2026-11-12T18:46:29.019Z",
-      "lastCheckedAt": "2026-11-28T02:28:37.578Z",
+      "lastCheckedAt": "2026-11-29T01:01:45.651Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -314,13 +314,13 @@
     },
     "callstackincubator/agent-skills": {
       "firstSeenAt": "2026-11-12T18:46:39.394Z",
-      "lastCheckedAt": "2026-11-19T19:26:35.993Z",
+      "lastCheckedAt": "2026-11-29T01:01:48.095Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 1714,
+      "stars": 1723,
       "pushedAt": "2026-10-08T19:06:40Z"
     },
     "0x0funky/agent-sprite-forge": {
@@ -567,7 +567,7 @@
     },
     "aaron-he-zhu/aaron-marketing-skills": {
       "firstSeenAt": "2026-11-13T18:28:46.044Z",
-      "lastCheckedAt": "2026-11-28T18:45:19.102Z",
+      "lastCheckedAt": "2026-11-29T01:01:45.651Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -719,14 +719,14 @@
     },
     "ark0n/codeman": {
       "firstSeenAt": "2026-11-13T18:28:58.463Z",
-      "lastCheckedAt": "2026-11-20T19:01:29.626Z",
+      "lastCheckedAt": "2026-11-29T01:01:46.486Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 844,
-      "pushedAt": "2026-11-20T03:50:08Z"
+      "stars": 853,
+      "pushedAt": "2026-11-27T17:16:01Z"
     },
     "24kchengye/human-skill-tree": {
       "firstSeenAt": "2026-11-14T00:39:29.408Z",
@@ -939,13 +939,13 @@
     },
     "aronhy/tiktok-agent-skills": {
       "firstSeenAt": "2026-11-14T00:39:45.487Z",
-      "lastCheckedAt": "2026-11-21T01:04:14.054Z",
+      "lastCheckedAt": "2026-11-29T01:01:47.308Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 190,
+      "stars": 197,
       "pushedAt": "2026-08-03T17:42:29Z"
     },
     "917dhj/deeppapernote": {

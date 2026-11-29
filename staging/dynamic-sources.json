@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T18:45:25.444Z",
+  "updatedAt": "2026-11-29T01:01:48.099Z",
   "policyVersion": 1,
   "note": "Fontes descobertas automaticamente. Crawl mescla com policy.sourcesAllowlist. Postgres = futuro.",
   "sources": [
@@ -406,7 +406,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-20"
+      "discoveredAt": "2026-11-29"
     },
     {
       "id": "discovered-aronhy-tiktok-agent-skills",
@@ -415,7 +415,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-21"
+      "discoveredAt": "2026-11-29"
     },
     {
       "id": "discovered-arpitg1304-robotics-agent-skills",
@@ -496,7 +496,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-19"
+      "discoveredAt": "2026-11-29"
     },
     {
       "id": "discovered-comeonoliver-skillshub",
