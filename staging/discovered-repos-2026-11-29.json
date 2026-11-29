@@ -2,27 +2,72 @@
   "date": "2026-11-29",
   "newDynamic": [
     {
-      "id": "discovered-ark0n-codeman",
+      "id": "discovered-a554b554-reactant",
       "type": "github-repo-skills",
-      "repo": "ark0n/codeman",
+      "repo": "a554b554/reactant",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-11-29"
     },
     {
-      "id": "discovered-aronhy-tiktok-agent-skills",
+      "id": "discovered-arch3rpro-1panel-appstore",
       "type": "github-repo-skills",
-      "repo": "aronhy/tiktok-agent-skills",
+      "repo": "arch3rpro/1panel-appstore",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-11-29"
     },
     {
-      "id": "discovered-callstackincubator-agent-skills",
+      "id": "discovered-bintzgavin-helios",
       "type": "github-repo-skills",
-      "repo": "callstackincubator/agent-skills",
+      "repo": "bintzgavin/helios",
+      "path": "skills",
+      "defaultLicense": "Apache-2.0",
+      "enabled": true,
+      "discoveredAt": "2026-11-29"
+    },
+    {
+      "id": "discovered-borenchan-sdkmate",
+      "type": "github-repo-skills",
+      "repo": "borenchan/sdkmate",
+      "path": "skills",
+      "defaultLicense": "Apache-2.0",
+      "enabled": true,
+      "discoveredAt": "2026-11-29"
+    },
+    {
+      "id": "discovered-danielsuo117-velocitai",
+      "type": "github-repo-skills",
+      "repo": "danielsuo117/velocitai",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-11-29"
+    },
+    {
+      "id": "discovered-godothub-godot-minigame",
+      "type": "github-repo-skills",
+      "repo": "godothub/godot-minigame",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-11-29"
+    },
+    {
+      "id": "discovered-hardhackerlabs-podwise-cli",
+      "type": "github-repo-skills",
+      "repo": "hardhackerlabs/podwise-cli",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-11-29"
+    },
+    {
+      "id": "discovered-plurigrid-asi",
+      "type": "github-repo-skills",
+      "repo": "plurigrid/asi",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
@@ -31,22 +76,52 @@
   ],
   "inspected": [
     {
-      "repo": "ark0n/codeman",
+      "repo": "a554b554/reactant",
       "skillsPathOk": true,
       "license": "MIT",
-      "stars": 853
+      "stars": 54
     },
     {
-      "repo": "aronhy/tiktok-agent-skills",
+      "repo": "arch3rpro/1panel-appstore",
       "skillsPathOk": true,
       "license": "MIT",
-      "stars": 197
+      "stars": 239
     },
     {
-      "repo": "callstackincubator/agent-skills",
+      "repo": "bintzgavin/helios",
+      "skillsPathOk": true,
+      "license": "Apache-2.0",
+      "stars": 136
+    },
+    {
+      "repo": "borenchan/sdkmate",
+      "skillsPathOk": true,
+      "license": "Apache-2.0",
+      "stars": 186
+    },
+    {
+      "repo": "danielsuo117/velocitai",
       "skillsPathOk": true,
       "license": "MIT",
-      "stars": 1723
+      "stars": 159
+    },
+    {
+      "repo": "godothub/godot-minigame",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 227
+    },
+    {
+      "repo": "hardhackerlabs/podwise-cli",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 421
+    },
+    {
+      "repo": "plurigrid/asi",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 72
     }
   ],
   "skipped": [
@@ -84,10 +159,6 @@
     },
     {
       "repo": "917dhj/deeppapernote",
-      "reason": "recheck em 7d"
-    },
-    {
-      "repo": "a554b554/reactant",
       "reason": "recheck em 7d"
     },
     {
@@ -495,10 +566,6 @@
       "reason": "status=rejected"
     },
     {
-      "repo": "arch3rpro/1panel-appstore",
-      "reason": "recheck em 7d"
-    },
-    {
       "repo": "archibate/dotfiles-opencode",
       "reason": "status=rejected"
     },
@@ -509,6 +576,14 @@
     {
       "repo": "arjun988/blender-skills",
       "reason": "status=rejected"
+    },
+    {
+      "repo": "ark0n/codeman",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "aronhy/tiktok-agent-skills",
+      "reason": "recheck em 7d"
     },
     {
       "repo": "arpitg1304/robotics-agent-skills",
@@ -567,10 +642,6 @@
       "reason": "recheck em 7d"
     },
     {
-      "repo": "bintzgavin/helios",
-      "reason": "recheck em 7d"
-    },
-    {
       "repo": "blader/humanizer",
       "reason": "status=rejected"
     },
@@ -583,10 +654,6 @@
       "reason": "status=rejected"
     },
     {
-      "repo": "borenchan/sdkmate",
-      "reason": "recheck em 7d"
-    },
-    {
       "repo": "browser-act/skills",
       "reason": "status=rejected"
     },
@@ -597,6 +664,10 @@
     {
       "repo": "bzd6661/wechat-article-for-ai",
       "reason": "status=rejected"
+    },
+    {
+      "repo": "callstackincubator/agent-skills",
+      "reason": "recheck em 7d"
     },
     {
       "repo": "cangtianhuang/humanizer-academic-zh",
@@ -632,10 +703,6 @@
     },
     {
       "repo": "dalroot/agentic-seo",
-      "reason": "recheck em 7d"
-    },
-    {
-      "repo": "danielsuo117/velocitai",
       "reason": "recheck em 7d"
     },
     {
@@ -723,16 +790,8 @@
       "reason": "status=rejected"
     },
     {
-      "repo": "godothub/godot-minigame",
-      "reason": "recheck em 7d"
-    },
-    {
       "repo": "halfwhey/claudraband",
       "reason": "status=rejected"
-    },
-    {
-      "repo": "hardhackerlabs/podwise-cli",
-      "reason": "recheck em 7d"
     },
     {
       "repo": "hyaxia/blogwatcher",
@@ -804,58 +863,6 @@
     },
     {
       "repo": "ploi/ploi-php-sdk",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "plurigrid/asi",
-      "reason": "recheck em 7d"
-    },
-    {
-      "repo": "publicdotcom/claw-skill-public-dot-com",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "shaowen-ye/manuscript-review-skill",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "sharepoint/sharepoint-html",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "sstklen/infinite-gratitude",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "sxuan-coder/alibaba-java-development-guide",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "systemtce/dify-skills",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "tbdavid2019/openclaw-docs-skill",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "tengj/article-poster-generator",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "timoncool/civitai-mcp-ultimate",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "vinceglakas/receipt-pattern",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "wsbm393/fable-skill",
-      "reason": "status=rejected"
-    },
-    {
-      "repo": "yixiajack/dating-master-skill",
       "reason": "status=rejected"
     }
   ],

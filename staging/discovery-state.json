@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T01:01:48.099Z",
+  "updatedAt": "2026-11-29T19:05:33.979Z",
   "note": "Cache de descoberta (repos/queries). Postgres/Redis = futuro se volume exigir.",
   "queries": {
     "code-skill-md-skills-path": {
@@ -32,7 +32,7 @@
   "repos": {
     "addyosmani/agent-skills": {
       "firstSeenAt": "2026-11-12T18:46:12.854Z",
-      "lastCheckedAt": "2026-11-29T01:01:45.651Z",
+      "lastCheckedAt": "2026-11-29T19:05:28.304Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -195,7 +195,7 @@
     },
     "anthropics/skills": {
       "firstSeenAt": "2026-11-12T18:46:29.019Z",
-      "lastCheckedAt": "2026-11-29T01:01:45.651Z",
+      "lastCheckedAt": "2026-11-29T19:05:28.304Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -567,7 +567,7 @@
     },
     "aaron-he-zhu/aaron-marketing-skills": {
       "firstSeenAt": "2026-11-13T18:28:46.044Z",
-      "lastCheckedAt": "2026-11-29T01:01:45.651Z",
+      "lastCheckedAt": "2026-11-29T19:05:28.304Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -1148,7 +1148,7 @@
     },
     "a554b554/reactant": {
       "firstSeenAt": "2026-11-15T17:38:08.180Z",
-      "lastCheckedAt": "2026-11-22T18:22:32.110Z",
+      "lastCheckedAt": "2026-11-29T19:05:28.304Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -1181,14 +1181,14 @@
     },
     "arch3rpro/1panel-appstore": {
       "firstSeenAt": "2026-11-15T17:38:10.779Z",
-      "lastCheckedAt": "2026-11-22T18:22:32.908Z",
+      "lastCheckedAt": "2026-11-29T19:05:29.086Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 237,
-      "pushedAt": "2026-11-22T17:35:40Z"
+      "stars": 239,
+      "pushedAt": "2026-11-29T17:38:12Z"
     },
     "atoms-studio/nuxt-swiftsearch": {
       "firstSeenAt": "2026-11-15T17:38:11.649Z",
@@ -1214,25 +1214,25 @@
     },
     "bintzgavin/helios": {
       "firstSeenAt": "2026-11-15T17:38:13.338Z",
-      "lastCheckedAt": "2026-11-22T18:22:33.637Z",
+      "lastCheckedAt": "2026-11-29T19:05:29.938Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "skillsPathOk": true,
-      "stars": 134,
+      "stars": 136,
       "pushedAt": "2026-11-12T02:10:58Z"
     },
     "borenchan/sdkmate": {
       "firstSeenAt": "2026-11-15T17:38:14.176Z",
-      "lastCheckedAt": "2026-11-22T18:22:34.480Z",
+      "lastCheckedAt": "2026-11-29T19:05:30.753Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "skillsPathOk": true,
-      "stars": 172,
-      "pushedAt": "2026-11-20T09:57:15Z"
+      "stars": 186,
+      "pushedAt": "2026-11-29T13:56:33Z"
     },
     "czyt1988/qwt": {
       "firstSeenAt": "2026-11-15T17:38:15.041Z",
@@ -1247,13 +1247,13 @@
     },
     "danielsuo117/velocitai": {
       "firstSeenAt": "2026-11-15T17:38:15.907Z",
-      "lastCheckedAt": "2026-11-22T18:22:35.181Z",
+      "lastCheckedAt": "2026-11-29T19:05:31.562Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 158,
+      "stars": 159,
       "pushedAt": "2026-09-27T17:01:52Z"
     },
     "drincs-productions/pixi-vn": {
@@ -1280,13 +1280,13 @@
     },
     "godothub/godot-minigame": {
       "firstSeenAt": "2026-11-15T17:38:18.703Z",
-      "lastCheckedAt": "2026-11-22T18:22:36.029Z",
+      "lastCheckedAt": "2026-11-29T19:05:32.423Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 222,
+      "stars": 227,
       "pushedAt": "2026-09-15T16:19:57Z"
     },
     "halfwhey/claudraband": {
@@ -1302,13 +1302,13 @@
     },
     "hardhackerlabs/podwise-cli": {
       "firstSeenAt": "2026-11-15T17:38:20.397Z",
-      "lastCheckedAt": "2026-11-22T18:22:36.745Z",
+      "lastCheckedAt": "2026-11-29T19:05:33.171Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 422,
+      "stars": 421,
       "pushedAt": "2026-10-18T14:16:46Z"
     },
     "hyaxia/blogwatcher": {
@@ -1368,7 +1368,7 @@
     },
     "plurigrid/asi": {
       "firstSeenAt": "2026-11-15T17:38:25.519Z",
-      "lastCheckedAt": "2026-11-22T18:22:37.609Z",
+      "lastCheckedAt": "2026-11-29T19:05:33.973Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
