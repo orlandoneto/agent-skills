@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T19:05:33.979Z",
+  "updatedAt": "2026-11-30T01:46:44.163Z",
   "policyVersion": 1,
   "note": "Fontes descobertas automaticamente. Crawl mescla com policy.sourcesAllowlist. Postgres = futuro.",
   "sources": [
@@ -28,7 +28,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-11-30"
     },
     {
       "id": "discovered-917dhj-deeppapernote",
@@ -127,7 +127,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-11-30"
     },
     {
       "id": "discovered-agent-skills-hub-agent-skills-hub",
@@ -307,7 +307,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-11-30"
     },
     {
       "id": "discovered-ancoleman-ai-design-components",
@@ -433,7 +433,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-11-30"
     },
     {
       "id": "discovered-ayghri-i-have-adhd",
@@ -451,7 +451,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-11-30"
     },
     {
       "id": "discovered-backnotprop-pstack",
@@ -541,7 +541,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-11-30"
     },
     {
       "id": "discovered-forcedotcom-sf-skills",
@@ -550,7 +550,7 @@
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-11-30"
     },
     {
       "id": "discovered-genomoncology-biomcp-release-rehearsal",
@@ -559,7 +559,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-11-30"
     },
     {
       "id": "discovered-godothub-godot-minigame",
