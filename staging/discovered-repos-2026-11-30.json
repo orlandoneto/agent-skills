@@ -2,72 +2,72 @@
   "date": "2026-11-30",
   "newDynamic": [
     {
-      "id": "discovered-24601-surreal-skills",
+      "id": "discovered-authrain-cloud-abdullahformuli-telnyx-ai",
       "type": "github-repo-skills",
-      "repo": "24601/surreal-skills",
+      "repo": "authrain-cloud-abdullahformuli/telnyx-ai",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-11-30"
     },
     {
-      "id": "discovered-affitor-affiliate-skills",
+      "id": "discovered-callmetechnophile-skills",
       "type": "github-repo-skills",
-      "repo": "affitor/affiliate-skills",
-      "path": "skills",
-      "defaultLicense": "MIT",
-      "enabled": true,
-      "discoveredAt": "2026-11-30"
-    },
-    {
-      "id": "discovered-amstaff666-figma-pilot",
-      "type": "github-repo-skills",
-      "repo": "amstaff666/figma-pilot",
-      "path": "skills",
-      "defaultLicense": "MIT",
-      "enabled": true,
-      "discoveredAt": "2026-11-30"
-    },
-    {
-      "id": "discovered-autoclaw-cc-xiaohongshu-skills",
-      "type": "github-repo-skills",
-      "repo": "autoclaw-cc/xiaohongshu-skills",
-      "path": "skills",
-      "defaultLicense": "MIT",
-      "enabled": true,
-      "discoveredAt": "2026-11-30"
-    },
-    {
-      "id": "discovered-b1rdmania-hinge-profile-optimizer",
-      "type": "github-repo-skills",
-      "repo": "b1rdmania/hinge-profile-optimizer",
-      "path": "skills",
-      "defaultLicense": "MIT",
-      "enabled": true,
-      "discoveredAt": "2026-11-30"
-    },
-    {
-      "id": "discovered-espennilsen-pi",
-      "type": "github-repo-skills",
-      "repo": "espennilsen/pi",
-      "path": "skills",
-      "defaultLicense": "MIT",
-      "enabled": true,
-      "discoveredAt": "2026-11-30"
-    },
-    {
-      "id": "discovered-forcedotcom-sf-skills",
-      "type": "github-repo-skills",
-      "repo": "forcedotcom/sf-skills",
+      "repo": "callmetechnophile/skills",
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
       "discoveredAt": "2026-11-30"
     },
     {
-      "id": "discovered-genomoncology-biomcp-release-rehearsal",
+      "id": "discovered-carmel-labs-inc-agentstatus-mcp-index",
       "type": "github-repo-skills",
-      "repo": "genomoncology/biomcp-release-rehearsal",
+      "repo": "carmel-labs-inc/agentstatus-mcp-index",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-11-30"
+    },
+    {
+      "id": "discovered-cruisediary-apple-app-review-skills",
+      "type": "github-repo-skills",
+      "repo": "cruisediary/apple-app-review-skills",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-11-30"
+    },
+    {
+      "id": "discovered-dalroot-agentic-seo",
+      "type": "github-repo-skills",
+      "repo": "dalroot/agentic-seo",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-11-30"
+    },
+    {
+      "id": "discovered-endsi3g-the-uprising--screenrecorder-",
+      "type": "github-repo-skills",
+      "repo": "endsi3g/the-uprising--screenrecorder-",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-11-30"
+    },
+    {
+      "id": "discovered-endsi3g-the-uprising--trading-floor-",
+      "type": "github-repo-skills",
+      "repo": "endsi3g/the-uprising--trading-floor-",
+      "path": "skills",
+      "defaultLicense": "Apache-2.0",
+      "enabled": true,
+      "discoveredAt": "2026-11-30"
+    },
+    {
+      "id": "discovered-kbarbel640-del-skills",
+      "type": "github-repo-skills",
+      "repo": "kbarbel640-del/skills",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
@@ -76,49 +76,187 @@
   ],
   "inspected": [
     {
-      "repo": "24601/surreal-skills",
-      "skillsPathOk": true,
-      "license": "MIT",
-      "stars": 35
+      "repo": "aarondevl/dungeonpuzzle",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 1
     },
     {
-      "repo": "affitor/affiliate-skills",
-      "skillsPathOk": true,
-      "license": "MIT",
-      "stars": 821
+      "repo": "adamtpang/summon.guide",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 0
     },
     {
-      "repo": "amstaff666/figma-pilot",
+      "repo": "ahstn/oceans-llm",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 1
+    },
+    {
+      "repo": "asadbekxodjayev/asadbeks-skills",
+      "skillsPathOk": true,
+      "license": null,
+      "stars": 0
+    },
+    {
+      "repo": "authrain-cloud-abdullahformuli/telnyx-ai",
       "skillsPathOk": true,
       "license": "MIT",
       "stars": 0
     },
     {
-      "repo": "autoclaw-cc/xiaohongshu-skills",
-      "skillsPathOk": true,
-      "license": "MIT",
-      "stars": 2072
+      "repo": "benchflow-ai/skillsbench-trajectories",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 7
     },
     {
-      "repo": "b1rdmania/hinge-profile-optimizer",
+      "repo": "borys-t-majewski/ai_devs_4_training",
       "skillsPathOk": true,
-      "license": "MIT",
-      "stars": 103
+      "license": null,
+      "stars": 0
     },
     {
-      "repo": "espennilsen/pi",
-      "skillsPathOk": true,
-      "license": "MIT",
-      "stars": 122
+      "repo": "bossax/arun-creagy",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 0
     },
     {
-      "repo": "forcedotcom/sf-skills",
+      "repo": "callmetechnophile/skills",
       "skillsPathOk": true,
       "license": "Apache-2.0",
-      "stars": 1199
+      "stars": 0
     },
     {
-      "repo": "genomoncology/biomcp-release-rehearsal",
+      "repo": "camillescholtz/swmpc",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 241
+    },
+    {
+      "repo": "carmel-labs-inc/agentstatus-mcp-index",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 1
+    },
+    {
+      "repo": "cheneeheng/ceh-claude-code-library",
+      "skillsPathOk": false,
+      "license": "Apache-2.0",
+      "stars": 0
+    },
+    {
+      "repo": "codehepta/net10-skills",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 0
+    },
+    {
+      "repo": "cruisediary/apple-app-review-skills",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 20
+    },
+    {
+      "repo": "dalroot/agentic-seo",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 28
+    },
+    {
+      "repo": "danstrem2/antigravity-master-pack",
+      "skillsPathOk": true,
+      "license": null,
+      "stars": 1
+    },
+    {
+      "repo": "danstrem2/clawdbot-skill-master-pack",
+      "skillsPathOk": true,
+      "license": null,
+      "stars": 2
+    },
+    {
+      "repo": "endsi3g/the-uprising--screenrecorder-",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 1
+    },
+    {
+      "repo": "endsi3g/the-uprising--trading-floor-",
+      "skillsPathOk": true,
+      "license": "Apache-2.0",
+      "stars": 1
+    },
+    {
+      "repo": "endsi3g/uprising-coldoutreach",
+      "skillsPathOk": true,
+      "license": null,
+      "stars": 0
+    },
+    {
+      "repo": "fahadaldoseri/mda-marine-system",
+      "skillsPathOk": true,
+      "license": null,
+      "stars": 0
+    },
+    {
+      "repo": "fcakyon/claude-codex-settings",
+      "skillsPathOk": false,
+      "license": "Apache-2.0",
+      "stars": 1223
+    },
+    {
+      "repo": "feliksness/quartzite-prompt-library",
+      "skillsPathOk": true,
+      "license": null,
+      "stars": 1
+    },
+    {
+      "repo": "gabrielmoreira/agent-skills-mirror",
+      "skillsPathOk": false,
+      "license": "MIT",
+      "stars": 23
+    },
+    {
+      "repo": "guitriloco/vivos",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 0
+    },
+    {
+      "repo": "heytdep/autospec",
+      "skillsPathOk": true,
+      "license": null,
+      "stars": 0
+    },
+    {
+      "repo": "hilagio/ppcos",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 0
+    },
+    {
+      "repo": "invdog567/nscwordwolf",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 0
+    },
+    {
+      "repo": "itsmahnor/digikon-ai-video-director",
+      "skillsPathOk": true,
+      "license": null,
+      "stars": 0
+    },
+    {
+      "repo": "jeeva0104/connector-service-mini",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 0
+    },
+    {
+      "repo": "kbarbel640-del/skills",
       "skillsPathOk": true,
       "license": "MIT",
       "stars": 1
@@ -148,6 +286,10 @@
     {
       "repo": "2016judea/brick-mortar-skills",
       "reason": "status=rejected"
+    },
+    {
+      "repo": "24601/surreal-skills",
+      "reason": "recheck em 7d"
     },
     {
       "repo": "24kchengye/human-skill-tree",
@@ -239,6 +381,10 @@
     },
     {
       "repo": "aetheria-labs1/storefront-skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "affitor/affiliate-skills",
       "reason": "recheck em 7d"
     },
     {
@@ -490,6 +636,10 @@
       "reason": "status=rejected"
     },
     {
+      "repo": "amstaff666/figma-pilot",
+      "reason": "recheck em 7d"
+    },
+    {
       "repo": "anbeime/skill",
       "reason": "status=rejected"
     },
@@ -598,6 +748,10 @@
       "reason": "status=rejected"
     },
     {
+      "repo": "autoclaw-cc/xiaohongshu-skills",
+      "reason": "recheck em 7d"
+    },
+    {
       "repo": "automattic/agent-skills",
       "reason": "status=rejected"
     },
@@ -607,6 +761,10 @@
     },
     {
       "repo": "ayghri/i-have-adhd",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "b1rdmania/hinge-profile-optimizer",
       "reason": "recheck em 7d"
     },
     {
@@ -686,20 +844,12 @@
       "reason": "recheck em 7d"
     },
     {
-      "repo": "cruisediary/apple-app-review-skills",
-      "reason": "recheck em 7d"
-    },
-    {
       "repo": "czyt1988/qwt",
       "reason": "status=rejected"
     },
     {
       "repo": "daizedong/self-evolve",
       "reason": "status=rejected"
-    },
-    {
-      "repo": "dalroot/agentic-seo",
-      "reason": "recheck em 7d"
     },
     {
       "repo": "danielsuo117/velocitai",
@@ -746,8 +896,16 @@
       "reason": "status=rejected"
     },
     {
+      "repo": "espennilsen/pi",
+      "reason": "recheck em 7d"
+    },
+    {
       "repo": "fahrenheitresearch/hermes-weather-plugin",
       "reason": "status=rejected"
+    },
+    {
+      "repo": "forcedotcom/sf-skills",
+      "reason": "recheck em 7d"
     },
     {
       "repo": "forter/agentic-readiness-guide",
@@ -772,8 +930,141 @@
     {
       "repo": "gavdalf/total-recall",
       "reason": "status=rejected"
+    },
+    {
+      "repo": "genomoncology/biomcp-release-rehearsal",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "gitofuser/workbuddy-checkin",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "godothub/godot-minigame",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "halfwhey/claudraband",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "hardhackerlabs/podwise-cli",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "hyaxia/blogwatcher",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "ilandahan/aid",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "joshferrara/ghostwriter",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "kairyou/agent-tools",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "kali20gakki/msagent",
+      "reason": "status=rejected"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "repo": "aarondevl/dungeonpuzzle",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "adamtpang/summon.guide",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "ahstn/oceans-llm",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "asadbekxodjayev/asadbeks-skills",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "benchflow-ai/skillsbench-trajectories",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "borys-t-majewski/ai_devs_4_training",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "bossax/arun-creagy",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "camillescholtz/swmpc",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "cheneeheng/ceh-claude-code-library",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "codehepta/net10-skills",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "danstrem2/antigravity-master-pack",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "danstrem2/clawdbot-skill-master-pack",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "endsi3g/uprising-coldoutreach",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "fahadaldoseri/mda-marine-system",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "fcakyon/claude-codex-settings",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "feliksness/quartzite-prompt-library",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "gabrielmoreira/agent-skills-mirror",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "guitriloco/vivos",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "heytdep/autospec",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "hilagio/ppcos",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "invdog567/nscwordwolf",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "itsmahnor/digikon-ai-video-director",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "jeeva0104/connector-service-mini",
+      "reason": "sem pasta skills/ com subdirs"
+    }
+  ],
   "note": "Descoberta GitHub-only. Google/SERP = fora. Banco grande = futuro."
 }

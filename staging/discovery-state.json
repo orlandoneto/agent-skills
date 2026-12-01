@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T01:46:44.163Z",
+  "updatedAt": "2026-11-30T23:59:15.920Z",
   "note": "Cache de descoberta (repos/queries). Postgres/Redis = futuro se volume exigir.",
   "queries": {
     "code-skill-md-skills-path": {
-      "lastPage": 9,
-      "lastRunAt": "2026-11-28T02:28:22.680Z",
-      "done": false
+      "lastPage": 10,
+      "lastRunAt": "2026-11-30T23:58:31.211Z",
+      "done": true
     },
     "code-skill-md": {
-      "lastPage": 5,
-      "lastRunAt": "2026-11-27T19:52:34.627Z",
+      "lastPage": 7,
+      "lastRunAt": "2026-11-30T23:58:45.498Z",
       "done": false
     },
     "repo-topic-agent-skills": {
@@ -32,7 +32,7 @@
   "repos": {
     "addyosmani/agent-skills": {
       "firstSeenAt": "2026-11-12T18:46:12.854Z",
-      "lastCheckedAt": "2026-11-30T01:46:38.600Z",
+      "lastCheckedAt": "2026-11-30T23:58:53.555Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -195,7 +195,7 @@
     },
     "anthropics/skills": {
       "firstSeenAt": "2026-11-12T18:46:29.019Z",
-      "lastCheckedAt": "2026-11-30T01:46:40.228Z",
+      "lastCheckedAt": "2026-11-30T23:58:54.273Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -567,7 +567,7 @@
     },
     "aaron-he-zhu/aaron-marketing-skills": {
       "firstSeenAt": "2026-11-13T18:28:46.044Z",
-      "lastCheckedAt": "2026-11-30T01:46:38.600Z",
+      "lastCheckedAt": "2026-11-30T23:58:52.002Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -1731,7 +1731,7 @@
     },
     "cruisediary/apple-app-review-skills": {
       "firstSeenAt": "2026-11-16T20:54:07.065Z",
-      "lastCheckedAt": "2026-11-23T22:30:08.618Z",
+      "lastCheckedAt": "2026-11-30T23:59:02.742Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -1753,14 +1753,14 @@
     },
     "dalroot/agentic-seo": {
       "firstSeenAt": "2026-11-16T20:54:08.672Z",
-      "lastCheckedAt": "2026-11-23T22:30:09.555Z",
+      "lastCheckedAt": "2026-11-30T23:59:03.455Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 26,
-      "pushedAt": "2026-11-17T11:06:10Z"
+      "stars": 28,
+      "pushedAt": "2026-11-24T11:06:09Z"
     },
     "diggiehippie/ai-consulting-onboarding": {
       "firstSeenAt": "2026-11-16T20:54:09.501Z",
@@ -2278,6 +2278,325 @@
       "skillsPathOk": true,
       "stars": 0,
       "pushedAt": "2026-11-13T19:17:59Z"
+    },
+    "aarondevl/dungeonpuzzle": {
+      "firstSeenAt": "2026-11-30T23:58:52.002Z",
+      "lastCheckedAt": "2026-11-30T23:58:52.758Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 1,
+      "pushedAt": "2026-10-05T18:27:32Z"
+    },
+    "adamtpang/summon.guide": {
+      "firstSeenAt": "2026-11-30T23:58:52.758Z",
+      "lastCheckedAt": "2026-11-30T23:58:53.555Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 0,
+      "pushedAt": "2026-11-23T23:03:03Z"
+    },
+    "ahstn/oceans-llm": {
+      "firstSeenAt": "2026-11-30T23:58:53.556Z",
+      "lastCheckedAt": "2026-11-30T23:58:54.273Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 1,
+      "pushedAt": "2026-11-30T15:11:06Z"
+    },
+    "asadbekxodjayev/asadbeks-skills": {
+      "firstSeenAt": "2026-11-30T23:58:54.273Z",
+      "lastCheckedAt": "2026-11-30T23:58:55.095Z",
+      "status": "rejected",
+      "reason": "licença SPDX fora da allowlist / ausente",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": true,
+      "stars": 0,
+      "pushedAt": "2026-07-02T06:27:26Z"
+    },
+    "authrain-cloud-abdullahformuli/telnyx-ai": {
+      "firstSeenAt": "2026-11-30T23:58:55.095Z",
+      "lastCheckedAt": "2026-11-30T23:58:55.915Z",
+      "status": "dynamic",
+      "reason": "adicionado a dynamic-sources",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "skillsPathOk": true,
+      "stars": 0,
+      "pushedAt": "2026-11-30T09:49:00Z"
+    },
+    "benchflow-ai/skillsbench-trajectories": {
+      "firstSeenAt": "2026-11-30T23:58:55.915Z",
+      "lastCheckedAt": "2026-11-30T23:58:56.685Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 7,
+      "pushedAt": "2026-06-14T16:22:14Z"
+    },
+    "borys-t-majewski/ai_devs_4_training": {
+      "firstSeenAt": "2026-11-30T23:58:56.685Z",
+      "lastCheckedAt": "2026-11-30T23:58:57.460Z",
+      "status": "rejected",
+      "reason": "licença SPDX fora da allowlist / ausente",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": true,
+      "stars": 0,
+      "pushedAt": "2026-03-30T00:25:05Z"
+    },
+    "bossax/arun-creagy": {
+      "firstSeenAt": "2026-11-30T23:58:57.460Z",
+      "lastCheckedAt": "2026-11-30T23:58:58.236Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 0,
+      "pushedAt": "2026-11-06T03:23:51Z"
+    },
+    "callmetechnophile/skills": {
+      "firstSeenAt": "2026-11-30T23:58:58.236Z",
+      "lastCheckedAt": "2026-11-30T23:58:59.018Z",
+      "status": "dynamic",
+      "reason": "adicionado a dynamic-sources",
+      "path": "skills",
+      "defaultLicense": "Apache-2.0",
+      "skillsPathOk": true,
+      "stars": 0,
+      "pushedAt": "2026-11-29T17:22:13Z"
+    },
+    "camillescholtz/swmpc": {
+      "firstSeenAt": "2026-11-30T23:58:59.018Z",
+      "lastCheckedAt": "2026-11-30T23:58:59.803Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 241,
+      "pushedAt": "2026-11-24T15:02:12Z"
+    },
+    "carmel-labs-inc/agentstatus-mcp-index": {
+      "firstSeenAt": "2026-11-30T23:58:59.803Z",
+      "lastCheckedAt": "2026-11-30T23:59:00.571Z",
+      "status": "dynamic",
+      "reason": "adicionado a dynamic-sources",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "skillsPathOk": true,
+      "stars": 1,
+      "pushedAt": "2026-11-30T05:16:11Z"
+    },
+    "cheneeheng/ceh-claude-code-library": {
+      "firstSeenAt": "2026-11-30T23:59:00.571Z",
+      "lastCheckedAt": "2026-11-30T23:59:01.306Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": "Apache-2.0",
+      "skillsPathOk": false,
+      "stars": 0,
+      "pushedAt": "2026-11-30T19:13:24Z"
+    },
+    "codehepta/net10-skills": {
+      "firstSeenAt": "2026-11-30T23:59:01.306Z",
+      "lastCheckedAt": "2026-11-30T23:59:02.027Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 0,
+      "pushedAt": "2026-11-28T22:08:37Z"
+    },
+    "danstrem2/antigravity-master-pack": {
+      "firstSeenAt": "2026-11-30T23:59:03.455Z",
+      "lastCheckedAt": "2026-11-30T23:59:04.223Z",
+      "status": "rejected",
+      "reason": "licença SPDX fora da allowlist / ausente",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": true,
+      "stars": 1,
+      "pushedAt": "2026-01-27T02:45:20Z"
+    },
+    "danstrem2/clawdbot-skill-master-pack": {
+      "firstSeenAt": "2026-11-30T23:59:04.223Z",
+      "lastCheckedAt": "2026-11-30T23:59:04.969Z",
+      "status": "rejected",
+      "reason": "licença SPDX fora da allowlist / ausente",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": true,
+      "stars": 2,
+      "pushedAt": "2026-01-31T16:24:10Z"
+    },
+    "endsi3g/the-uprising--screenrecorder-": {
+      "firstSeenAt": "2026-11-30T23:59:04.969Z",
+      "lastCheckedAt": "2026-11-30T23:59:05.818Z",
+      "status": "dynamic",
+      "reason": "adicionado a dynamic-sources",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "skillsPathOk": true,
+      "stars": 1,
+      "pushedAt": "2026-03-08T21:14:01Z"
+    },
+    "endsi3g/the-uprising--trading-floor-": {
+      "firstSeenAt": "2026-11-30T23:59:05.818Z",
+      "lastCheckedAt": "2026-11-30T23:59:06.627Z",
+      "status": "dynamic",
+      "reason": "adicionado a dynamic-sources",
+      "path": "skills",
+      "defaultLicense": "Apache-2.0",
+      "skillsPathOk": true,
+      "stars": 1,
+      "pushedAt": "2026-03-03T04:09:29Z"
+    },
+    "endsi3g/uprising-coldoutreach": {
+      "firstSeenAt": "2026-11-30T23:59:06.627Z",
+      "lastCheckedAt": "2026-11-30T23:59:07.468Z",
+      "status": "rejected",
+      "reason": "licença SPDX fora da allowlist / ausente",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": true,
+      "stars": 0,
+      "pushedAt": "2026-03-05T05:04:27Z"
+    },
+    "fahadaldoseri/mda-marine-system": {
+      "firstSeenAt": "2026-11-30T23:59:07.468Z",
+      "lastCheckedAt": "2026-11-30T23:59:08.245Z",
+      "status": "rejected",
+      "reason": "licença SPDX fora da allowlist / ausente",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": true,
+      "stars": 0,
+      "pushedAt": "2026-11-30T17:35:00Z"
+    },
+    "fcakyon/claude-codex-settings": {
+      "firstSeenAt": "2026-11-30T23:59:08.245Z",
+      "lastCheckedAt": "2026-11-30T23:59:08.989Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": "Apache-2.0",
+      "skillsPathOk": false,
+      "stars": 1223,
+      "pushedAt": "2026-11-30T22:51:24Z"
+    },
+    "feliksness/quartzite-prompt-library": {
+      "firstSeenAt": "2026-11-30T23:59:08.989Z",
+      "lastCheckedAt": "2026-11-30T23:59:09.719Z",
+      "status": "rejected",
+      "reason": "licença SPDX fora da allowlist / ausente",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": true,
+      "stars": 1,
+      "pushedAt": "2026-10-03T19:14:33Z"
+    },
+    "gabrielmoreira/agent-skills-mirror": {
+      "firstSeenAt": "2026-11-30T23:59:09.719Z",
+      "lastCheckedAt": "2026-11-30T23:59:10.481Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "skillsPathOk": false,
+      "stars": 23,
+      "pushedAt": "2026-11-30T03:46:38Z"
+    },
+    "guitriloco/vivos": {
+      "firstSeenAt": "2026-11-30T23:59:10.481Z",
+      "lastCheckedAt": "2026-11-30T23:59:11.210Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 0,
+      "pushedAt": "2026-11-16T22:47:48Z"
+    },
+    "heytdep/autospec": {
+      "firstSeenAt": "2026-11-30T23:59:11.210Z",
+      "lastCheckedAt": "2026-11-30T23:59:12.020Z",
+      "status": "rejected",
+      "reason": "licença SPDX fora da allowlist / ausente",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": true,
+      "stars": 0,
+      "pushedAt": "2026-03-13T19:23:58Z"
+    },
+    "hilagio/ppcos": {
+      "firstSeenAt": "2026-11-30T23:59:12.020Z",
+      "lastCheckedAt": "2026-11-30T23:59:12.766Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 0,
+      "pushedAt": "2026-06-04T13:08:57Z"
+    },
+    "invdog567/nscwordwolf": {
+      "firstSeenAt": "2026-11-30T23:59:12.766Z",
+      "lastCheckedAt": "2026-11-30T23:59:13.515Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 0,
+      "pushedAt": "2026-10-27T11:46:45Z"
+    },
+    "itsmahnor/digikon-ai-video-director": {
+      "firstSeenAt": "2026-11-30T23:59:13.515Z",
+      "lastCheckedAt": "2026-11-30T23:59:14.279Z",
+      "status": "rejected",
+      "reason": "licença SPDX fora da allowlist / ausente",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": true,
+      "stars": 0,
+      "pushedAt": "2026-11-17T12:08:34Z"
+    },
+    "jeeva0104/connector-service-mini": {
+      "firstSeenAt": "2026-11-30T23:59:14.279Z",
+      "lastCheckedAt": "2026-11-30T23:59:15.006Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 0,
+      "pushedAt": "2026-05-04T06:48:57Z"
+    },
+    "kbarbel640-del/skills": {
+      "firstSeenAt": "2026-11-30T23:59:15.006Z",
+      "lastCheckedAt": "2026-11-30T23:59:15.914Z",
+      "status": "dynamic",
+      "reason": "adicionado a dynamic-sources",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "skillsPathOk": true,
+      "stars": 1,
+      "pushedAt": "2026-08-23T14:39:37Z"
     }
   }
 }

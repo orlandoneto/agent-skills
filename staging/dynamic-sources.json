@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T01:46:44.163Z",
+  "updatedAt": "2026-11-30T23:59:15.920Z",
   "policyVersion": 1,
   "note": "Fontes descobertas automaticamente. Crawl mescla com policy.sourcesAllowlist. Postgres = futuro.",
   "sources": [
@@ -427,6 +427,15 @@
       "discoveredAt": "2026-11-27"
     },
     {
+      "id": "discovered-authrain-cloud-abdullahformuli-telnyx-ai",
+      "type": "github-repo-skills",
+      "repo": "authrain-cloud-abdullahformuli/telnyx-ai",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-11-30"
+    },
+    {
       "id": "discovered-autoclaw-cc-xiaohongshu-skills",
       "type": "github-repo-skills",
       "repo": "autoclaw-cc/xiaohongshu-skills",
@@ -490,6 +499,15 @@
       "discoveredAt": "2026-11-29"
     },
     {
+      "id": "discovered-callmetechnophile-skills",
+      "type": "github-repo-skills",
+      "repo": "callmetechnophile/skills",
+      "path": "skills",
+      "defaultLicense": "Apache-2.0",
+      "enabled": true,
+      "discoveredAt": "2026-11-30"
+    },
+    {
       "id": "discovered-callstackincubator-agent-skills",
       "type": "github-repo-skills",
       "repo": "callstackincubator/agent-skills",
@@ -497,6 +515,15 @@
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-11-29"
+    },
+    {
+      "id": "discovered-carmel-labs-inc-agentstatus-mcp-index",
+      "type": "github-repo-skills",
+      "repo": "carmel-labs-inc/agentstatus-mcp-index",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-11-30"
     },
     {
       "id": "discovered-comeonoliver-skillshub",
@@ -514,7 +541,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-11-30"
     },
     {
       "id": "discovered-dalroot-agentic-seo",
@@ -523,7 +550,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-23"
+      "discoveredAt": "2026-11-30"
     },
     {
       "id": "discovered-danielsuo117-velocitai",
@@ -533,6 +560,24 @@
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-11-29"
+    },
+    {
+      "id": "discovered-endsi3g-the-uprising--screenrecorder-",
+      "type": "github-repo-skills",
+      "repo": "endsi3g/the-uprising--screenrecorder-",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-11-30"
+    },
+    {
+      "id": "discovered-endsi3g-the-uprising--trading-floor-",
+      "type": "github-repo-skills",
+      "repo": "endsi3g/the-uprising--trading-floor-",
+      "path": "skills",
+      "defaultLicense": "Apache-2.0",
+      "enabled": true,
+      "discoveredAt": "2026-11-30"
     },
     {
       "id": "discovered-espennilsen-pi",
@@ -587,6 +632,15 @@
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-11-25"
+    },
+    {
+      "id": "discovered-kbarbel640-del-skills",
+      "type": "github-repo-skills",
+      "repo": "kbarbel640-del/skills",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-11-30"
     },
     {
       "id": "discovered-majiayu000-claude-skill-registry",
