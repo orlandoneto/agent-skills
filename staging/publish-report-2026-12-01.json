@@ -121,6 +121,10 @@
     {
       "id": "claude-seo-seo-google",
       "reason": "já publicado (id)"
+    },
+    {
+      "id": "claude-seo-seo-image-gen",
+      "reason": "já publicado (id)"
     }
   ],
   "held": [
