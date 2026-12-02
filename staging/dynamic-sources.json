@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T09:14:27.164Z",
+  "updatedAt": "2026-12-02T08:38:10.672Z",
   "policyVersion": 1,
   "note": "Fontes descobertas automaticamente. Crawl mescla com policy.sourcesAllowlist. Postgres = futuro.",
   "sources": [
@@ -118,7 +118,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-25"
+      "discoveredAt": "2026-12-02"
     },
     {
       "id": "discovered-affitor-affiliate-skills",
@@ -154,7 +154,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-25"
+      "discoveredAt": "2026-12-02"
     },
     {
       "id": "discovered-agricidaniel-claude-ads",
@@ -199,7 +199,7 @@
       "path": "skills",
       "defaultLicense": "CC0-1.0",
       "enabled": true,
-      "discoveredAt": "2026-11-25"
+      "discoveredAt": "2026-12-02"
     },
     {
       "id": "discovered-aidevgtm-gtm-cofounder",
@@ -532,7 +532,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-25"
+      "discoveredAt": "2026-12-02"
     },
     {
       "id": "discovered-cruisediary-apple-app-review-skills",
@@ -631,7 +631,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-25"
+      "discoveredAt": "2026-12-02"
     },
     {
       "id": "discovered-kbarbel640-del-skills",
@@ -649,7 +649,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-25"
+      "discoveredAt": "2026-12-02"
     },
     {
       "id": "discovered-meltedinhex-analyst-ai-pack",
@@ -658,7 +658,7 @@
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
-      "discoveredAt": "2026-11-25"
+      "discoveredAt": "2026-12-02"
     },
     {
       "id": "discovered-odinfree-storm-ecdsa-harness",
@@ -667,7 +667,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-25"
+      "discoveredAt": "2026-12-02"
     },
     {
       "id": "discovered-plurigrid-asi",
