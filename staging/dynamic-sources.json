@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:38:10.672Z",
+  "updatedAt": "2026-12-02T15:57:06.791Z",
   "policyVersion": 1,
   "note": "Fontes descobertas automaticamente. Crawl mescla com policy.sourcesAllowlist. Postgres = futuro.",
   "sources": [
@@ -236,6 +236,15 @@
       "defaultLicense": "Apache-2.0",
       "enabled": true,
       "discoveredAt": "2026-11-28"
+    },
+    {
+      "id": "discovered-ajtazer-heckit",
+      "type": "github-repo-skills",
+      "repo": "ajtazer/heckit",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-12-02"
     },
     {
       "id": "discovered-alchaincyf-huashu-motion",
@@ -526,6 +535,15 @@
       "discoveredAt": "2026-11-30"
     },
     {
+      "id": "discovered-cockpit-dev-cockpit",
+      "type": "github-repo-skills",
+      "repo": "cockpit-dev/cockpit",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-12-02"
+    },
+    {
       "id": "discovered-comeonoliver-skillshub",
       "type": "github-repo-skills",
       "repo": "comeonoliver/skillshub",
@@ -589,6 +607,15 @@
       "discoveredAt": "2026-11-30"
     },
     {
+      "id": "discovered-esscott1-job-search-assistant",
+      "type": "github-repo-skills",
+      "repo": "esscott1/job-search-assistant",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-12-02"
+    },
+    {
       "id": "discovered-forcedotcom-sf-skills",
       "type": "github-repo-skills",
       "repo": "forcedotcom/sf-skills",
@@ -623,6 +650,15 @@
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-11-29"
+    },
+    {
+      "id": "discovered-johnalbertini14-glitch-openclaw-skills",
+      "type": "github-repo-skills",
+      "repo": "johnalbertini14-glitch/openclaw-skills",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-12-02"
     },
     {
       "id": "discovered-kairyou-agent-tools",
@@ -670,6 +706,15 @@
       "discoveredAt": "2026-12-02"
     },
     {
+      "id": "discovered-ouros-app-ouros-skills",
+      "type": "github-repo-skills",
+      "repo": "ouros-app/ouros-skills",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-12-02"
+    },
+    {
       "id": "discovered-plurigrid-asi",
       "type": "github-repo-skills",
       "repo": "plurigrid/asi",
@@ -677,6 +722,24 @@
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-11-29"
+    },
+    {
+      "id": "discovered-shivamchopra7-claude-skill-directory",
+      "type": "github-repo-skills",
+      "repo": "shivamchopra7/claude-skill-directory",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-12-02"
+    },
+    {
+      "id": "discovered-usmedishetty-antigravity-ecc",
+      "type": "github-repo-skills",
+      "repo": "usmedishetty/antigravity-ecc",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-12-02"
     }
   ]
 }

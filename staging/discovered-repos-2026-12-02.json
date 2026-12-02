@@ -2,72 +2,63 @@
   "date": "2026-12-02",
   "newDynamic": [
     {
-      "id": "discovered-aetheria-labs1-storefront-skills",
+      "id": "discovered-ajtazer-heckit",
       "type": "github-repo-skills",
-      "repo": "aetheria-labs1/storefront-skills",
+      "repo": "ajtazer/heckit",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-12-02"
     },
     {
-      "id": "discovered-agentskillexchange-skills",
+      "id": "discovered-cockpit-dev-cockpit",
       "type": "github-repo-skills",
-      "repo": "agentskillexchange/skills",
+      "repo": "cockpit-dev/cockpit",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-12-02"
     },
     {
-      "id": "discovered-ahgraber-skills",
+      "id": "discovered-esscott1-job-search-assistant",
       "type": "github-repo-skills",
-      "repo": "ahgraber/skills",
-      "path": "skills",
-      "defaultLicense": "CC0-1.0",
-      "enabled": true,
-      "discoveredAt": "2026-12-02"
-    },
-    {
-      "id": "discovered-comeonoliver-skillshub",
-      "type": "github-repo-skills",
-      "repo": "comeonoliver/skillshub",
+      "repo": "esscott1/job-search-assistant",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-12-02"
     },
     {
-      "id": "discovered-kairyou-agent-tools",
+      "id": "discovered-johnalbertini14-glitch-openclaw-skills",
       "type": "github-repo-skills",
-      "repo": "kairyou/agent-tools",
+      "repo": "johnalbertini14-glitch/openclaw-skills",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-12-02"
     },
     {
-      "id": "discovered-majiayu000-claude-skill-registry",
+      "id": "discovered-ouros-app-ouros-skills",
       "type": "github-repo-skills",
-      "repo": "majiayu000/claude-skill-registry",
+      "repo": "ouros-app/ouros-skills",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-12-02"
     },
     {
-      "id": "discovered-meltedinhex-analyst-ai-pack",
+      "id": "discovered-shivamchopra7-claude-skill-directory",
       "type": "github-repo-skills",
-      "repo": "meltedinhex/analyst-ai-pack",
+      "repo": "shivamchopra7/claude-skill-directory",
       "path": "skills",
-      "defaultLicense": "Apache-2.0",
+      "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-12-02"
     },
     {
-      "id": "discovered-odinfree-storm-ecdsa-harness",
+      "id": "discovered-usmedishetty-antigravity-ecc",
       "type": "github-repo-skills",
-      "repo": "odinfree/storm-ecdsa-harness",
+      "repo": "usmedishetty/antigravity-ecc",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
@@ -76,52 +67,340 @@
   ],
   "inspected": [
     {
-      "repo": "aetheria-labs1/storefront-skills",
+      "repo": "aaaaqwq/openclaw-team",
       "skillsPathOk": true,
-      "license": "MIT",
-      "stars": 8
+      "license": null,
+      "stars": 2
     },
     {
-      "repo": "agentskillexchange/skills",
+      "repo": "ajtazer/heckit",
       "skillsPathOk": true,
       "license": "MIT",
-      "stars": 66
+      "stars": 3
     },
     {
-      "repo": "ahgraber/skills",
+      "repo": "amidvoshakul/opencode-secops-blueprint",
+      "skillsPathOk": false,
+      "license": "MIT",
+      "stars": 0
+    },
+    {
+      "repo": "aratkruglik/claude-sdlc",
+      "skillsPathOk": false,
+      "license": "MIT",
+      "stars": 57
+    },
+    {
+      "repo": "astroville/sprout",
+      "skillsPathOk": false,
+      "license": "MIT",
+      "stars": 0
+    },
+    {
+      "repo": "bg-szy/top-skills",
       "skillsPathOk": true,
-      "license": "CC0-1.0",
+      "license": null,
       "stars": 6
     },
     {
-      "repo": "comeonoliver/skillshub",
-      "skillsPathOk": true,
-      "license": "MIT",
-      "stars": 67
+      "repo": "bsoc-bitbyte/battleground-mobile-jabalpur",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 1
     },
     {
-      "repo": "kairyou/agent-tools",
-      "skillsPathOk": true,
-      "license": "MIT",
-      "stars": 186
+      "repo": "cbbkrd-tech/jl-finishes",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 0
     },
     {
-      "repo": "majiayu000/claude-skill-registry",
+      "repo": "cloudthinker-ai/cloudskills",
       "skillsPathOk": true,
-      "license": "MIT",
-      "stars": 754
+      "license": null,
+      "stars": 7
     },
     {
-      "repo": "meltedinhex/analyst-ai-pack",
+      "repo": "cockpit-dev/cockpit",
       "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 15
+    },
+    {
+      "repo": "cruxexperts/localsetup",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 6
+    },
+    {
+      "repo": "dake69/ai-lead",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 1
+    },
+    {
+      "repo": "dangquangse/team-development-skills",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 20
+    },
+    {
+      "repo": "enesmeyzin98/meridian",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 1
+    },
+    {
+      "repo": "engrahmadhsn/jobpilot-autonomous-job-search-application-agent",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 0
+    },
+    {
+      "repo": "esscott1/job-search-assistant",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 0
+    },
+    {
+      "repo": "expecho/agent42",
+      "skillsPathOk": false,
+      "license": "MIT",
+      "stars": 1
+    },
+    {
+      "repo": "garochee33/dsh",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 5
+    },
+    {
+      "repo": "gchittora/pulsetrack",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 1
+    },
+    {
+      "repo": "hesitantt/tt-cursor-plugins",
+      "skillsPathOk": false,
+      "license": "MIT",
+      "stars": 1
+    },
+    {
+      "repo": "infinition/laruche",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 35
+    },
+    {
+      "repo": "jcasnellie69/homelab-config",
+      "skillsPathOk": true,
+      "license": null,
+      "stars": 2
+    },
+    {
+      "repo": "johnalbertini14-glitch/openclaw-skills",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 2
+    },
+    {
+      "repo": "lam-bui-tech/ai-agent-for-sales",
+      "skillsPathOk": true,
+      "license": null,
+      "stars": 0
+    },
+    {
+      "repo": "lttr/claude-marketplace",
+      "skillsPathOk": false,
+      "license": "MIT",
+      "stars": 3
+    },
+    {
+      "repo": "luciano-stefano-meloclaps/platform-argentum",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 0
+    },
+    {
+      "repo": "lza6/armor-piercing-system-prompts",
+      "skillsPathOk": false,
+      "license": "MIT",
+      "stars": 19
+    },
+    {
+      "repo": "majiayu000/claude-skill-registry-data",
+      "skillsPathOk": true,
+      "license": null,
+      "stars": 32
+    },
+    {
+      "repo": "maoyaoweii/file-swarm",
+      "skillsPathOk": false,
+      "license": "MIT",
+      "stars": 0
+    },
+    {
+      "repo": "meirborowski/lodestone",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 1
+    },
+    {
+      "repo": "mmaideveloper/aiarchitecttoolkit",
+      "skillsPathOk": true,
+      "license": null,
+      "stars": 1
+    },
+    {
+      "repo": "mouadja02/skills",
+      "skillsPathOk": true,
+      "license": null,
+      "stars": 14
+    },
+    {
+      "repo": "n2g7/agent-skills",
+      "skillsPathOk": true,
+      "license": null,
+      "stars": 0
+    },
+    {
+      "repo": "nagarenegishi/job-application-tracker",
+      "skillsPathOk": false,
+      "license": "MIT",
+      "stars": 0
+    },
+    {
+      "repo": "neuralblitz/ncx",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 6
+    },
+    {
+      "repo": "nota-america/forgecat-agent-profiles",
+      "skillsPathOk": false,
       "license": "Apache-2.0",
+      "stars": 93
+    },
+    {
+      "repo": "nvdigitalsolutions/mcp-ai-wpoos",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 9
+    },
+    {
+      "repo": "ouros-app/ouros-skills",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 0
+    },
+    {
+      "repo": "recursor/inov8.design",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 0
+    },
+    {
+      "repo": "rhinkle/mic-feedback-monitor",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 0
+    },
+    {
+      "repo": "rogerprz/tony",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 0
+    },
+    {
+      "repo": "samuelpatro/.claude",
+      "skillsPathOk": true,
+      "license": null,
+      "stars": 3
+    },
+    {
+      "repo": "sarthkdobriyal/hisaabi",
+      "skillsPathOk": false,
+      "license": "MIT",
+      "stars": 0
+    },
+    {
+      "repo": "saswatdutta1310/anti-skills",
+      "skillsPathOk": true,
+      "license": null,
+      "stars": 0
+    },
+    {
+      "repo": "shivamchopra7/claude-skill-directory",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 0
+    },
+    {
+      "repo": "smarter-dev/smarter-dev",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 1
+    },
+    {
+      "repo": "softnanolab/softnano-plugins",
+      "skillsPathOk": true,
+      "license": null,
+      "stars": 0
+    },
+    {
+      "repo": "thiepdientu/ls-wedding",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 1
+    },
+    {
+      "repo": "thornbots/thornbots_workspace",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 0
+    },
+    {
+      "repo": "timothywheelspro/antigravity-event-talks-app",
+      "skillsPathOk": true,
+      "license": null,
+      "stars": 0
+    },
+    {
+      "repo": "tinh2/skills-hub-registry",
+      "skillsPathOk": false,
+      "license": null,
       "stars": 25
     },
     {
-      "repo": "odinfree/storm-ecdsa-harness",
+      "repo": "trevorotts1/openclaw-onboarding",
+      "skillsPathOk": true,
+      "license": null,
+      "stars": 3
+    },
+    {
+      "repo": "uiuc-kang-lab/rlvr_generalization_bounds",
+      "skillsPathOk": false,
+      "license": null,
+      "stars": 5
+    },
+    {
+      "repo": "usmedishetty/antigravity-ecc",
       "skillsPathOk": true,
       "license": "MIT",
-      "stars": 4
+      "stars": 0
+    },
+    {
+      "repo": "yandy-r/ystack",
+      "skillsPathOk": false,
+      "license": "MIT",
+      "stars": 0
+    },
+    {
+      "repo": "zaheer037/job-search",
+      "skillsPathOk": false,
+      "license": "MIT",
+      "stars": 0
     }
   ],
   "skipped": [
@@ -250,6 +529,10 @@
       "reason": "status=rejected"
     },
     {
+      "repo": "aetheria-labs1/storefront-skills",
+      "reason": "recheck em 7d"
+    },
+    {
       "repo": "affitor/affiliate-skills",
       "reason": "recheck em 7d"
     },
@@ -278,6 +561,10 @@
       "reason": "recheck em 7d"
     },
     {
+      "repo": "agentskillexchange/skills",
+      "reason": "recheck em 7d"
+    },
+    {
       "repo": "agentskills/agentskills",
       "reason": "status=rejected"
     },
@@ -303,6 +590,10 @@
     },
     {
       "repo": "ahacker-1/cre-agent-skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "ahgraber/skills",
       "reason": "recheck em 7d"
     },
     {
@@ -742,6 +1033,10 @@
       "reason": "status=rejected"
     },
     {
+      "repo": "comeonoliver/skillshub",
+      "reason": "recheck em 7d"
+    },
+    {
       "repo": "cruisediary/apple-app-review-skills",
       "reason": "recheck em 7d"
     },
@@ -930,11 +1225,23 @@
       "reason": "status=rejected"
     },
     {
+      "repo": "kairyou/agent-tools",
+      "reason": "recheck em 7d"
+    },
+    {
       "repo": "kali20gakki/msagent",
       "reason": "status=rejected"
     },
     {
       "repo": "kbarbel640-del/skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "majiayu000/claude-skill-registry",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "meltedinhex/analyst-ai-pack",
       "reason": "recheck em 7d"
     },
     {
@@ -960,8 +1267,281 @@
     {
       "repo": "nullptrx/pangle_flutter",
       "reason": "status=rejected"
+    },
+    {
+      "repo": "odinfree/storm-ecdsa-harness",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "opendatalab/mineru-ecosystem",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "orlandoneto/agent-skills",
+      "reason": "espelho próprio"
+    },
+    {
+      "repo": "ostikwhy-blip/claude-code-handoff-skill",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "pearyj/sillytavern-cards-skill",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "ploi/ploi-php-sdk",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "plurigrid/asi",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "publicdotcom/claw-skill-public-dot-com",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "shaowen-ye/manuscript-review-skill",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "sharepoint/sharepoint-html",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "sstklen/infinite-gratitude",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "sxuan-coder/alibaba-java-development-guide",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "systemtce/dify-skills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "tbdavid2019/openclaw-docs-skill",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "tengj/article-poster-generator",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "timoncool/civitai-mcp-ultimate",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "vinceglakas/receipt-pattern",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "wsbm393/fable-skill",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "yixiajack/dating-master-skill",
+      "reason": "status=rejected"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "repo": "aaaaqwq/openclaw-team",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "amidvoshakul/opencode-secops-blueprint",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "aratkruglik/claude-sdlc",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "astroville/sprout",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "bg-szy/top-skills",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "bsoc-bitbyte/battleground-mobile-jabalpur",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "cbbkrd-tech/jl-finishes",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "cloudthinker-ai/cloudskills",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "cruxexperts/localsetup",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "dake69/ai-lead",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "dangquangse/team-development-skills",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "enesmeyzin98/meridian",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "engrahmadhsn/jobpilot-autonomous-job-search-application-agent",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "expecho/agent42",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "garochee33/dsh",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "gchittora/pulsetrack",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "hesitantt/tt-cursor-plugins",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "infinition/laruche",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "jcasnellie69/homelab-config",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "lam-bui-tech/ai-agent-for-sales",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "lttr/claude-marketplace",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "luciano-stefano-meloclaps/platform-argentum",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "lza6/armor-piercing-system-prompts",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "majiayu000/claude-skill-registry-data",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "maoyaoweii/file-swarm",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "meirborowski/lodestone",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "mmaideveloper/aiarchitecttoolkit",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "mouadja02/skills",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "n2g7/agent-skills",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "nagarenegishi/job-application-tracker",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "neuralblitz/ncx",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "nota-america/forgecat-agent-profiles",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "nvdigitalsolutions/mcp-ai-wpoos",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "recursor/inov8.design",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "rhinkle/mic-feedback-monitor",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "rogerprz/tony",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "samuelpatro/.claude",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "sarthkdobriyal/hisaabi",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "saswatdutta1310/anti-skills",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "smarter-dev/smarter-dev",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "softnanolab/softnano-plugins",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "thiepdientu/ls-wedding",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "thornbots/thornbots_workspace",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "timothywheelspro/antigravity-event-talks-app",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "tinh2/skills-hub-registry",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "trevorotts1/openclaw-onboarding",
+      "reason": "licença SPDX fora da allowlist / ausente"
+    },
+    {
+      "repo": "uiuc-kang-lab/rlvr_generalization_bounds",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "yandy-r/ystack",
+      "reason": "sem pasta skills/ com subdirs"
+    },
+    {
+      "repo": "zaheer037/job-search",
+      "reason": "sem pasta skills/ com subdirs"
+    }
+  ],
   "note": "Descoberta GitHub-only. Google/SERP = fora. Banco grande = futuro."
 }
