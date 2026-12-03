@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T13:13:33.502Z",
+  "updatedAt": "2026-12-03T20:25:27.012Z",
   "policyVersion": 1,
   "note": "Fontes descobertas automaticamente. Crawl mescla com policy.sourcesAllowlist. Postgres = futuro.",
   "sources": [
@@ -145,7 +145,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-26"
+      "discoveredAt": "2026-12-03"
     },
     {
       "id": "discovered-agentskillexchange-skills",
@@ -181,7 +181,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-26"
+      "discoveredAt": "2026-12-03"
     },
     {
       "id": "discovered-ahacker-1-cre-agent-skills",
@@ -289,7 +289,7 @@
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
-      "discoveredAt": "2026-11-26"
+      "discoveredAt": "2026-12-03"
     },
     {
       "id": "discovered-alibaba-skill-up",
@@ -388,7 +388,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-26"
+      "discoveredAt": "2026-12-03"
     },
     {
       "id": "discovered-ar9av-obsidian-wiki",
@@ -460,7 +460,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-26"
+      "discoveredAt": "2026-12-03"
     },
     {
       "id": "discovered-b1rdmania-hinge-profile-optimizer",
@@ -478,7 +478,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-26"
+      "discoveredAt": "2026-12-03"
     },
     {
       "id": "discovered-benmonopoli-open-recruit",
@@ -487,7 +487,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-26"
+      "discoveredAt": "2026-12-03"
     },
     {
       "id": "discovered-bintzgavin-helios",
