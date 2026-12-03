@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T15:57:06.791Z",
+  "updatedAt": "2026-12-03T13:13:33.502Z",
   "note": "Cache de descoberta (repos/queries). Postgres/Redis = futuro se volume exigir.",
   "queries": {
     "code-skill-md-skills-path": {
@@ -9,9 +9,9 @@
       "done": true
     },
     "code-skill-md": {
-      "lastPage": 9,
-      "lastRunAt": "2026-12-02T15:56:11.719Z",
-      "done": false
+      "lastPage": 10,
+      "lastRunAt": "2026-12-03T13:13:03.320Z",
+      "done": true
     },
     "repo-topic-agent-skills": {
       "lastPage": 10,
@@ -32,7 +32,7 @@
   "repos": {
     "addyosmani/agent-skills": {
       "firstSeenAt": "2026-11-12T18:46:12.854Z",
-      "lastCheckedAt": "2026-12-02T15:56:19.182Z",
+      "lastCheckedAt": "2026-12-03T13:13:10.795Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -195,7 +195,7 @@
     },
     "anthropics/skills": {
       "firstSeenAt": "2026-11-12T18:46:29.019Z",
-      "lastCheckedAt": "2026-12-02T15:56:20.883Z",
+      "lastCheckedAt": "2026-12-03T13:13:11.590Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -567,7 +567,7 @@
     },
     "aaron-he-zhu/aaron-marketing-skills": {
       "firstSeenAt": "2026-11-13T18:28:46.044Z",
-      "lastCheckedAt": "2026-12-02T15:56:19.182Z",
+      "lastCheckedAt": "2026-12-03T13:13:10.795Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -3213,6 +3213,314 @@
       "skillsPathOk": false,
       "stars": 0,
       "pushedAt": "2026-10-04T19:04:17Z"
+    },
+    "12505011/agent-workspace": {
+      "firstSeenAt": "2026-12-03T13:13:09.823Z",
+      "lastCheckedAt": "2026-12-03T13:13:10.795Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 0,
+      "pushedAt": "2026-10-21T02:38:07Z"
+    },
+    "angriff36/task-orchestrator": {
+      "firstSeenAt": "2026-12-03T13:13:10.795Z",
+      "lastCheckedAt": "2026-12-03T13:13:11.590Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "skillsPathOk": false,
+      "stars": 0,
+      "pushedAt": "2025-12-22T06:00:28Z"
+    },
+    "auto-skiller/plugboot": {
+      "firstSeenAt": "2026-12-03T13:13:11.590Z",
+      "lastCheckedAt": "2026-12-03T13:13:12.470Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 1,
+      "pushedAt": "2026-07-14T11:35:12Z"
+    },
+    "cwowhappy/portfolio-management": {
+      "firstSeenAt": "2026-12-03T13:13:12.471Z",
+      "lastCheckedAt": "2026-12-03T13:13:13.225Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 0,
+      "pushedAt": "2026-10-24T12:16:15Z"
+    },
+    "david-li0406/meta-skill-evloving": {
+      "firstSeenAt": "2026-12-03T13:13:13.225Z",
+      "lastCheckedAt": "2026-12-03T13:13:14.069Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 6,
+      "pushedAt": "2026-07-14T07:06:08Z"
+    },
+    "fiscfed9/cli": {
+      "firstSeenAt": "2026-12-03T13:13:14.069Z",
+      "lastCheckedAt": "2026-12-03T13:13:14.904Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 1,
+      "pushedAt": "2026-05-19T22:46:36Z"
+    },
+    "flyfiref/personalagentapp": {
+      "firstSeenAt": "2026-12-03T13:13:14.905Z",
+      "lastCheckedAt": "2026-12-03T13:13:15.768Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 0,
+      "pushedAt": "2026-07-10T11:04:31Z"
+    },
+    "ibragimov-oasis/vibe-coder": {
+      "firstSeenAt": "2026-12-03T13:13:15.768Z",
+      "lastCheckedAt": "2026-12-03T13:13:16.582Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 3,
+      "pushedAt": "2026-06-24T08:31:18Z"
+    },
+    "jacksonemmerich/farmapub": {
+      "firstSeenAt": "2026-12-03T13:13:16.582Z",
+      "lastCheckedAt": "2026-12-03T13:13:17.436Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 0,
+      "pushedAt": "2026-03-04T19:31:17Z"
+    },
+    "jaysonpantollana/citadel": {
+      "firstSeenAt": "2026-12-03T13:13:17.436Z",
+      "lastCheckedAt": "2026-12-03T13:13:18.404Z",
+      "status": "rejected",
+      "reason": "licença SPDX fora da allowlist / ausente",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": true,
+      "stars": 0,
+      "pushedAt": "2026-09-26T13:07:07Z"
+    },
+    "keenanario/3d-generated-ai-evaluation": {
+      "firstSeenAt": "2026-12-03T13:13:18.404Z",
+      "lastCheckedAt": "2026-12-03T13:13:19.258Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 0,
+      "pushedAt": "2026-12-01T03:39:45Z"
+    },
+    "kensan196948g/construction-enterprise-operating-platform": {
+      "firstSeenAt": "2026-12-03T13:13:19.258Z",
+      "lastCheckedAt": "2026-12-03T13:13:20.127Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 0,
+      "pushedAt": "2026-11-28T10:55:11Z"
+    },
+    "kvn8888/openfoodjournal": {
+      "firstSeenAt": "2026-12-03T13:13:20.127Z",
+      "lastCheckedAt": "2026-12-03T13:13:20.994Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 6,
+      "pushedAt": "2026-12-03T08:34:34Z"
+    },
+    "marcoemrich/agentic_coding_lab": {
+      "firstSeenAt": "2026-12-03T13:13:20.994Z",
+      "lastCheckedAt": "2026-12-03T13:13:21.842Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "skillsPathOk": false,
+      "stars": 57,
+      "pushedAt": "2026-11-13T12:29:28Z"
+    },
+    "micsapp/micstec-skills": {
+      "firstSeenAt": "2026-12-03T13:13:21.842Z",
+      "lastCheckedAt": "2026-12-03T13:13:22.678Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 5,
+      "pushedAt": "2026-03-20T03:24:18Z"
+    },
+    "nbnet/btm": {
+      "firstSeenAt": "2026-12-03T13:13:22.678Z",
+      "lastCheckedAt": "2026-12-03T13:13:23.483Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "skillsPathOk": false,
+      "stars": 7,
+      "pushedAt": "2026-12-03T09:46:15Z"
+    },
+    "nbnet/chaindev": {
+      "firstSeenAt": "2026-12-03T13:13:23.483Z",
+      "lastCheckedAt": "2026-12-03T13:13:24.390Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 2,
+      "pushedAt": "2026-12-03T09:46:20Z"
+    },
+    "neuralblitz/agent-gateway": {
+      "firstSeenAt": "2026-12-03T13:13:24.390Z",
+      "lastCheckedAt": "2026-12-03T13:13:25.196Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 2,
+      "pushedAt": "2026-12-03T06:56:56Z"
+    },
+    "omega-bred/bluebubbles-chatgpt-agent": {
+      "firstSeenAt": "2026-12-03T13:13:25.196Z",
+      "lastCheckedAt": "2026-12-03T13:13:26.132Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 9,
+      "pushedAt": "2026-12-03T00:24:48Z"
+    },
+    "rust-util-collections/mmdb": {
+      "firstSeenAt": "2026-12-03T13:13:26.132Z",
+      "lastCheckedAt": "2026-12-03T13:13:26.956Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "skillsPathOk": false,
+      "stars": 6,
+      "pushedAt": "2026-12-03T09:45:42Z"
+    },
+    "rust-util-collections/vsdb": {
+      "firstSeenAt": "2026-12-03T13:13:26.956Z",
+      "lastCheckedAt": "2026-12-03T13:13:27.820Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "skillsPathOk": false,
+      "stars": 30,
+      "pushedAt": "2026-12-03T09:45:46Z"
+    },
+    "sbarteau2022/metasuperintelligencelabs-globalhack-a-thon-solodevtrack": {
+      "firstSeenAt": "2026-12-03T13:13:27.820Z",
+      "lastCheckedAt": "2026-12-03T13:13:28.639Z",
+      "status": "rejected",
+      "reason": "licença SPDX fora da allowlist / ausente",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": true,
+      "stars": 0,
+      "pushedAt": "2026-11-18T19:06:05Z"
+    },
+    "sdf-01/gloriousagentskills": {
+      "firstSeenAt": "2026-12-03T13:13:28.639Z",
+      "lastCheckedAt": "2026-12-03T13:13:29.445Z",
+      "status": "dynamic",
+      "reason": "adicionado a dynamic-sources",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "skillsPathOk": true,
+      "stars": 0,
+      "pushedAt": "2026-12-02T22:05:32Z"
+    },
+    "seedds/epub_player": {
+      "firstSeenAt": "2026-12-03T13:13:29.445Z",
+      "lastCheckedAt": "2026-12-03T13:13:30.244Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 11,
+      "pushedAt": "2026-10-15T07:27:32Z"
+    },
+    "speakmancip/speakmanai-cc": {
+      "firstSeenAt": "2026-12-03T13:13:30.244Z",
+      "lastCheckedAt": "2026-12-03T13:13:31.053Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 0,
+      "pushedAt": "2026-10-17T22:08:16Z"
+    },
+    "suriya-kodehode/angular": {
+      "firstSeenAt": "2026-12-03T13:13:31.053Z",
+      "lastCheckedAt": "2026-12-03T13:13:31.821Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 0,
+      "pushedAt": "2026-05-29T21:36:34Z"
+    },
+    "xtofuub/openrecon-ios": {
+      "firstSeenAt": "2026-12-03T13:13:31.821Z",
+      "lastCheckedAt": "2026-12-03T13:13:32.654Z",
+      "status": "rejected",
+      "reason": "licença SPDX fora da allowlist / ausente",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": true,
+      "stars": 0,
+      "pushedAt": "2026-09-04T00:15:31Z"
+    },
+    "zalamancer/autostudio": {
+      "firstSeenAt": "2026-12-03T13:13:32.654Z",
+      "lastCheckedAt": "2026-12-03T13:13:33.497Z",
+      "status": "rejected",
+      "reason": "sem pasta skills/ com subdirs",
+      "path": "skills",
+      "defaultLicense": null,
+      "skillsPathOk": false,
+      "stars": 0,
+      "pushedAt": "2026-09-02T18:08:58Z"
     }
   }
 }

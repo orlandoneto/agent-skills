@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T15:57:06.791Z",
+  "updatedAt": "2026-12-03T13:13:33.502Z",
   "policyVersion": 1,
   "note": "Fontes descobertas automaticamente. Crawl mescla com policy.sourcesAllowlist. Postgres = futuro.",
   "sources": [
@@ -722,6 +722,15 @@
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-11-29"
+    },
+    {
+      "id": "discovered-sdf-01-gloriousagentskills",
+      "type": "github-repo-skills",
+      "repo": "sdf-01/gloriousagentskills",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-12-03"
     },
     {
       "id": "discovered-shivamchopra7-claude-skill-directory",
