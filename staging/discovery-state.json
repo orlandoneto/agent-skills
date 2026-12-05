@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T02:14:32.813Z",
+  "updatedAt": "2026-12-05T19:10:44.887Z",
   "note": "Cache de descoberta (repos/queries). Postgres/Redis = futuro se volume exigir.",
   "queries": {
     "code-skill-md-skills-path": {
@@ -32,7 +32,7 @@
   "repos": {
     "addyosmani/agent-skills": {
       "firstSeenAt": "2026-11-12T18:46:12.854Z",
-      "lastCheckedAt": "2026-12-05T02:14:26.249Z",
+      "lastCheckedAt": "2026-12-05T19:10:40.000Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -567,7 +567,7 @@
     },
     "aaron-he-zhu/aaron-marketing-skills": {
       "firstSeenAt": "2026-11-13T18:28:46.044Z",
-      "lastCheckedAt": "2026-12-05T02:14:26.249Z",
+      "lastCheckedAt": "2026-12-05T19:10:39.132Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -774,13 +774,13 @@
     },
     "aiscientists-dev/flowtrace": {
       "firstSeenAt": "2026-11-14T00:39:32.821Z",
-      "lastCheckedAt": "2026-11-28T02:28:32.339Z",
+      "lastCheckedAt": "2026-12-05T19:10:44.111Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 484,
+      "stars": 482,
       "pushedAt": "2026-06-09T14:47:07Z"
     },
     "aiskillstore/marketplace": {
@@ -796,14 +796,14 @@
     },
     "ajnart/self-host": {
       "firstSeenAt": "2026-11-14T00:39:34.700Z",
-      "lastCheckedAt": "2026-11-28T02:28:33.134Z",
+      "lastCheckedAt": "2026-12-05T19:10:44.879Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "skillsPathOk": true,
-      "stars": 1606,
-      "pushedAt": "2026-11-25T15:15:08Z"
+      "stars": 1610,
+      "pushedAt": "2026-12-01T19:31:34Z"
     },
     "aktsmm/agent-skills": {
       "firstSeenAt": "2026-11-14T00:39:35.519Z",
@@ -950,14 +950,14 @@
     },
     "917dhj/deeppapernote": {
       "firstSeenAt": "2026-11-14T16:55:13.999Z",
-      "lastCheckedAt": "2026-11-28T18:45:19.101Z",
+      "lastCheckedAt": "2026-12-05T19:10:39.132Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 1460,
-      "pushedAt": "2026-11-28T10:34:44Z"
+      "stars": 1475,
+      "pushedAt": "2026-12-04T13:42:35Z"
     },
     "acciowork/agent-skills": {
       "firstSeenAt": "2026-11-14T16:55:14.797Z",
@@ -972,35 +972,35 @@
     },
     "adithya-s-k/manim_skill": {
       "firstSeenAt": "2026-11-14T16:55:15.604Z",
-      "lastCheckedAt": "2026-11-28T18:45:19.928Z",
+      "lastCheckedAt": "2026-12-05T19:10:40.811Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 1378,
+      "stars": 1408,
       "pushedAt": "2026-01-23T16:30:42Z"
     },
     "aedev-tools/adobe-agent-skills": {
       "firstSeenAt": "2026-11-14T16:55:16.460Z",
-      "lastCheckedAt": "2026-11-28T18:45:20.832Z",
+      "lastCheckedAt": "2026-12-05T19:10:41.609Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "skillsPathOk": true,
-      "stars": 120,
+      "stars": 121,
       "pushedAt": "2026-03-02T10:04:41Z"
     },
     "aerovato/container": {
       "firstSeenAt": "2026-11-14T16:55:17.267Z",
-      "lastCheckedAt": "2026-11-28T18:45:21.654Z",
+      "lastCheckedAt": "2026-12-05T19:10:42.347Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "BSD-3-Clause",
       "skillsPathOk": true,
-      "stars": 392,
+      "stars": 390,
       "pushedAt": "2026-10-23T04:08:31Z"
     },
     "agamm/claude-code-owasp": {
@@ -1060,14 +1060,14 @@
     },
     "aidevgtm/gtm-cofounder": {
       "firstSeenAt": "2026-11-14T16:55:22.384Z",
-      "lastCheckedAt": "2026-11-28T18:45:22.513Z",
+      "lastCheckedAt": "2026-12-05T19:10:43.192Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 344,
-      "pushedAt": "2026-11-23T18:24:24Z"
+      "stars": 348,
+      "pushedAt": "2026-11-30T19:27:25Z"
     },
     "aipexstudio/aipex": {
       "firstSeenAt": "2026-11-14T16:55:23.220Z",
@@ -2248,7 +2248,7 @@
     },
     "abpaul/phxstack": {
       "firstSeenAt": "2026-11-28T02:28:30.609Z",
-      "lastCheckedAt": "2026-11-28T02:28:31.448Z",
+      "lastCheckedAt": "2026-12-05T19:10:40.000Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",

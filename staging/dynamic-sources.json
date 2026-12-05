@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:14:32.813Z",
+  "updatedAt": "2026-12-05T19:10:44.887Z",
   "policyVersion": 1,
   "note": "Fontes descobertas automaticamente. Crawl mescla com policy.sourcesAllowlist. Postgres = futuro.",
   "sources": [
@@ -37,7 +37,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-28"
+      "discoveredAt": "2026-12-05"
     },
     {
       "id": "discovered-a554b554-reactant",
@@ -55,7 +55,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-28"
+      "discoveredAt": "2026-12-05"
     },
     {
       "id": "discovered-addyosmani-web-quality-skills",
@@ -73,7 +73,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-28"
+      "discoveredAt": "2026-12-05"
     },
     {
       "id": "discovered-adrianco-retort",
@@ -91,7 +91,7 @@
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
-      "discoveredAt": "2026-11-28"
+      "discoveredAt": "2026-12-05"
     },
     {
       "id": "discovered-aerospike-agent-skills",
@@ -109,7 +109,7 @@
       "path": "skills",
       "defaultLicense": "BSD-3-Clause",
       "enabled": true,
-      "discoveredAt": "2026-11-28"
+      "discoveredAt": "2026-12-05"
     },
     {
       "id": "discovered-aetheria-labs1-storefront-skills",
@@ -208,7 +208,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-28"
+      "discoveredAt": "2026-12-05"
     },
     {
       "id": "discovered-aiscientists-dev-flowtrace",
@@ -217,7 +217,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-28"
+      "discoveredAt": "2026-12-05"
     },
     {
       "id": "discovered-aiworkskills-wechat-article-skills",
@@ -235,7 +235,7 @@
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
-      "discoveredAt": "2026-11-28"
+      "discoveredAt": "2026-12-05"
     },
     {
       "id": "discovered-ajtazer-heckit",
