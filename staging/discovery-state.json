@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T19:39:36.398Z",
+  "updatedAt": "2026-12-05T02:14:32.813Z",
   "note": "Cache de descoberta (repos/queries). Postgres/Redis = futuro se volume exigir.",
   "queries": {
     "code-skill-md-skills-path": {
@@ -32,7 +32,7 @@
   "repos": {
     "addyosmani/agent-skills": {
       "firstSeenAt": "2026-11-12T18:46:12.854Z",
-      "lastCheckedAt": "2026-12-04T19:39:30.939Z",
+      "lastCheckedAt": "2026-12-05T02:14:26.249Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -545,7 +545,7 @@
     },
     "0xintuition/agent-skills": {
       "firstSeenAt": "2026-11-13T18:28:44.143Z",
-      "lastCheckedAt": "2026-11-27T19:52:42.000Z",
+      "lastCheckedAt": "2026-12-05T02:14:26.249Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -567,7 +567,7 @@
     },
     "aaron-he-zhu/aaron-marketing-skills": {
       "firstSeenAt": "2026-11-13T18:28:46.044Z",
-      "lastCheckedAt": "2026-12-04T19:39:30.939Z",
+      "lastCheckedAt": "2026-12-05T02:14:26.249Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -587,7 +587,7 @@
     },
     "aerospike/agent-skills": {
       "firstSeenAt": "2026-11-13T18:28:47.054Z",
-      "lastCheckedAt": "2026-11-27T19:52:43.556Z",
+      "lastCheckedAt": "2026-12-05T02:14:28.142Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -598,14 +598,14 @@
     },
     "agent-skills-hub/agent-skills-hub": {
       "firstSeenAt": "2026-11-13T18:28:47.991Z",
-      "lastCheckedAt": "2026-11-27T19:52:44.592Z",
+      "lastCheckedAt": "2026-12-05T02:14:29.293Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 138,
-      "pushedAt": "2026-10-02T09:16:02Z"
+      "stars": 142,
+      "pushedAt": "2026-12-01T05:09:30Z"
     },
     "agent37-platform/agent37-skills-collection": {
       "firstSeenAt": "2026-11-13T18:28:49.089Z",
@@ -620,35 +620,35 @@
     },
     "agricidaniel/claude-blog": {
       "firstSeenAt": "2026-11-13T18:28:50.038Z",
-      "lastCheckedAt": "2026-11-27T19:52:45.409Z",
+      "lastCheckedAt": "2026-12-05T02:14:30.199Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 2872,
-      "pushedAt": "2026-11-03T00:20:12Z"
+      "stars": 2985,
+      "pushedAt": "2026-12-03T01:29:39Z"
     },
     "ahacker-1/cre-agent-skills": {
       "firstSeenAt": "2026-11-13T18:28:50.897Z",
-      "lastCheckedAt": "2026-11-27T19:52:46.312Z",
+      "lastCheckedAt": "2026-12-05T02:14:31.112Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "skillsPathOk": true,
-      "stars": 146,
+      "stars": 153,
       "pushedAt": "2026-09-02T00:54:26Z"
     },
     "aiworkskills/wechat-article-skills": {
       "firstSeenAt": "2026-11-13T18:28:51.810Z",
-      "lastCheckedAt": "2026-11-27T19:52:47.102Z",
+      "lastCheckedAt": "2026-12-05T02:14:31.948Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "skillsPathOk": true,
-      "stars": 773,
+      "stars": 789,
       "pushedAt": "2026-09-23T01:36:09Z"
     },
     "alchaincyf/huashu-md-html": {
@@ -697,14 +697,14 @@
     },
     "amelnagdy/delegate-skills": {
       "firstSeenAt": "2026-11-13T18:28:56.623Z",
-      "lastCheckedAt": "2026-11-27T19:52:48.718Z",
+      "lastCheckedAt": "2026-12-05T02:14:32.806Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 2670,
-      "pushedAt": "2026-11-14T20:10:36Z"
+      "stars": 2701,
+      "pushedAt": "2026-12-02T11:14:59Z"
     },
     "ar9av/paperorchestra": {
       "firstSeenAt": "2026-11-13T18:28:57.507Z",
@@ -2215,14 +2215,14 @@
     },
     "adrianco/retort": {
       "firstSeenAt": "2026-11-27T19:52:42.000Z",
-      "lastCheckedAt": "2026-11-27T19:52:42.789Z",
+      "lastCheckedAt": "2026-12-05T02:14:27.139Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "skillsPathOk": true,
-      "stars": 212,
-      "pushedAt": "2026-11-27T17:03:08Z"
+      "stars": 216,
+      "pushedAt": "2026-12-04T23:37:52Z"
     },
     "altrupets/monorepo": {
       "firstSeenAt": "2026-11-27T19:52:47.102Z",
