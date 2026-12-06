@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:10:44.887Z",
+  "updatedAt": "2026-12-06T01:27:42.558Z",
   "policyVersion": 1,
   "note": "Fontes descobertas automaticamente. Crawl mescla com policy.sourcesAllowlist. Postgres = futuro.",
   "sources": [
@@ -271,7 +271,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-28"
+      "discoveredAt": "2026-12-06"
     },
     {
       "id": "discovered-algorand-devrel-algorand-agent-skills",
@@ -280,7 +280,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-28"
+      "discoveredAt": "2026-12-06"
     },
     {
       "id": "discovered-alibaba-open-code-review",
@@ -298,7 +298,7 @@
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
-      "discoveredAt": "2026-11-28"
+      "discoveredAt": "2026-12-06"
     },
     {
       "id": "discovered-amelnagdy-delegate-skills",
@@ -325,7 +325,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-28"
+      "discoveredAt": "2026-12-06"
     },
     {
       "id": "discovered-andyhuo520-vibe-knowledge",
@@ -334,7 +334,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-28"
+      "discoveredAt": "2026-12-06"
     },
     {
       "id": "discovered-anombyte93-prd-taskmaster",
@@ -343,7 +343,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-28"
+      "discoveredAt": "2026-12-06"
     },
     {
       "id": "discovered-antfu-skills",
@@ -361,7 +361,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-28"
+      "discoveredAt": "2026-12-06"
     },
     {
       "id": "discovered-antvis-l7",
@@ -379,7 +379,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-28"
+      "discoveredAt": "2026-12-06"
     },
     {
       "id": "discovered-appllama-appllama-skills",
