@@ -2,72 +2,72 @@
   "date": "2026-12-06",
   "newDynamic": [
     {
-      "id": "discovered-alexyc9381-court-skill",
+      "id": "discovered-a554b554-reactant",
       "type": "github-repo-skills",
-      "repo": "alexyc9381/court-skill",
+      "repo": "a554b554/reactant",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-12-06"
     },
     {
-      "id": "discovered-algorand-devrel-algorand-agent-skills",
+      "id": "discovered-arch3rpro-1panel-appstore",
       "type": "github-repo-skills",
-      "repo": "algorand-devrel/algorand-agent-skills",
+      "repo": "arch3rpro/1panel-appstore",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-12-06"
     },
     {
-      "id": "discovered-alibaba-skill-up",
+      "id": "discovered-ark0n-codeman",
       "type": "github-repo-skills",
-      "repo": "alibaba/skill-up",
+      "repo": "ark0n/codeman",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-12-06"
+    },
+    {
+      "id": "discovered-aronhy-tiktok-agent-skills",
+      "type": "github-repo-skills",
+      "repo": "aronhy/tiktok-agent-skills",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-12-06"
+    },
+    {
+      "id": "discovered-bintzgavin-helios",
+      "type": "github-repo-skills",
+      "repo": "bintzgavin/helios",
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
       "discoveredAt": "2026-12-06"
     },
     {
-      "id": "discovered-ancoleman-ai-design-components",
+      "id": "discovered-borenchan-sdkmate",
       "type": "github-repo-skills",
-      "repo": "ancoleman/ai-design-components",
+      "repo": "borenchan/sdkmate",
+      "path": "skills",
+      "defaultLicense": "Apache-2.0",
+      "enabled": true,
+      "discoveredAt": "2026-12-06"
+    },
+    {
+      "id": "discovered-callstackincubator-agent-skills",
+      "type": "github-repo-skills",
+      "repo": "callstackincubator/agent-skills",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2026-12-06"
     },
     {
-      "id": "discovered-andyhuo520-vibe-knowledge",
+      "id": "discovered-danielsuo117-velocitai",
       "type": "github-repo-skills",
-      "repo": "andyhuo520/vibe-knowledge",
-      "path": "skills",
-      "defaultLicense": "MIT",
-      "enabled": true,
-      "discoveredAt": "2026-12-06"
-    },
-    {
-      "id": "discovered-anombyte93-prd-taskmaster",
-      "type": "github-repo-skills",
-      "repo": "anombyte93/prd-taskmaster",
-      "path": "skills",
-      "defaultLicense": "MIT",
-      "enabled": true,
-      "discoveredAt": "2026-12-06"
-    },
-    {
-      "id": "discovered-antvis-ava",
-      "type": "github-repo-skills",
-      "repo": "antvis/ava",
-      "path": "skills",
-      "defaultLicense": "MIT",
-      "enabled": true,
-      "discoveredAt": "2026-12-06"
-    },
-    {
-      "id": "discovered-anysiteio-agent-skills",
-      "type": "github-repo-skills",
-      "repo": "anysiteio/agent-skills",
+      "repo": "danielsuo117/velocitai",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
@@ -76,52 +76,52 @@
   ],
   "inspected": [
     {
-      "repo": "alexyc9381/court-skill",
+      "repo": "a554b554/reactant",
       "skillsPathOk": true,
       "license": "MIT",
-      "stars": 496
+      "stars": 54
     },
     {
-      "repo": "algorand-devrel/algorand-agent-skills",
+      "repo": "arch3rpro/1panel-appstore",
       "skillsPathOk": true,
       "license": "MIT",
-      "stars": 34
+      "stars": 241
     },
     {
-      "repo": "alibaba/skill-up",
+      "repo": "ark0n/codeman",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 864
+    },
+    {
+      "repo": "aronhy/tiktok-agent-skills",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 199
+    },
+    {
+      "repo": "bintzgavin/helios",
       "skillsPathOk": true,
       "license": "Apache-2.0",
-      "stars": 1545
+      "stars": 138
     },
     {
-      "repo": "ancoleman/ai-design-components",
+      "repo": "borenchan/sdkmate",
       "skillsPathOk": true,
-      "license": "MIT",
-      "stars": 538
+      "license": "Apache-2.0",
+      "stars": 192
     },
     {
-      "repo": "andyhuo520/vibe-knowledge",
+      "repo": "callstackincubator/agent-skills",
       "skillsPathOk": true,
       "license": "MIT",
-      "stars": 1053
+      "stars": 1724
     },
     {
-      "repo": "anombyte93/prd-taskmaster",
+      "repo": "danielsuo117/velocitai",
       "skillsPathOk": true,
       "license": "MIT",
-      "stars": 613
-    },
-    {
-      "repo": "antvis/ava",
-      "skillsPathOk": true,
-      "license": "MIT",
-      "stars": 1700
-    },
-    {
-      "repo": "anysiteio/agent-skills",
-      "skillsPathOk": true,
-      "license": "MIT",
-      "stars": 20
+      "stars": 158
     }
   ],
   "skipped": [
@@ -163,10 +163,6 @@
     },
     {
       "repo": "917dhj/deeppapernote",
-      "reason": "recheck em 7d"
-    },
-    {
-      "repo": "a554b554/reactant",
       "reason": "recheck em 7d"
     },
     {
@@ -474,11 +470,23 @@
       "reason": "status=rejected"
     },
     {
+      "repo": "alexyc9381/court-skill",
+      "reason": "recheck em 7d"
+    },
+    {
       "repo": "algoderiv/agent-skills",
       "reason": "status=rejected"
     },
     {
+      "repo": "algorand-devrel/algorand-agent-skills",
+      "reason": "recheck em 7d"
+    },
+    {
       "repo": "alibaba/open-code-review",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "alibaba/skill-up",
       "reason": "recheck em 7d"
     },
     {
@@ -522,8 +530,16 @@
       "reason": "status=rejected"
     },
     {
+      "repo": "ancoleman/ai-design-components",
+      "reason": "recheck em 7d"
+    },
+    {
       "repo": "andrefetch/postal",
       "reason": "status=rejected"
+    },
+    {
+      "repo": "andyhuo520/vibe-knowledge",
+      "reason": "recheck em 7d"
     },
     {
       "repo": "angriff36/task-orchestrator",
@@ -532,6 +548,10 @@
     {
       "repo": "ankaboot-source/supabase-selfhost-ops",
       "reason": "status=rejected"
+    },
+    {
+      "repo": "anombyte93/prd-taskmaster",
+      "reason": "recheck em 7d"
     },
     {
       "repo": "answerzhao/agent-skills",
@@ -550,8 +570,248 @@
       "reason": "status=rejected"
     },
     {
+      "repo": "antvis/ava",
+      "reason": "recheck em 7d"
+    },
+    {
       "repo": "antvis/l7",
       "reason": "recheck em 7d"
+    },
+    {
+      "repo": "anysiteio/agent-skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "apify/agent-skills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "appllama/appllama-skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "ar9av/obsidian-wiki",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "ar9av/paperorchestra",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "aratkruglik/claude-sdlc",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "archibate/dotfiles-opencode",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "arindam200/cc-lens",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "arjun988/blender-skills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "arpitg1304/robotics-agent-skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "asadbekxodjayev/asadbeks-skills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "assafkip/research-mode",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "astroville/sprout",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "atoms-studio/nuxt-swiftsearch",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "auth0/agent-skills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "authrain-cloud-abdullahformuli/telnyx-ai",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "auto-skiller/plugboot",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "autoclaw-cc/xiaohongshu-skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "automattic/agent-skills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "axiosleo/node-orm-mysql",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "ayghri/i-have-adhd",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "b1rdmania/hinge-profile-optimizer",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "backnotprop/pstack",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "bangbuilds/code-poem-film",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "bdm-15/capture-insights",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "beamuswayne/simp-skill",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "benchflow-ai/skillsbench-trajectories",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "benmonopoli/open-recruit",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "bg-szy/top-skills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "blader/humanizer",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "block/agent-skills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "blockscout/agent-skills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "borys-t-majewski/ai_devs_4_training",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "bossax/arun-creagy",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "browser-act/skills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "bsoc-bitbyte/battleground-mobile-jabalpur",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "btseytlin/ultrapack",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "bzd6661/wechat-article-for-ai",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "callmetechnophile/skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "camillescholtz/swmpc",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "cangtianhuang/humanizer-academic-zh",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "carmel-labs-inc/agentstatus-mcp-index",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "cbbkrd-tech/jl-finishes",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "cheneeheng/ceh-claude-code-library",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "chimeranext/flutter-boilerplate-monorepo-template",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "claude-skills/sveltekit-svelte5-tailwind-skill",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "clockless-org/html-anything",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "cloudthinker-ai/cloudskills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "cockpit-dev/cockpit",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "codehepta/net10-skills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "comeonoliver/skillshub",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "cruisediary/apple-app-review-skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "cruxexperts/localsetup",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "cwowhappy/portfolio-management",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "czyt1988/qwt",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "daizedong/self-evolve",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "dake69/ai-lead",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "dalroot/agentic-seo",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "dangquangse/team-development-skills",
+      "reason": "status=rejected"
     }
   ],
   "rejected": [],
