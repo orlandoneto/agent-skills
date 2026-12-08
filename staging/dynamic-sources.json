@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:43:35.493Z",
+  "updatedAt": "2026-12-08T00:25:01.628Z",
   "policyVersion": 1,
   "note": "Fontes descobertas automaticamente. Crawl mescla com policy.sourcesAllowlist. Postgres = futuro.",
   "sources": [
@@ -28,7 +28,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-08"
     },
     {
       "id": "discovered-917dhj-deeppapernote",
@@ -127,7 +127,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-08"
     },
     {
       "id": "discovered-agent-skills-hub-agent-skills-hub",
@@ -316,7 +316,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-08"
     },
     {
       "id": "discovered-ancoleman-ai-design-components",
@@ -442,7 +442,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-08"
     },
     {
       "id": "discovered-autoclaw-cc-xiaohongshu-skills",
@@ -451,7 +451,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-08"
     },
     {
       "id": "discovered-ayghri-i-have-adhd",
@@ -469,7 +469,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-08"
     },
     {
       "id": "discovered-backnotprop-pstack",
@@ -514,7 +514,7 @@
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-08"
     },
     {
       "id": "discovered-callstackincubator-agent-skills",
@@ -532,7 +532,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-08"
     },
     {
       "id": "discovered-cockpit-dev-cockpit",

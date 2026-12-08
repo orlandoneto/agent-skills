@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T01:43:35.493Z",
+  "updatedAt": "2026-12-08T00:25:01.628Z",
   "note": "Cache de descoberta (repos/queries). Postgres/Redis = futuro se volume exigir.",
   "queries": {
     "code-skill-md-skills-path": {
@@ -32,7 +32,7 @@
   "repos": {
     "addyosmani/agent-skills": {
       "firstSeenAt": "2026-11-12T18:46:12.854Z",
-      "lastCheckedAt": "2026-12-07T01:43:32.935Z",
+      "lastCheckedAt": "2026-12-08T00:24:54.929Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -195,7 +195,7 @@
     },
     "anthropics/skills": {
       "firstSeenAt": "2026-11-12T18:46:29.019Z",
-      "lastCheckedAt": "2026-12-07T01:43:32.935Z",
+      "lastCheckedAt": "2026-12-08T00:24:56.803Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -567,7 +567,7 @@
     },
     "aaron-he-zhu/aaron-marketing-skills": {
       "firstSeenAt": "2026-11-13T18:28:46.044Z",
-      "lastCheckedAt": "2026-12-07T01:43:32.935Z",
+      "lastCheckedAt": "2026-12-08T00:24:54.929Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -1390,7 +1390,7 @@
     },
     "24601/surreal-skills": {
       "firstSeenAt": "2026-11-15T23:45:04.390Z",
-      "lastCheckedAt": "2026-11-30T01:46:38.599Z",
+      "lastCheckedAt": "2026-12-08T00:24:54.929Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -1412,13 +1412,13 @@
     },
     "affitor/affiliate-skills": {
       "firstSeenAt": "2026-11-15T23:45:06.206Z",
-      "lastCheckedAt": "2026-11-30T01:46:39.407Z",
+      "lastCheckedAt": "2026-12-08T00:24:55.839Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 821,
+      "stars": 832,
       "pushedAt": "2026-10-19T19:33:03Z"
     },
     "albedo-tabai/lets-go-rss": {
@@ -1445,7 +1445,7 @@
     },
     "amstaff666/figma-pilot": {
       "firstSeenAt": "2026-11-15T23:45:08.530Z",
-      "lastCheckedAt": "2026-11-30T01:46:40.228Z",
+      "lastCheckedAt": "2026-12-08T00:24:56.803Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -1478,24 +1478,24 @@
     },
     "autoclaw-cc/xiaohongshu-skills": {
       "firstSeenAt": "2026-11-15T23:45:10.981Z",
-      "lastCheckedAt": "2026-11-30T01:46:40.995Z",
+      "lastCheckedAt": "2026-12-08T00:24:58.792Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 2072,
+      "stars": 2090,
       "pushedAt": "2026-05-23T16:14:45Z"
     },
     "b1rdmania/hinge-profile-optimizer": {
       "firstSeenAt": "2026-11-15T23:45:11.843Z",
-      "lastCheckedAt": "2026-11-30T01:46:41.740Z",
+      "lastCheckedAt": "2026-12-08T00:24:59.710Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 103,
+      "stars": 104,
       "pushedAt": "2026-11-28T11:32:07Z"
     },
     "bangbuilds/code-poem-film": {
@@ -2325,7 +2325,7 @@
     },
     "authrain-cloud-abdullahformuli/telnyx-ai": {
       "firstSeenAt": "2026-11-30T23:58:55.095Z",
-      "lastCheckedAt": "2026-11-30T23:58:55.915Z",
+      "lastCheckedAt": "2026-12-08T00:24:57.841Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -2369,14 +2369,14 @@
     },
     "callmetechnophile/skills": {
       "firstSeenAt": "2026-11-30T23:58:58.236Z",
-      "lastCheckedAt": "2026-11-30T23:58:59.018Z",
+      "lastCheckedAt": "2026-12-08T00:25:00.701Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "skillsPathOk": true,
       "stars": 0,
-      "pushedAt": "2026-11-29T17:22:13Z"
+      "pushedAt": "2026-12-07T06:22:20Z"
     },
     "camillescholtz/swmpc": {
       "firstSeenAt": "2026-11-30T23:58:59.018Z",
@@ -2391,14 +2391,14 @@
     },
     "carmel-labs-inc/agentstatus-mcp-index": {
       "firstSeenAt": "2026-11-30T23:58:59.803Z",
-      "lastCheckedAt": "2026-11-30T23:59:00.571Z",
+      "lastCheckedAt": "2026-12-08T00:25:01.623Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
       "stars": 1,
-      "pushedAt": "2026-11-30T05:16:11Z"
+      "pushedAt": "2026-12-07T06:20:17Z"
     },
     "cheneeheng/ceh-claude-code-library": {
       "firstSeenAt": "2026-11-30T23:59:00.571Z",
