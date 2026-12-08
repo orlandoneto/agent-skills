@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T00:25:01.628Z",
+  "updatedAt": "2026-12-08T06:38:52.623Z",
   "policyVersion": 1,
   "note": "Fontes descobertas automaticamente. Crawl mescla com policy.sourcesAllowlist. Postgres = futuro.",
   "sources": [
@@ -559,7 +559,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-08"
     },
     {
       "id": "discovered-dalroot-agentic-seo",
@@ -568,7 +568,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-08"
     },
     {
       "id": "discovered-danielsuo117-velocitai",
@@ -586,7 +586,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-08"
     },
     {
       "id": "discovered-endsi3g-the-uprising--trading-floor-",
@@ -595,7 +595,7 @@
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-08"
     },
     {
       "id": "discovered-espennilsen-pi",
@@ -604,7 +604,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-08"
     },
     {
       "id": "discovered-esscott1-job-search-assistant",
@@ -622,7 +622,7 @@
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-08"
     },
     {
       "id": "discovered-genomoncology-biomcp-release-rehearsal",
@@ -631,7 +631,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-08"
     },
     {
       "id": "discovered-godothub-godot-minigame",
@@ -676,7 +676,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-11-30"
+      "discoveredAt": "2026-12-08"
     },
     {
       "id": "discovered-majiayu000-claude-skill-registry",

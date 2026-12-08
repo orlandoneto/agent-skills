@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T00:25:01.628Z",
+  "updatedAt": "2026-12-08T06:38:52.623Z",
   "note": "Cache de descoberta (repos/queries). Postgres/Redis = futuro se volume exigir.",
   "queries": {
     "code-skill-md-skills-path": {
@@ -32,7 +32,7 @@
   "repos": {
     "addyosmani/agent-skills": {
       "firstSeenAt": "2026-11-12T18:46:12.854Z",
-      "lastCheckedAt": "2026-12-08T00:24:54.929Z",
+      "lastCheckedAt": "2026-12-08T06:38:45.860Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -195,7 +195,7 @@
     },
     "anthropics/skills": {
       "firstSeenAt": "2026-11-12T18:46:29.019Z",
-      "lastCheckedAt": "2026-12-08T00:24:56.803Z",
+      "lastCheckedAt": "2026-12-08T06:38:45.860Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -567,7 +567,7 @@
     },
     "aaron-he-zhu/aaron-marketing-skills": {
       "firstSeenAt": "2026-11-13T18:28:46.044Z",
-      "lastCheckedAt": "2026-12-08T00:24:54.929Z",
+      "lastCheckedAt": "2026-12-08T06:38:45.860Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -1621,7 +1621,7 @@
     },
     "espennilsen/pi": {
       "firstSeenAt": "2026-11-15T23:45:21.732Z",
-      "lastCheckedAt": "2026-11-30T01:46:42.513Z",
+      "lastCheckedAt": "2026-12-08T06:38:50.108Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -1632,14 +1632,14 @@
     },
     "forcedotcom/sf-skills": {
       "firstSeenAt": "2026-11-15T23:45:22.563Z",
-      "lastCheckedAt": "2026-11-30T01:46:43.298Z",
+      "lastCheckedAt": "2026-12-08T06:38:50.867Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "skillsPathOk": true,
-      "stars": 1199,
-      "pushedAt": "2026-11-27T10:21:16Z"
+      "stars": 1215,
+      "pushedAt": "2026-12-04T19:40:27Z"
     },
     "forter/agentic-readiness-guide": {
       "firstSeenAt": "2026-11-15T23:45:23.390Z",
@@ -1687,7 +1687,7 @@
     },
     "genomoncology/biomcp-release-rehearsal": {
       "firstSeenAt": "2026-11-15T23:45:26.551Z",
-      "lastCheckedAt": "2026-11-30T01:46:44.157Z",
+      "lastCheckedAt": "2026-12-08T06:38:51.744Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -1731,7 +1731,7 @@
     },
     "cruisediary/apple-app-review-skills": {
       "firstSeenAt": "2026-11-16T20:54:07.065Z",
-      "lastCheckedAt": "2026-11-30T23:59:02.742Z",
+      "lastCheckedAt": "2026-12-08T06:38:46.768Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -1753,14 +1753,14 @@
     },
     "dalroot/agentic-seo": {
       "firstSeenAt": "2026-11-16T20:54:08.672Z",
-      "lastCheckedAt": "2026-11-30T23:59:03.455Z",
+      "lastCheckedAt": "2026-12-08T06:38:47.600Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
       "stars": 28,
-      "pushedAt": "2026-11-24T11:06:09Z"
+      "pushedAt": "2026-12-01T11:33:34Z"
     },
     "diggiehippie/ai-consulting-onboarding": {
       "firstSeenAt": "2026-11-16T20:54:09.501Z",
@@ -2446,7 +2446,7 @@
     },
     "endsi3g/the-uprising--screenrecorder-": {
       "firstSeenAt": "2026-11-30T23:59:04.969Z",
-      "lastCheckedAt": "2026-11-30T23:59:05.818Z",
+      "lastCheckedAt": "2026-12-08T06:38:48.444Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -2457,7 +2457,7 @@
     },
     "endsi3g/the-uprising--trading-floor-": {
       "firstSeenAt": "2026-11-30T23:59:05.818Z",
-      "lastCheckedAt": "2026-11-30T23:59:06.627Z",
+      "lastCheckedAt": "2026-12-08T06:38:49.275Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -2589,7 +2589,7 @@
     },
     "kbarbel640-del/skills": {
       "firstSeenAt": "2026-11-30T23:59:15.006Z",
-      "lastCheckedAt": "2026-11-30T23:59:15.914Z",
+      "lastCheckedAt": "2026-12-08T06:38:52.616Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
