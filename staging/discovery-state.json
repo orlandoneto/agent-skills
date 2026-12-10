@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T04:32:04.588Z",
+  "updatedAt": "2026-12-10T01:23:08.758Z",
   "note": "Cache de descoberta (repos/queries). Postgres/Redis = futuro se volume exigir.",
   "queries": {
     "code-skill-md-skills-path": {
@@ -32,7 +32,7 @@
   "repos": {
     "addyosmani/agent-skills": {
       "firstSeenAt": "2026-11-12T18:46:12.854Z",
-      "lastCheckedAt": "2026-12-09T04:32:04.583Z",
+      "lastCheckedAt": "2026-12-10T01:23:01.588Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -195,7 +195,7 @@
     },
     "anthropics/skills": {
       "firstSeenAt": "2026-11-12T18:46:29.019Z",
-      "lastCheckedAt": "2026-12-09T04:32:04.583Z",
+      "lastCheckedAt": "2026-12-10T01:23:05.493Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -567,7 +567,7 @@
     },
     "aaron-he-zhu/aaron-marketing-skills": {
       "firstSeenAt": "2026-11-13T18:28:46.044Z",
-      "lastCheckedAt": "2026-12-09T04:32:04.583Z",
+      "lastCheckedAt": "2026-12-10T01:23:01.588Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -2028,36 +2028,36 @@
     },
     "aetheria-labs1/storefront-skills": {
       "firstSeenAt": "2026-11-18T02:04:59.980Z",
-      "lastCheckedAt": "2026-12-02T08:38:03.578Z",
+      "lastCheckedAt": "2026-12-10T01:23:02.679Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
       "stars": 8,
-      "pushedAt": "2026-12-02T05:10:56Z"
+      "pushedAt": "2026-12-07T05:52:31Z"
     },
     "agentskillexchange/skills": {
       "firstSeenAt": "2026-11-18T02:05:00.888Z",
-      "lastCheckedAt": "2026-12-02T08:38:04.848Z",
+      "lastCheckedAt": "2026-12-10T01:23:03.767Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 66,
-      "pushedAt": "2026-12-02T07:28:03Z"
+      "stars": 69,
+      "pushedAt": "2026-12-09T19:27:09Z"
     },
     "ahgraber/skills": {
       "firstSeenAt": "2026-11-18T02:05:02.090Z",
-      "lastCheckedAt": "2026-12-02T08:38:05.789Z",
+      "lastCheckedAt": "2026-12-10T01:23:04.633Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "CC0-1.0",
       "skillsPathOk": true,
       "stars": 6,
-      "pushedAt": "2026-12-01T22:28:33Z"
+      "pushedAt": "2026-12-08T01:10:47Z"
     },
     "chimeranext/flutter-boilerplate-monorepo-template": {
       "firstSeenAt": "2026-11-18T02:05:02.986Z",
@@ -2072,13 +2072,13 @@
     },
     "comeonoliver/skillshub": {
       "firstSeenAt": "2026-11-18T02:05:03.904Z",
-      "lastCheckedAt": "2026-12-02T08:38:06.726Z",
+      "lastCheckedAt": "2026-12-10T01:23:07.112Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 67,
+      "stars": 68,
       "pushedAt": "2026-06-24T14:07:19Z"
     },
     "diegosouzapw/awesome-omni-skill": {
@@ -2611,7 +2611,7 @@
     },
     "ajtazer/heckit": {
       "firstSeenAt": "2026-12-02T15:56:19.182Z",
-      "lastCheckedAt": "2026-12-02T15:56:20.065Z",
+      "lastCheckedAt": "2026-12-10T01:23:05.493Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -2699,7 +2699,7 @@
     },
     "cockpit-dev/cockpit": {
       "firstSeenAt": "2026-12-02T15:56:26.070Z",
-      "lastCheckedAt": "2026-12-02T15:56:26.955Z",
+      "lastCheckedAt": "2026-12-10T01:23:06.340Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -2765,14 +2765,14 @@
     },
     "esscott1/job-search-assistant": {
       "firstSeenAt": "2026-12-02T15:56:31.173Z",
-      "lastCheckedAt": "2026-12-02T15:56:32.017Z",
+      "lastCheckedAt": "2026-12-10T01:23:07.911Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
       "stars": 0,
-      "pushedAt": "2026-10-24T18:24:56Z"
+      "pushedAt": "2026-12-04T21:28:04Z"
     },
     "expecho/agent42": {
       "firstSeenAt": "2026-12-02T15:56:32.017Z",
@@ -2842,7 +2842,7 @@
     },
     "johnalbertini14-glitch/openclaw-skills": {
       "firstSeenAt": "2026-12-02T15:56:36.915Z",
-      "lastCheckedAt": "2026-12-02T15:56:37.857Z",
+      "lastCheckedAt": "2026-12-10T01:23:08.752Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",

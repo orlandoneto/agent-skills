@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T04:32:04.588Z",
+  "updatedAt": "2026-12-10T01:23:08.758Z",
   "policyVersion": 1,
   "note": "Fontes descobertas automaticamente. Crawl mescla com policy.sourcesAllowlist. Postgres = futuro.",
   "sources": [
@@ -118,7 +118,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-02"
+      "discoveredAt": "2026-12-10"
     },
     {
       "id": "discovered-affitor-affiliate-skills",
@@ -154,7 +154,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-02"
+      "discoveredAt": "2026-12-10"
     },
     {
       "id": "discovered-agricidaniel-claude-ads",
@@ -199,7 +199,7 @@
       "path": "skills",
       "defaultLicense": "CC0-1.0",
       "enabled": true,
-      "discoveredAt": "2026-12-02"
+      "discoveredAt": "2026-12-10"
     },
     {
       "id": "discovered-aidevgtm-gtm-cofounder",
@@ -244,7 +244,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-02"
+      "discoveredAt": "2026-12-10"
     },
     {
       "id": "discovered-alchaincyf-huashu-motion",
@@ -541,7 +541,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-02"
+      "discoveredAt": "2026-12-10"
     },
     {
       "id": "discovered-comeonoliver-skillshub",
@@ -550,7 +550,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-02"
+      "discoveredAt": "2026-12-10"
     },
     {
       "id": "discovered-cruisediary-apple-app-review-skills",
@@ -613,7 +613,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-02"
+      "discoveredAt": "2026-12-10"
     },
     {
       "id": "discovered-forcedotcom-sf-skills",
@@ -658,7 +658,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-02"
+      "discoveredAt": "2026-12-10"
     },
     {
       "id": "discovered-kairyou-agent-tools",
