@@ -17,7 +17,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:16:59.687Z"
+      "fetchedAt": "2026-12-11T09:58:07.655Z"
     },
     {
       "id": "ci-cd-and-automation",
@@ -32,7 +32,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:16:59.760Z"
+      "fetchedAt": "2026-12-11T09:58:07.719Z"
     },
     {
       "id": "code-review-and-quality",
@@ -47,7 +47,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:16:59.828Z"
+      "fetchedAt": "2026-12-11T09:58:07.806Z"
     },
     {
       "id": "context-engineering",
@@ -62,7 +62,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:00.055Z"
+      "fetchedAt": "2026-12-11T09:58:08.002Z"
     },
     {
       "id": "debugging-and-error-recovery",
@@ -77,7 +77,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:00.133Z"
+      "fetchedAt": "2026-12-11T09:58:08.077Z"
     },
     {
       "id": "documentation-and-adrs",
@@ -92,7 +92,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:00.276Z"
+      "fetchedAt": "2026-12-11T09:58:08.235Z"
     },
     {
       "id": "doubt-driven-development",
@@ -107,7 +107,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:00.358Z"
+      "fetchedAt": "2026-12-11T09:58:08.296Z"
     },
     {
       "id": "frontend-ui-engineering",
@@ -122,7 +122,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:00.432Z"
+      "fetchedAt": "2026-12-11T09:58:08.373Z"
     },
     {
       "id": "git-workflow-and-versioning",
@@ -137,7 +137,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:00.495Z"
+      "fetchedAt": "2026-12-11T09:58:08.428Z"
     },
     {
       "id": "incremental-implementation",
@@ -152,7 +152,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:00.660Z"
+      "fetchedAt": "2026-12-11T09:58:08.559Z"
     },
     {
       "id": "observability-and-instrumentation",
@@ -167,7 +167,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:00.816Z"
+      "fetchedAt": "2026-12-11T09:58:08.691Z"
     },
     {
       "id": "performance-optimization",
@@ -182,7 +182,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:00.883Z"
+      "fetchedAt": "2026-12-11T09:58:08.768Z"
     },
     {
       "id": "planning-and-task-breakdown",
@@ -197,7 +197,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:00.964Z"
+      "fetchedAt": "2026-12-11T09:58:08.826Z"
     },
     {
       "id": "security-and-hardening",
@@ -212,7 +212,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:01.032Z"
+      "fetchedAt": "2026-12-11T09:58:08.914Z"
     },
     {
       "id": "shipping-and-launch",
@@ -227,7 +227,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:01.114Z"
+      "fetchedAt": "2026-12-11T09:58:08.971Z"
     },
     {
       "id": "source-driven-development",
@@ -242,7 +242,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:01.189Z"
+      "fetchedAt": "2026-12-11T09:58:09.054Z"
     },
     {
       "id": "spec-driven-development",
@@ -257,7 +257,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:01.265Z"
+      "fetchedAt": "2026-12-11T09:58:09.125Z"
     },
     {
       "id": "test-driven-development",
@@ -272,7 +272,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:01.351Z"
+      "fetchedAt": "2026-12-11T09:58:09.203Z"
     },
     {
       "id": "using-agent-skills",
@@ -287,7 +287,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:01.420Z"
+      "fetchedAt": "2026-12-11T09:58:09.282Z"
     },
     {
       "id": "claude-api",
@@ -302,7 +302,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:04.036Z"
+      "fetchedAt": "2026-12-11T09:58:11.934Z"
     },
     {
       "id": "doc-coauthoring",
@@ -317,7 +317,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:04.176Z"
+      "fetchedAt": "2026-12-11T09:58:12.085Z"
     },
     {
       "id": "web-design-guidelines",
@@ -332,7 +332,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:06.628Z"
+      "fetchedAt": "2026-12-11T09:58:14.748Z"
     },
     {
       "id": "analyze-experiment",
@@ -347,7 +347,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:12.706Z"
+      "fetchedAt": "2026-12-11T09:58:20.921Z"
     },
     {
       "id": "generative-engine-optimization",
@@ -362,7 +362,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:12.888Z"
+      "fetchedAt": "2026-12-11T09:58:21.127Z"
     },
     {
       "id": "prompting-company",
@@ -377,7 +377,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:12.961Z"
+      "fetchedAt": "2026-12-11T09:58:21.215Z"
     },
     {
       "id": "setup-experiment",
@@ -392,7 +392,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:13.134Z"
+      "fetchedAt": "2026-12-11T09:58:21.426Z"
     },
     {
       "id": "ms-ab-testing",
@@ -407,7 +407,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:19.438Z"
+      "fetchedAt": "2026-12-11T09:58:27.495Z"
     },
     {
       "id": "ms-ad-creative",
@@ -422,7 +422,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:19.514Z"
+      "fetchedAt": "2026-12-11T09:58:27.561Z"
     },
     {
       "id": "ms-ads",
@@ -437,7 +437,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:19.583Z"
+      "fetchedAt": "2026-12-11T09:58:27.657Z"
     },
     {
       "id": "ms-analytics",
@@ -452,7 +452,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:19.728Z"
+      "fetchedAt": "2026-12-11T09:58:27.807Z"
     },
     {
       "id": "ms-aso",
@@ -467,7 +467,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:19.814Z"
+      "fetchedAt": "2026-12-11T09:58:27.887Z"
     },
     {
       "id": "ms-attribution",
@@ -482,7 +482,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:19.904Z"
+      "fetchedAt": "2026-12-11T09:58:27.968Z"
     },
     {
       "id": "ms-churn-prevention",
@@ -497,7 +497,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:19.972Z"
+      "fetchedAt": "2026-12-11T09:58:28.045Z"
     },
     {
       "id": "ms-co-marketing",
@@ -512,7 +512,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:20.035Z"
+      "fetchedAt": "2026-12-11T09:58:28.124Z"
     },
     {
       "id": "ms-cold-email",
@@ -527,7 +527,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:20.097Z"
+      "fetchedAt": "2026-12-11T09:58:28.184Z"
     },
     {
       "id": "ms-competitor-profiling",
@@ -542,7 +542,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:20.228Z"
+      "fetchedAt": "2026-12-11T09:58:28.322Z"
     },
     {
       "id": "ms-copywriting",
@@ -557,7 +557,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:20.589Z"
+      "fetchedAt": "2026-12-11T09:58:28.726Z"
     },
     {
       "id": "ms-directory-submissions",
@@ -572,7 +572,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:20.792Z"
+      "fetchedAt": "2026-12-11T09:58:28.926Z"
     },
     {
       "id": "ms-emails",
@@ -587,7 +587,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:20.870Z"
+      "fetchedAt": "2026-12-11T09:58:29.003Z"
     },
     {
       "id": "ms-events",
@@ -602,7 +602,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:20.941Z"
+      "fetchedAt": "2026-12-11T09:58:29.089Z"
     },
     {
       "id": "ms-image",
@@ -617,7 +617,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:21.073Z"
+      "fetchedAt": "2026-12-11T09:58:29.232Z"
     },
     {
       "id": "ms-influencer-marketing",
@@ -632,7 +632,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:21.139Z"
+      "fetchedAt": "2026-12-11T09:58:29.290Z"
     },
     {
       "id": "ms-launch",
@@ -647,7 +647,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:21.210Z"
+      "fetchedAt": "2026-12-11T09:58:29.351Z"
     },
     {
       "id": "ms-link-building",
@@ -662,7 +662,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:21.353Z"
+      "fetchedAt": "2026-12-11T09:58:29.494Z"
     },
     {
       "id": "ms-marketing-council",
@@ -677,7 +677,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:21.414Z"
+      "fetchedAt": "2026-12-11T09:58:29.577Z"
     },
     {
       "id": "ms-marketing-loops",
@@ -692,7 +692,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:21.550Z"
+      "fetchedAt": "2026-12-11T09:58:29.693Z"
     },
     {
       "id": "ms-marketing-plan",
@@ -707,7 +707,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:21.620Z"
+      "fetchedAt": "2026-12-11T09:58:29.759Z"
     },
     {
       "id": "ms-onboarding",
@@ -722,7 +722,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:21.837Z"
+      "fetchedAt": "2026-12-11T09:58:29.966Z"
     },
     {
       "id": "ms-paywalls",
@@ -737,7 +737,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:21.897Z"
+      "fetchedAt": "2026-12-11T09:58:30.035Z"
     },
     {
       "id": "ms-pricing",
@@ -752,7 +752,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:22.053Z"
+      "fetchedAt": "2026-12-11T09:58:30.194Z"
     },
     {
       "id": "ms-product-marketing",
@@ -767,7 +767,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:22.113Z"
+      "fetchedAt": "2026-12-11T09:58:30.260Z"
     },
     {
       "id": "ms-prospecting",
@@ -782,7 +782,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:22.243Z"
+      "fetchedAt": "2026-12-11T09:58:30.408Z"
     },
     {
       "id": "ms-public-relations",
@@ -797,7 +797,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:22.316Z"
+      "fetchedAt": "2026-12-11T09:58:30.466Z"
     },
     {
       "id": "ms-referrals",
@@ -812,7 +812,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:22.393Z"
+      "fetchedAt": "2026-12-11T09:58:30.534Z"
     },
     {
       "id": "ms-revops",
@@ -827,7 +827,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:22.546Z"
+      "fetchedAt": "2026-12-11T09:58:30.653Z"
     },
     {
       "id": "ms-sales-enablement",
@@ -842,7 +842,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:22.615Z"
+      "fetchedAt": "2026-12-11T09:58:30.731Z"
     },
     {
       "id": "ms-seo-audit",
@@ -857,7 +857,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:22.696Z"
+      "fetchedAt": "2026-12-11T09:58:30.791Z"
     },
     {
       "id": "ms-signup",
@@ -872,7 +872,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:22.758Z"
+      "fetchedAt": "2026-12-11T09:58:30.864Z"
     },
     {
       "id": "ms-sms",
@@ -887,7 +887,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:22.918Z"
+      "fetchedAt": "2026-12-11T09:58:31.008Z"
     },
     {
       "id": "ms-social",
@@ -902,7 +902,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:22.981Z"
+      "fetchedAt": "2026-12-11T09:58:31.062Z"
     },
     {
       "id": "ms-video",
@@ -917,7 +917,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:23.051Z"
+      "fetchedAt": "2026-12-11T09:58:31.123Z"
     },
     {
       "id": "claude-seo-seo-agentic",
@@ -932,7 +932,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:26.554Z"
+      "fetchedAt": "2026-12-11T09:58:35.071Z"
     },
     {
       "id": "claude-seo-seo-audit",
@@ -947,7 +947,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:26.621Z"
+      "fetchedAt": "2026-12-11T09:58:35.150Z"
     },
     {
       "id": "claude-seo-seo-bing",
@@ -962,7 +962,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:26.759Z"
+      "fetchedAt": "2026-12-11T09:58:35.285Z"
     },
     {
       "id": "claude-seo-seo-cluster",
@@ -977,7 +977,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:26.832Z"
+      "fetchedAt": "2026-12-11T09:58:35.360Z"
     },
     {
       "id": "claude-seo-seo-content",
@@ -992,7 +992,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:27.051Z"
+      "fetchedAt": "2026-12-11T09:58:35.564Z"
     },
     {
       "id": "claude-seo-seo-dataforseo",
@@ -1007,7 +1007,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:27.128Z"
+      "fetchedAt": "2026-12-11T09:58:35.628Z"
     },
     {
       "id": "claude-seo-seo-drift",
@@ -1022,7 +1022,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:27.194Z"
+      "fetchedAt": "2026-12-11T09:58:35.703Z"
     },
     {
       "id": "claude-seo-seo-ecommerce",
@@ -1037,7 +1037,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:27.268Z"
+      "fetchedAt": "2026-12-11T09:58:35.769Z"
     },
     {
       "id": "claude-seo-seo-geo",
@@ -1052,7 +1052,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:27.428Z"
+      "fetchedAt": "2026-12-11T09:58:35.883Z"
     },
     {
       "id": "claude-seo-seo-google",
@@ -1067,7 +1067,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:27.502Z"
+      "fetchedAt": "2026-12-11T09:58:35.941Z"
     },
     {
       "id": "claude-seo-seo-image-gen",
@@ -1082,7 +1082,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:27.641Z"
+      "fetchedAt": "2026-12-11T09:58:36.089Z"
     },
     {
       "id": "claude-seo-seo-page",
@@ -1097,7 +1097,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:27.984Z"
+      "fetchedAt": "2026-12-11T09:58:36.349Z"
     },
     {
       "id": "claude-seo-seo-posthog",
@@ -1112,7 +1112,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:28.131Z"
+      "fetchedAt": "2026-12-11T09:58:36.472Z"
     },
     {
       "id": "claude-seo-seo-schema",
@@ -1127,7 +1127,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:28.269Z"
+      "fetchedAt": "2026-12-11T09:58:36.614Z"
     },
     {
       "id": "claude-seo-seo-shopify",
@@ -1142,7 +1142,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:28.332Z"
+      "fetchedAt": "2026-12-11T09:58:36.683Z"
     },
     {
       "id": "claude-seo-seo-sxo",
@@ -1157,7 +1157,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:28.478Z"
+      "fetchedAt": "2026-12-11T09:58:36.804Z"
     },
     {
       "id": "claude-seo-seo-technical",
@@ -1172,7 +1172,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:28.559Z"
+      "fetchedAt": "2026-12-11T09:58:36.866Z"
     },
     {
       "id": "claude-seo-seo",
@@ -1187,7 +1187,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:28.618Z"
+      "fetchedAt": "2026-12-11T09:58:36.930Z"
     },
     {
       "id": "kostja-ai-traffic",
@@ -1202,7 +1202,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:52.566Z"
+      "fetchedAt": "2026-12-11T09:59:00.956Z"
     },
     {
       "id": "kostja-traffic",
@@ -1217,7 +1217,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:52.642Z"
+      "fetchedAt": "2026-12-11T09:59:01.033Z"
     },
     {
       "id": "kostja-tracking",
@@ -1232,7 +1232,52 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:52.725Z"
+      "fetchedAt": "2026-12-11T09:59:01.118Z"
+    },
+    {
+      "id": "kostja-directory-submission",
+      "name": "directory-submission",
+      "description": "When the user wants to submit a product or app to directories, curated lists, launch platforms, or app stores—and needs ready-to-paste copy per platform. Reads root {project}.md when present. Also use when the user mentions \"directory submission,\" \"get listed,\" \"app store listing,\" \"submit to directories,\" \"curated list,\" \"best tools list,\" \"Taaft,\" \"Product Hunt,\" \"directory ads,\" \"newsletter feature,\" \"directory campaign,\" \"tailor description per platform,\" \"Shopify App Store,\" \"Chrome Web Store,\" \"navigation site,\" or \"product directory.\" For Product Hunt launch day tactics (hunter, first comment, timing), use product-hunt-launch. For full 0→1 channel planning, use cold-start-strategy.",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/channels/community/directory-submission",
+      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/channels/community/directory-submission/SKILL.md",
+      "sourceId": "kostja94-marketing-skills",
+      "fingerprint": "directory-submission::1fce1fe5ca827d4b",
+      "score": 100,
+      "hasScriptsHint": false,
+      "requiresManualReview": false,
+      "status": "staging",
+      "fetchedAt": "2026-12-11T09:59:01.277Z"
+    },
+    {
+      "id": "kostja-email-marketing",
+      "name": "email-marketing",
+      "description": "Audits, designs, and implements lifecycle email, newsletters, deliverability (SPF/DKIM/DMARC), and cold-email compliance boundaries. For signup forms use Bricks; for email attribution use Open Analytics.",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/channels/owned/email-marketing",
+      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/channels/owned/email-marketing/SKILL.md",
+      "sourceId": "kostja94-marketing-skills",
+      "fingerprint": "email-marketing::42c605051dc9ef3e",
+      "score": 95,
+      "hasScriptsHint": false,
+      "requiresManualReview": false,
+      "status": "staging",
+      "fetchedAt": "2026-12-11T09:59:01.489Z"
+    },
+    {
+      "id": "kostja-competitor-research",
+      "name": "competitor-research",
+      "description": "When the user wants to find competitors for a product or website, assess substitutes, or analyze competition for content, search visibility, backlinks or positioning. Also use when the user mentions \"competitor analysis,\" \"competitor research,\" \"competitor keywords,\" \"competitor backlinks,\" \"link gap,\" \"content gap,\" \"competitor content,\" \"competitive analysis,\" or \"competitor comparison.\" For content roadmap, use content-strategy.",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/competitor-research",
+      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/competitor-research/SKILL.md",
+      "sourceId": "kostja94-marketing-skills",
+      "fingerprint": "competitor-research::b14da9fbe909e6c9",
+      "score": 100,
+      "hasScriptsHint": false,
+      "requiresManualReview": false,
+      "status": "staging",
+      "fetchedAt": "2026-12-11T09:59:02.135Z"
     },
     {
       "id": "kostja-brand-visual",
@@ -1247,7 +1292,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:54.150Z"
+      "fetchedAt": "2026-12-11T09:59:02.209Z"
     },
     {
       "id": "kostja-favicon",
@@ -1262,7 +1307,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:54.256Z"
+      "fetchedAt": "2026-12-11T09:59:02.287Z"
     },
     {
       "id": "kostja-hero",
@@ -1277,7 +1322,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:54.333Z"
+      "fetchedAt": "2026-12-11T09:59:02.349Z"
     },
     {
       "id": "kostja-logo",
@@ -1292,7 +1337,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:54.444Z"
+      "fetchedAt": "2026-12-11T09:59:02.424Z"
     },
     {
       "id": "kostja-comparison-table",
@@ -1307,7 +1352,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:54.529Z"
+      "fetchedAt": "2026-12-11T09:59:02.532Z"
     },
     {
       "id": "kostja-howto-section",
@@ -1322,7 +1367,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:54.635Z"
+      "fetchedAt": "2026-12-11T09:59:02.615Z"
     },
     {
       "id": "kostja-cta",
@@ -1337,7 +1382,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:54.809Z"
+      "fetchedAt": "2026-12-11T09:59:02.777Z"
     },
     {
       "id": "kostja-newsletter-signup",
@@ -1352,7 +1397,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:54.911Z"
+      "fetchedAt": "2026-12-11T09:59:02.842Z"
     },
     {
       "id": "kostja-popup",
@@ -1367,7 +1412,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:55.016Z"
+      "fetchedAt": "2026-12-11T09:59:02.903Z"
     },
     {
       "id": "kostja-testimonials",
@@ -1382,7 +1427,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:55.112Z"
+      "fetchedAt": "2026-12-11T09:59:02.973Z"
     },
     {
       "id": "kostja-trust-badges",
@@ -1397,7 +1442,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:55.187Z"
+      "fetchedAt": "2026-12-11T09:59:03.058Z"
     },
     {
       "id": "kostja-breadcrumb",
@@ -1412,7 +1457,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:55.719Z"
+      "fetchedAt": "2026-12-11T09:59:03.511Z"
     },
     {
       "id": "kostja-footer",
@@ -1427,7 +1472,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:55.805Z"
+      "fetchedAt": "2026-12-11T09:59:03.575Z"
     },
     {
       "id": "kostja-navigation-menu",
@@ -1442,7 +1487,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:55.894Z"
+      "fetchedAt": "2026-12-11T09:59:03.668Z"
     },
     {
       "id": "kostja-sidebar",
@@ -1457,7 +1502,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:55.982Z"
+      "fetchedAt": "2026-12-11T09:59:03.738Z"
     },
     {
       "id": "kostja-toc",
@@ -1472,7 +1517,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:56.080Z"
+      "fetchedAt": "2026-12-11T09:59:03.805Z"
     },
     {
       "id": "kostja-social-share",
@@ -1487,7 +1532,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:56.162Z"
+      "fetchedAt": "2026-12-11T09:59:03.874Z"
     },
     {
       "id": "kostja-top-banner",
@@ -1502,7 +1547,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:56.287Z"
+      "fetchedAt": "2026-12-11T09:59:03.940Z"
     },
     {
       "id": "kostja-url-slug",
@@ -1512,12 +1557,12 @@
       "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/components/utility/url-slug",
       "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/components/utility/url-slug/SKILL.md",
       "sourceId": "kostja94-marketing-skills",
-      "fingerprint": "url-slug-generator::85f6fb80b9d2fe21",
+      "fingerprint": "url-slug-generator::095392beca9982de",
       "score": 100,
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:56.400Z"
+      "fetchedAt": "2026-12-11T09:59:04.015Z"
     },
     {
       "id": "kostja-article",
@@ -1532,7 +1577,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:56.509Z"
+      "fetchedAt": "2026-12-11T09:59:04.093Z"
     },
     {
       "id": "kostja-podcast",
@@ -1547,7 +1592,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:56.685Z"
+      "fetchedAt": "2026-12-11T09:59:04.240Z"
     },
     {
       "id": "kostja-video",
@@ -1562,7 +1607,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:56.884Z"
+      "fetchedAt": "2026-12-11T09:59:04.388Z"
     },
     {
       "id": "kostja-about",
@@ -1577,7 +1622,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:57.519Z"
+      "fetchedAt": "2026-12-11T09:59:04.926Z"
     },
     {
       "id": "kostja-contact",
@@ -1592,7 +1637,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:57.602Z"
+      "fetchedAt": "2026-12-11T09:59:04.994Z"
     },
     {
       "id": "kostja-home",
@@ -1607,7 +1652,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:57.679Z"
+      "fetchedAt": "2026-12-11T09:59:05.065Z"
     },
     {
       "id": "kostja-api",
@@ -1622,7 +1667,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:57.744Z"
+      "fetchedAt": "2026-12-11T09:59:05.129Z"
     },
     {
       "id": "kostja-article",
@@ -1637,7 +1682,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:57.822Z"
+      "fetchedAt": "2026-12-11T09:59:05.184Z"
     },
     {
       "id": "kostja-blog",
@@ -1652,7 +1697,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:57.904Z"
+      "fetchedAt": "2026-12-11T09:59:05.261Z"
     },
     {
       "id": "kostja-faq",
@@ -1667,7 +1712,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:57.991Z"
+      "fetchedAt": "2026-12-11T09:59:05.313Z"
     },
     {
       "id": "kostja-features",
@@ -1682,7 +1727,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:58.075Z"
+      "fetchedAt": "2026-12-11T09:59:05.384Z"
     },
     {
       "id": "kostja-glossary",
@@ -1697,7 +1742,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:58.161Z"
+      "fetchedAt": "2026-12-11T09:59:05.446Z"
     },
     {
       "id": "kostja-resources",
@@ -1712,7 +1757,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:58.267Z"
+      "fetchedAt": "2026-12-11T09:59:05.517Z"
     },
     {
       "id": "kostja-template-page",
@@ -1727,7 +1772,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:58.371Z"
+      "fetchedAt": "2026-12-11T09:59:05.590Z"
     },
     {
       "id": "kostja-tools",
@@ -1742,7 +1787,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:58.481Z"
+      "fetchedAt": "2026-12-11T09:59:05.652Z"
     },
     {
       "id": "kostja-cookie-policy",
@@ -1757,7 +1802,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:58.556Z"
+      "fetchedAt": "2026-12-11T09:59:05.720Z"
     },
     {
       "id": "kostja-legal",
@@ -1772,7 +1817,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:58.625Z"
+      "fetchedAt": "2026-12-11T09:59:05.782Z"
     },
     {
       "id": "kostja-privacy",
@@ -1787,7 +1832,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:58.706Z"
+      "fetchedAt": "2026-12-11T09:59:05.844Z"
     },
     {
       "id": "kostja-refund",
@@ -1802,7 +1847,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:58.805Z"
+      "fetchedAt": "2026-12-11T09:59:05.924Z"
     },
     {
       "id": "kostja-shipping",
@@ -1817,7 +1862,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:58.880Z"
+      "fetchedAt": "2026-12-11T09:59:05.980Z"
     },
     {
       "id": "kostja-terms",
@@ -1832,7 +1877,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:58.958Z"
+      "fetchedAt": "2026-12-11T09:59:06.036Z"
     },
     {
       "id": "kostja-affiliate-program",
@@ -1847,7 +1892,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:59.036Z"
+      "fetchedAt": "2026-12-11T09:59:06.092Z"
     },
     {
       "id": "kostja-alternatives",
@@ -1862,7 +1907,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:59.109Z"
+      "fetchedAt": "2026-12-11T09:59:06.159Z"
     },
     {
       "id": "kostja-category-pages",
@@ -1877,7 +1922,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:59.190Z"
+      "fetchedAt": "2026-12-11T09:59:06.229Z"
     },
     {
       "id": "kostja-contest",
@@ -1892,7 +1937,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:59.289Z"
+      "fetchedAt": "2026-12-11T09:59:06.298Z"
     },
     {
       "id": "kostja-customer-stories",
@@ -1907,7 +1952,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:59.366Z"
+      "fetchedAt": "2026-12-11T09:59:06.374Z"
     },
     {
       "id": "kostja-download",
@@ -1922,7 +1967,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:59.455Z"
+      "fetchedAt": "2026-12-11T09:59:06.430Z"
     },
     {
       "id": "kostja-integrations",
@@ -1937,7 +1982,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:59.537Z"
+      "fetchedAt": "2026-12-11T09:59:06.550Z"
     },
     {
       "id": "kostja-landing-page",
@@ -1952,7 +1997,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:59.623Z"
+      "fetchedAt": "2026-12-11T09:59:06.617Z"
     },
     {
       "id": "kostja-media-kit",
@@ -1967,7 +2012,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:59.726Z"
+      "fetchedAt": "2026-12-11T09:59:06.728Z"
     },
     {
       "id": "kostja-migration",
@@ -1982,7 +2027,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:59.826Z"
+      "fetchedAt": "2026-12-11T09:59:06.841Z"
     },
     {
       "id": "kostja-press-coverage",
@@ -1997,7 +2042,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:17:59.914Z"
+      "fetchedAt": "2026-12-11T09:59:06.956Z"
     },
     {
       "id": "kostja-pricing",
@@ -2012,7 +2057,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:00.013Z"
+      "fetchedAt": "2026-12-11T09:59:07.017Z"
     },
     {
       "id": "kostja-products",
@@ -2027,7 +2072,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:00.113Z"
+      "fetchedAt": "2026-12-11T09:59:07.130Z"
     },
     {
       "id": "kostja-services",
@@ -2042,7 +2087,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:00.204Z"
+      "fetchedAt": "2026-12-11T09:59:07.203Z"
     },
     {
       "id": "kostja-showcase",
@@ -2057,7 +2102,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:00.283Z"
+      "fetchedAt": "2026-12-11T09:59:07.264Z"
     },
     {
       "id": "kostja-solutions",
@@ -2072,7 +2117,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:00.369Z"
+      "fetchedAt": "2026-12-11T09:59:07.345Z"
     },
     {
       "id": "kostja-startups",
@@ -2087,7 +2132,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:00.468Z"
+      "fetchedAt": "2026-12-11T09:59:07.425Z"
     },
     {
       "id": "kostja-use-cases",
@@ -2102,7 +2147,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:00.541Z"
+      "fetchedAt": "2026-12-11T09:59:07.487Z"
     },
     {
       "id": "kostja-404",
@@ -2117,7 +2162,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:00.623Z"
+      "fetchedAt": "2026-12-11T09:59:07.557Z"
     },
     {
       "id": "kostja-careers",
@@ -2132,7 +2177,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:00.700Z"
+      "fetchedAt": "2026-12-11T09:59:07.632Z"
     },
     {
       "id": "kostja-changelog",
@@ -2147,7 +2192,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:00.796Z"
+      "fetchedAt": "2026-12-11T09:59:07.733Z"
     },
     {
       "id": "kostja-disclosure",
@@ -2162,7 +2207,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:00.893Z"
+      "fetchedAt": "2026-12-11T09:59:07.807Z"
     },
     {
       "id": "kostja-feedback",
@@ -2177,7 +2222,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:00.983Z"
+      "fetchedAt": "2026-12-11T09:59:07.866Z"
     },
     {
       "id": "kostja-signup-login",
@@ -2192,7 +2237,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:01.073Z"
+      "fetchedAt": "2026-12-11T09:59:07.986Z"
     },
     {
       "id": "kostja-status",
@@ -2207,22 +2252,67 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:01.168Z"
+      "fetchedAt": "2026-12-11T09:59:08.054Z"
+    },
+    {
+      "id": "kostja-native-ads",
+      "name": "native-ads",
+      "description": "Plans and optimizes native ad campaigns on content-recommendation networks like Taboola and Outbrain. Use for advertorial bridge pages, creative matrices, site-ID blocklisting, placement bidding, and FTC/ASA disclosure compliance.",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/paid-ads/formats/native-ads",
+      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/paid-ads/formats/native-ads/SKILL.md",
+      "sourceId": "kostja94-marketing-skills",
+      "fingerprint": "native-ads::beb04baf3b7c874d",
+      "score": 95,
+      "hasScriptsHint": false,
+      "requiresManualReview": false,
+      "status": "staging",
+      "fetchedAt": "2026-12-11T09:59:08.468Z"
+    },
+    {
+      "id": "kostja-google-ads",
+      "name": "google-ads",
+      "description": "Audits, structures, and optimizes Google Ads across Search, Performance Max, Display, and YouTube. Use for campaign setup, RSAs, negatives, bidding, Consent Mode v2, and paid-organic audits. For channel mix use paid-ads-strategy.",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/paid-ads/platforms/google-ads",
+      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/paid-ads/platforms/google-ads/SKILL.md",
+      "sourceId": "kostja94-marketing-skills",
+      "fingerprint": "google-ads::500a56ad2e161744",
+      "score": 95,
+      "hasScriptsHint": false,
+      "requiresManualReview": false,
+      "status": "staging",
+      "fetchedAt": "2026-12-11T09:59:08.548Z"
+    },
+    {
+      "id": "kostja-meta-ads",
+      "name": "meta-ads",
+      "description": "Audits, structures, and optimizes Meta (Facebook and Instagram) Ads campaigns. Use for ODAX objectives, Advantage+ Sales or Leads, creative diversification, Pixel plus CAPI deduplication, EMQ, and compliance. For channel mix use paid-ads-strategy.",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/paid-ads/platforms/meta-ads",
+      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/paid-ads/platforms/meta-ads/SKILL.md",
+      "sourceId": "kostja94-marketing-skills",
+      "fingerprint": "meta-ads::255421b985ec8966",
+      "score": 95,
+      "hasScriptsHint": false,
+      "requiresManualReview": false,
+      "status": "staging",
+      "fetchedAt": "2026-12-11T09:59:08.674Z"
     },
     {
       "id": "kostja-grokipedia",
       "name": "grokipedia-recommendations",
-      "description": "When the user wants to add recommendations, links, or content to Grokipedia. Also use when the user mentions \"Grokipedia,\" \"GEO wiki,\" \"AI encyclopedia,\" \"suggest Grokipedia article,\" \"Grokipedia citation,\" \"Grokipedia listing,\" \"AI search citation,\" \"GEO visibility,\" or \"Grokipedia optimization.\" For multi-platform parasite SEO strategy, use parasite-seo. For broad AI search visibility, use generative-engine-optimization.",
+      "description": "Drafts neutral factual corrections, error reports, and encyclopedic topic suggestions for Grokipedia using verifiable third-party sources. For third-party host risk and strategy use parasite-seo; for brand entity signals use entity-seo.",
       "license": "MIT",
       "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/platforms/grokipedia",
       "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/platforms/grokipedia/SKILL.md",
       "sourceId": "kostja94-marketing-skills",
-      "fingerprint": "grokipedia-recommendations::1b6d97ce4a26c1da",
-      "score": 100,
+      "fingerprint": "grokipedia-recommendations::a41bc28d492db651",
+      "score": 95,
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:02.189Z"
+      "fetchedAt": "2026-12-11T09:59:08.996Z"
     },
     {
       "id": "kostja-linkedin",
@@ -2237,7 +2327,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:02.267Z"
+      "fetchedAt": "2026-12-11T09:59:09.071Z"
     },
     {
       "id": "kostja-medium",
@@ -2252,7 +2342,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:02.366Z"
+      "fetchedAt": "2026-12-11T09:59:09.142Z"
     },
     {
       "id": "kostja-pinterest",
@@ -2267,7 +2357,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:02.451Z"
+      "fetchedAt": "2026-12-11T09:59:09.226Z"
     },
     {
       "id": "kostja-reddit",
@@ -2282,7 +2372,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:02.546Z"
+      "fetchedAt": "2026-12-11T09:59:09.289Z"
     },
     {
       "id": "kostja-tiktok",
@@ -2297,7 +2387,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:02.639Z"
+      "fetchedAt": "2026-12-11T09:59:09.346Z"
     },
     {
       "id": "kostja-x",
@@ -2312,7 +2402,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:02.715Z"
+      "fetchedAt": "2026-12-11T09:59:09.403Z"
     },
     {
       "id": "kostja-youtube",
@@ -2327,7 +2417,37 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:02.782Z"
+      "fetchedAt": "2026-12-11T09:59:09.471Z"
+    },
+    {
+      "id": "kostja-content-optimization",
+      "name": "content-optimization",
+      "description": "Optimizes on-page SEO content for search intent, information gain, natural topical coverage, scannable structure, and semantic formatting. For keyword discovery use keyword-research; for headings use heading-structure; for trust proof use eeat-signals.",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/content/content-optimization",
+      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/content/content-optimization/SKILL.md",
+      "sourceId": "kostja94-marketing-skills",
+      "fingerprint": "content-optimization::53b038a6261dac41",
+      "score": 95,
+      "hasScriptsHint": false,
+      "requiresManualReview": false,
+      "status": "staging",
+      "fetchedAt": "2026-12-11T09:59:09.538Z"
+    },
+    {
+      "id": "kostja-entity-seo",
+      "name": "entity-seo",
+      "description": "Audits and strengthens brand, product, and author entity recognition via Entity Home alignment, reciprocal sameAs corroboration, and Knowledge Panel hygiene. For JSON-LD code use schema-markup; for multi-domain brands use multi-domain-brand-seo.",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/entity-seo",
+      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/entity-seo/SKILL.md",
+      "sourceId": "kostja94-marketing-skills",
+      "fingerprint": "entity-seo::fefb6a7f4c321f7e",
+      "score": 95,
+      "hasScriptsHint": false,
+      "requiresManualReview": false,
+      "status": "staging",
+      "fetchedAt": "2026-12-11T09:59:09.774Z"
     },
     {
       "id": "kostja-local",
@@ -2337,12 +2457,27 @@
       "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/local",
       "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/local/SKILL.md",
       "sourceId": "kostja94-marketing-skills",
-      "fingerprint": "local-seo::a9ab4e297eb978e1",
+      "fingerprint": "local-seo::9c6b3a2732810f6d",
       "score": 100,
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:03.165Z"
+      "fetchedAt": "2026-12-11T09:59:09.837Z"
+    },
+    {
+      "id": "kostja-link-building",
+      "name": "link-building",
+      "description": "When the user wants to build backlinks, acquire links, or improve off-page SEO. Also use when the user mentions \"link building,\" \"backlinks,\" \"off-page SEO,\" \"link acquisition,\" \"outreach,\" \"guest posting,\" \"broken link building,\" \"link outreach,\" \"acquire backlinks,\" \"how to build backlinks,\" or \"link building strategy.\" For profile audit, use backlink-analysis.",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/off-page/link-building",
+      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/off-page/link-building/SKILL.md",
+      "sourceId": "kostja94-marketing-skills",
+      "fingerprint": "link-building::423dba85c696f837",
+      "score": 100,
+      "hasScriptsHint": false,
+      "requiresManualReview": false,
+      "status": "staging",
+      "fetchedAt": "2026-12-11T09:59:09.970Z"
     },
     {
       "id": "kostja-description",
@@ -2357,7 +2492,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:03.373Z"
+      "fetchedAt": "2026-12-11T09:59:10.070Z"
     },
     {
       "id": "kostja-heading",
@@ -2372,7 +2507,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:03.523Z"
+      "fetchedAt": "2026-12-11T09:59:10.250Z"
     },
     {
       "id": "kostja-metadata",
@@ -2387,7 +2522,37 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:03.750Z"
+      "fetchedAt": "2026-12-11T09:59:10.521Z"
+    },
+    {
+      "id": "kostja-open-graph",
+      "name": "open-graph",
+      "description": "When the user wants to add, audit, implement, or optimize Open Graph metadata for social sharing, including og:title, og:description, og:image, og:url, Facebook previews, LinkedIn previews, or social share previews. For a full metadata lifecycle use page-metadata; for X-specific previews use twitter-cards.",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/on-page/open-graph",
+      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/on-page/open-graph/SKILL.md",
+      "sourceId": "kostja94-marketing-skills",
+      "fingerprint": "open-graph::15fc3078a4de2df7",
+      "score": 95,
+      "hasScriptsHint": false,
+      "requiresManualReview": false,
+      "status": "staging",
+      "fetchedAt": "2026-12-11T09:59:10.595Z"
+    },
+    {
+      "id": "kostja-serp-features",
+      "name": "serp-features",
+      "description": "Audits SERP feature layouts, rich-result eligibility, AI answer summaries, and zero-click tradeoffs to guide keyword and page strategy. Use for SERP diagnosis and routing. For JSON-LD use schema-markup; for snippet copy use featured-snippet.",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/on-page/serp-features",
+      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/on-page/serp-features/SKILL.md",
+      "sourceId": "kostja94-marketing-skills",
+      "fingerprint": "serp-features::e06cdede332f86d7",
+      "score": 95,
+      "hasScriptsHint": false,
+      "requiresManualReview": false,
+      "status": "staging",
+      "fetchedAt": "2026-12-11T09:59:10.755Z"
     },
     {
       "id": "kostja-title",
@@ -2402,7 +2567,67 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:04.087Z"
+      "fetchedAt": "2026-12-11T09:59:10.835Z"
+    },
+    {
+      "id": "kostja-twitter-cards",
+      "name": "twitter-cards",
+      "description": "When the user wants to add, audit, implement, or optimize Twitter Card metadata for X link previews, including twitter:card, twitter:title, twitter:description, twitter:image, or X previews. For a full metadata lifecycle use page-metadata; for broader social previews use open-graph.",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/on-page/twitter-cards",
+      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/on-page/twitter-cards/SKILL.md",
+      "sourceId": "kostja94-marketing-skills",
+      "fingerprint": "twitter-cards::694a957ef11dd6ad",
+      "score": 95,
+      "hasScriptsHint": false,
+      "requiresManualReview": false,
+      "status": "staging",
+      "fetchedAt": "2026-12-11T09:59:10.939Z"
+    },
+    {
+      "id": "kostja-url-structure",
+      "name": "url-structure",
+      "description": "When the user wants to optimize URL structure, fix URL issues, or plan URL hierarchy. Also use when the user mentions \"URL structure,\" \"URL optimization,\" \"slug,\" \"clean URLs,\" \"URL hierarchy,\" \"URL path,\" \"permalink structure,\" \"URL best practices,\" \"dynamic URLs,\" or \"URL parameters.\" For per-page slug wording, use url-slug-generator. For canonical consolidation, use canonical-tag.",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/on-page/url-structure",
+      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/on-page/url-structure/SKILL.md",
+      "sourceId": "kostja94-marketing-skills",
+      "fingerprint": "url-structure::4f993377ee68eb78",
+      "score": 100,
+      "hasScriptsHint": false,
+      "requiresManualReview": false,
+      "status": "staging",
+      "fetchedAt": "2026-12-11T09:59:11.010Z"
+    },
+    {
+      "id": "kostja-parasite-seo",
+      "name": "parasite-seo",
+      "description": "Evaluates and plans third-party hosted publishing where pages rank or earn citations on external host domains, while avoiding Google Site Reputation Abuse. For earning backlinks to your own domain, use link-building.",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/parasite-seo",
+      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/parasite-seo/SKILL.md",
+      "sourceId": "kostja94-marketing-skills",
+      "fingerprint": "parasite-seo::2d0219e3a45abdf7",
+      "score": 95,
+      "hasScriptsHint": false,
+      "requiresManualReview": false,
+      "status": "staging",
+      "fetchedAt": "2026-12-11T09:59:11.140Z"
+    },
+    {
+      "id": "kostja-programmatic-seo",
+      "name": "programmatic-seo",
+      "description": "Audits, designs, and scales programmatic SEO page systems from structured data. Use for data-tier evaluation, Scaled Content Abuse and Doorway compliance, anti-templating gates, pilot rollouts, and GSC pruning. For page construction use Pagina.",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/programmatic-seo",
+      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/programmatic-seo/SKILL.md",
+      "sourceId": "kostja94-marketing-skills",
+      "fingerprint": "programmatic-seo::129bbaa807865ac5",
+      "score": 95,
+      "hasScriptsHint": false,
+      "requiresManualReview": false,
+      "status": "staging",
+      "fetchedAt": "2026-12-11T09:59:11.203Z"
     },
     {
       "id": "kostja-canonical",
@@ -2417,22 +2642,52 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:04.583Z"
+      "fetchedAt": "2026-12-11T09:59:11.284Z"
     },
     {
       "id": "kostja-crawlability",
       "name": "site-crawlability",
-      "description": "When the user wants to improve crawlability, fix orphan pages, or optimize site structure for search engines. Also use when the user mentions \"crawlability,\" \"crawl budget,\" \"orphan pages,\" \"internal links,\" \"site structure,\" \"site crawlability,\" \"infinite scroll,\" \"pagination,\" \"masonry SEO,\" \"AI crawler optimization,\" \"GPTBot crawlability,\" \"ClaudeBot crawlability,\" or \"content not indexed.\" For internal links, use internal-links.",
+      "description": "Audits crawlability, redirects, HTTP status codes, pagination, faceted navigation, orphan pages, and crawl budget for search and AI crawlers. For robots.txt use robots-txt; for noindex use indexing; for anchors use internal-links.",
       "license": "MIT",
       "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/technical/crawlability",
       "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/technical/crawlability/SKILL.md",
       "sourceId": "kostja94-marketing-skills",
-      "fingerprint": "site-crawlability::b1c5d4006cd4453e",
-      "score": 100,
+      "fingerprint": "site-crawlability::51d0b082a4f70876",
+      "score": 95,
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:04.747Z"
+      "fetchedAt": "2026-12-11T09:59:11.416Z"
+    },
+    {
+      "id": "kostja-mobile-friendly",
+      "name": "mobile-friendly",
+      "description": "Audits mobile-first indexing parity, responsive viewport setup, tap/readability hygiene, and intrusive interstitial compliance. Use for mobile SEO and UX audits. For LCP/INP/CLS tuning use core-web-vitals; for SSR/JS visibility use rendering-strategies.",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/technical/mobile-friendly",
+      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/technical/mobile-friendly/SKILL.md",
+      "sourceId": "kostja94-marketing-skills",
+      "fingerprint": "mobile-friendly::334bc6ddbbfdf13f",
+      "score": 95,
+      "hasScriptsHint": false,
+      "requiresManualReview": false,
+      "status": "staging",
+      "fetchedAt": "2026-12-11T09:59:11.606Z"
+    },
+    {
+      "id": "kostja-rendering-strategies",
+      "name": "rendering-strategies",
+      "description": "Audits and selects web rendering strategies (SSG, SSR, ISR, RSC, CSR) for search engine and AI crawler visibility. Use for initial-HTML checks, JavaScript SEO debugging, streaming SSR, and component renderability. For crawl access use site-crawlability.",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/technical/rendering-strategies",
+      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/technical/rendering-strategies/SKILL.md",
+      "sourceId": "kostja94-marketing-skills",
+      "fingerprint": "rendering-strategies::c3db89c13249065e",
+      "score": 95,
+      "hasScriptsHint": false,
+      "requiresManualReview": false,
+      "status": "staging",
+      "fetchedAt": "2026-12-11T09:59:11.687Z"
     },
     {
       "id": "kostja-robots",
@@ -2447,7 +2702,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:05.182Z"
+      "fetchedAt": "2026-12-11T09:59:11.765Z"
     },
     {
       "id": "kostja-sitemap",
@@ -2462,7 +2717,22 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:05.262Z"
+      "fetchedAt": "2026-12-11T09:59:11.834Z"
+    },
+    {
+      "id": "kostja-brand-protection",
+      "name": "brand-protection",
+      "description": "When the user faces brand impersonation, fake websites, phishing sites, or trademark infringement. Also use when the user mentions \"fake site,\" \"impersonation,\" \"phishing site,\" \"trademark infringement,\" \"domain squatting,\" or \"brand abuse.\" For monitoring, use brand-monitoring.",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/strategies/brand/brand-protection",
+      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/strategies/brand/brand-protection/SKILL.md",
+      "sourceId": "kostja94-marketing-skills",
+      "fingerprint": "brand-protection::35c78f47e4215293",
+      "score": 100,
+      "hasScriptsHint": false,
+      "requiresManualReview": false,
+      "status": "staging",
+      "fetchedAt": "2026-12-11T09:59:12.007Z"
     },
     {
       "id": "kostja-rebranding",
@@ -2477,7 +2747,22 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:05.748Z"
+      "fetchedAt": "2026-12-11T09:59:12.342Z"
+    },
+    {
+      "id": "kostja-domain-selection",
+      "name": "domain-selection",
+      "description": "When the user wants to choose an SEO-friendly domain for a new site—brand vs keyword domain, TLD selection, or domain best practices. Also use when the user mentions \"domain choice,\" \"pick domain,\" \"SEO-friendly domain,\" \"brand domain,\" \"EMD,\" \"PMD,\" \"exact match domain,\" \"partial match domain,\" \"TLD,\" \".ai domain,\" \".com vs .io,\" \"domain length,\" \"domain history,\" or \"defensive domain registration.\" For migration, use rebranding-strategy.",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/strategies/commercial/domain/domain-selection",
+      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/strategies/commercial/domain/domain-selection/SKILL.md",
+      "sourceId": "kostja94-marketing-skills",
+      "fingerprint": "domain-selection::f52c0303b023c24b",
+      "score": 100,
+      "hasScriptsHint": false,
+      "requiresManualReview": false,
+      "status": "staging",
+      "fetchedAt": "2026-12-11T09:59:12.488Z"
     },
     {
       "id": "kostja-geo",
@@ -2492,7 +2777,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:06.126Z"
+      "fetchedAt": "2026-12-11T09:59:12.639Z"
     },
     {
       "id": "kostja-localization",
@@ -2507,7 +2792,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:06.224Z"
+      "fetchedAt": "2026-12-11T09:59:12.709Z"
     },
     {
       "id": "kostja-open-source",
@@ -2522,7 +2807,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:06.309Z"
+      "fetchedAt": "2026-12-11T09:59:12.770Z"
     },
     {
       "id": "kostja-paid-ads",
@@ -2537,7 +2822,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:06.391Z"
+      "fetchedAt": "2026-12-11T09:59:12.867Z"
     },
     {
       "id": "kostja-discount-marketing",
@@ -2552,7 +2837,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:06.479Z"
+      "fetchedAt": "2026-12-11T09:59:12.930Z"
     },
     {
       "id": "kostja-cold-start",
@@ -2567,7 +2852,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:06.635Z"
+      "fetchedAt": "2026-12-11T09:59:13.062Z"
     },
     {
       "id": "kostja-conversion",
@@ -2582,7 +2867,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:06.727Z"
+      "fetchedAt": "2026-12-11T09:59:13.132Z"
     },
     {
       "id": "kostja-gtm",
@@ -2597,7 +2882,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:06.905Z"
+      "fetchedAt": "2026-12-11T09:59:13.276Z"
     },
     {
       "id": "kostja-indie-hacker",
@@ -2607,12 +2892,12 @@
       "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/strategies/launch/indie-hacker",
       "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/strategies/launch/indie-hacker/SKILL.md",
       "sourceId": "kostja94-marketing-skills",
-      "fingerprint": "indie-hacker-strategy::1424d4e0d364ea96",
+      "fingerprint": "indie-hacker-strategy::4e4f97f5f40e4590",
       "score": 100,
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:06.984Z"
+      "fetchedAt": "2026-12-11T09:59:13.381Z"
     },
     {
       "id": "kostja-pmf",
@@ -2627,7 +2912,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:07.070Z"
+      "fetchedAt": "2026-12-11T09:59:13.445Z"
     },
     {
       "id": "kostja-retention",
@@ -2642,7 +2927,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:07.321Z"
+      "fetchedAt": "2026-12-11T09:59:13.668Z"
     },
     {
       "id": "kostja-seo",
@@ -2652,12 +2937,27 @@
       "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/strategies/structure/seo",
       "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/strategies/structure/seo/SKILL.md",
       "sourceId": "kostja94-marketing-skills",
-      "fingerprint": "seo-strategy::a264cfcfb6553b97",
+      "fingerprint": "seo-strategy::488d0eea0f2e4dc3",
       "score": 100,
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:07.514Z"
+      "fetchedAt": "2026-12-11T09:59:13.803Z"
+    },
+    {
+      "id": "kostja-website-structure",
+      "name": "website-structure",
+      "description": "When the user wants to plan website structure, decide which pages to build, or prioritize pages for a new or existing site. Also use when the user mentions \"website structure,\" \"site structure,\" \"which pages do I need,\" \"page planning,\" \"sitemap planning,\" \"Must Have pages,\" \"website architecture,\" or \"site hierarchy.\" For a specific page template (e.g. homepage), use homepage-generator or landing-page-generator as appropriate. Not for organic SEO roadmap alone; use seo-strategy.",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/strategies/structure/website-structure",
+      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/strategies/structure/website-structure/SKILL.md",
+      "sourceId": "kostja94-marketing-skills",
+      "fingerprint": "website-structure::97182d07bb2badbd",
+      "score": 100,
+      "hasScriptsHint": false,
+      "requiresManualReview": false,
+      "status": "staging",
+      "fetchedAt": "2026-12-11T09:59:13.878Z"
     },
     {
       "id": "notque-joy-check",
@@ -2672,7 +2972,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:31.419Z"
+      "fetchedAt": "2026-12-11T09:59:38.918Z"
     },
     {
       "id": "notque-writing",
@@ -2687,7 +2987,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:31.884Z"
+      "fetchedAt": "2026-12-11T09:59:39.445Z"
     },
     {
       "id": "notque-domain",
@@ -2702,7 +3002,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:31.972Z"
+      "fetchedAt": "2026-12-11T09:59:39.539Z"
     },
     {
       "id": "notque-cli-design",
@@ -2717,7 +3017,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:32.068Z"
+      "fetchedAt": "2026-12-11T09:59:39.639Z"
     },
     {
       "id": "notque-frontend",
@@ -2732,7 +3032,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:32.159Z"
+      "fetchedAt": "2026-12-11T09:59:39.735Z"
     },
     {
       "id": "notque-deploy",
@@ -2747,7 +3047,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:32.463Z"
+      "fetchedAt": "2026-12-11T09:59:40.035Z"
     },
     {
       "id": "notque-kubernetes",
@@ -2762,7 +3062,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:32.558Z"
+      "fetchedAt": "2026-12-11T09:59:40.128Z"
     },
     {
       "id": "notque-auto-dream",
@@ -2777,7 +3077,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:32.834Z"
+      "fetchedAt": "2026-12-11T09:59:40.414Z"
     },
     {
       "id": "notque-codex",
@@ -2792,7 +3092,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:32.918Z"
+      "fetchedAt": "2026-12-11T09:59:40.510Z"
     },
     {
       "id": "notque-d",
@@ -2807,7 +3107,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:33.026Z"
+      "fetchedAt": "2026-12-11T09:59:40.602Z"
     },
     {
       "id": "notque-do",
@@ -2822,7 +3122,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:33.199Z"
+      "fetchedAt": "2026-12-11T09:59:40.781Z"
     },
     {
       "id": "notque-workflow-help",
@@ -2837,7 +3137,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:33.580Z"
+      "fetchedAt": "2026-12-11T09:59:41.199Z"
     },
     {
       "id": "notque-debugging",
@@ -2852,7 +3152,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:33.676Z"
+      "fetchedAt": "2026-12-11T09:59:41.292Z"
     },
     {
       "id": "notque-improve",
@@ -2867,7 +3167,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:33.776Z"
+      "fetchedAt": "2026-12-11T09:59:41.393Z"
     },
     {
       "id": "notque-quick",
@@ -2882,7 +3182,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:34.159Z"
+      "fetchedAt": "2026-12-11T09:59:41.740Z"
     },
     {
       "id": "notque-testing",
@@ -2897,7 +3197,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:34.252Z"
+      "fetchedAt": "2026-12-11T09:59:41.816Z"
     },
     {
       "id": "notque-workflow",
@@ -2912,7 +3212,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:34.336Z"
+      "fetchedAt": "2026-12-11T09:59:41.897Z"
     },
     {
       "id": "notque-research",
@@ -2927,7 +3227,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:34.589Z"
+      "fetchedAt": "2026-12-11T09:59:42.195Z"
     },
     {
       "id": "notque-integration-checker",
@@ -2942,7 +3242,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:34.660Z"
+      "fetchedAt": "2026-12-11T09:59:42.297Z"
     },
     {
       "id": "notque-review",
@@ -2957,22 +3257,22 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:34.741Z"
+      "fetchedAt": "2026-12-11T09:59:42.383Z"
     },
     {
       "id": "notque-security",
       "name": "security",
-      "description": "Security: review git changes for vulnerabilities, threat-model a system's attack surface, audit supply-chain risks.",
+      "description": "Security: review git changes for vulnerabilities, audit a whole codebase with unit reviewers and an independent second check, draft a repo threat model file, threat-model the toolkit's attack surface, audit supply-chain risks.",
       "license": "MIT",
       "sourceUrl": "https://github.com/notque/vexjoy-agent/tree/HEAD/skills/review/security",
       "rawUrl": "https://raw.githubusercontent.com/notque/vexjoy-agent/HEAD/skills/review/security/SKILL.md",
       "sourceId": "notque-vexjoy-agent",
-      "fingerprint": "security::b8785e3929bfe618",
+      "fingerprint": "security::7a4056b61b02c03a",
       "score": 95,
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:18:34.827Z"
+      "fetchedAt": "2026-12-11T09:59:42.476Z"
     },
     {
       "id": "aitmpl-data-processing-nemo-curator",
@@ -2987,7 +3287,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:01.921Z"
+      "fetchedAt": "2026-12-11T10:00:07.984Z"
     },
     {
       "id": "aitmpl-distributed-training-deepspeed",
@@ -3002,7 +3302,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:02.643Z"
+      "fetchedAt": "2026-12-11T10:00:11.036Z"
     },
     {
       "id": "aitmpl-distributed-training-pytorch-fsdp",
@@ -3017,7 +3317,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:02.822Z"
+      "fetchedAt": "2026-12-11T10:00:11.509Z"
     },
     {
       "id": "aitmpl-gemini",
@@ -3032,7 +3332,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:04.103Z"
+      "fetchedAt": "2026-12-11T10:00:15.162Z"
     },
     {
       "id": "aitmpl-inference-serving-llama-cpp",
@@ -3047,7 +3347,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:04.264Z"
+      "fetchedAt": "2026-12-11T10:00:15.490Z"
     },
     {
       "id": "aitmpl-infrastructure-lambda-labs",
@@ -3062,7 +3362,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:04.590Z"
+      "fetchedAt": "2026-12-11T10:00:16.465Z"
     },
     {
       "id": "aitmpl-llm-app-patterns",
@@ -3077,7 +3377,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:05.054Z"
+      "fetchedAt": "2026-12-11T10:00:17.018Z"
     },
     {
       "id": "aitmpl-post-training-simpo",
@@ -3092,7 +3392,7 @@
       "hasScriptsHint": true,
       "requiresManualReview": true,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:08.163Z"
+      "fetchedAt": "2026-12-11T10:00:20.553Z"
     },
     {
       "id": "aitmpl-prompt-engineering-outlines",
@@ -3107,7 +3407,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:08.874Z"
+      "fetchedAt": "2026-12-11T10:00:21.474Z"
     },
     {
       "id": "aitmpl-rag-milvus",
@@ -3122,7 +3422,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:09.688Z"
+      "fetchedAt": "2026-12-11T10:00:22.374Z"
     },
     {
       "id": "aitmpl-rag-pinecone",
@@ -3137,7 +3437,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:09.766Z"
+      "fetchedAt": "2026-12-11T10:00:22.469Z"
     },
     {
       "id": "aitmpl-ai-directory-submitter",
@@ -3152,7 +3452,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:10.917Z"
+      "fetchedAt": "2026-12-11T10:00:23.847Z"
     },
     {
       "id": "aitmpl-marketing-psychology",
@@ -3167,7 +3467,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:12.811Z"
+      "fetchedAt": "2026-12-11T10:00:25.801Z"
     },
     {
       "id": "aitmpl-marketing-strategy-pmm",
@@ -3182,7 +3482,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:12.894Z"
+      "fetchedAt": "2026-12-11T10:00:25.878Z"
     },
     {
       "id": "aitmpl-micro-saas-launcher",
@@ -3197,7 +3497,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:12.960Z"
+      "fetchedAt": "2026-12-11T10:00:25.948Z"
     },
     {
       "id": "aitmpl-page-cro",
@@ -3212,7 +3512,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:13.094Z"
+      "fetchedAt": "2026-12-11T10:00:26.130Z"
     },
     {
       "id": "aitmpl-paid-ads",
@@ -3227,7 +3527,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:13.179Z"
+      "fetchedAt": "2026-12-11T10:00:26.219Z"
     },
     {
       "id": "aitmpl-popup-cro",
@@ -3242,7 +3542,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:13.323Z"
+      "fetchedAt": "2026-12-11T10:00:26.370Z"
     },
     {
       "id": "aitmpl-pricing-strategy",
@@ -3257,7 +3557,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:13.400Z"
+      "fetchedAt": "2026-12-11T10:00:26.455Z"
     },
     {
       "id": "aitmpl-programmatic-seo",
@@ -3272,7 +3572,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:13.669Z"
+      "fetchedAt": "2026-12-11T10:00:26.816Z"
     },
     {
       "id": "aitmpl-referral-program",
@@ -3287,112 +3587,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:13.734Z"
-    },
-    {
-      "id": "aitmpl-social-content",
-      "name": "social-content",
-      "description": "When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram, TikTok, Facebook, or other platforms. Also use when the user mentions 'LinkedIn post,' 'Twitter thread,' 'social media,' 'content calendar,' 'social scheduling,' 'engagement,' or 'viral content.' This skill covers content creation, repurposing, and platform-specific strategies.",
-      "license": "MIT",
-      "sourceUrl": "https://github.com/davila7/claude-code-templates/tree/HEAD/cli-tool/components/skills/business-marketing/social-content",
-      "rawUrl": "https://raw.githubusercontent.com/davila7/claude-code-templates/HEAD/cli-tool/components/skills/business-marketing/social-content/SKILL.md",
-      "sourceId": "davila7-claude-code-templates",
-      "fingerprint": "social-content::85c61d5aa3046da6",
-      "score": 100,
-      "hasScriptsHint": false,
-      "requiresManualReview": false,
-      "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:14.248Z"
-    },
-    {
-      "id": "aitmpl-x-twitter-scraper",
-      "name": "x-twitter-scraper",
-      "description": "Use when the user wants to integrate with the X (Twitter) API via Xquik to search tweets, look up user profiles, extract followers, run giveaway draws, monitor accounts, or access trending topics. Also use when the user mentions 'Xquik,' 'Twitter API,' 'X API,' 'tweet scraper,' 'follower extraction,' or 'Twitter monitoring.' Covers REST API, webhooks, and MCP server setup.",
-      "license": "MIT",
-      "sourceUrl": "https://github.com/davila7/claude-code-templates/tree/HEAD/cli-tool/components/skills/business-marketing/x-twitter-scraper",
-      "rawUrl": "https://raw.githubusercontent.com/davila7/claude-code-templates/HEAD/cli-tool/components/skills/business-marketing/x-twitter-scraper/SKILL.md",
-      "sourceId": "davila7-claude-code-templates",
-      "fingerprint": "x-twitter-scraper::58d058f0ced85aa1",
-      "score": 100,
-      "hasScriptsHint": false,
-      "requiresManualReview": false,
-      "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:14.408Z"
-    },
-    {
-      "id": "aitmpl-academic-cv-builder",
-      "name": "academic-cv-builder",
-      "description": "Format CVs for academic positions, including publications, grants, teaching, and research experience. Use when the user mentions academic CV, faculty job, tenure-track, postdoc, PhD, research position, or needs to list publications, grants, conferences, or teaching.",
-      "license": "MIT",
-      "sourceUrl": "https://github.com/davila7/claude-code-templates/tree/HEAD/cli-tool/components/skills/career/academic-cv-builder",
-      "rawUrl": "https://raw.githubusercontent.com/davila7/claude-code-templates/HEAD/cli-tool/components/skills/career/academic-cv-builder/SKILL.md",
-      "sourceId": "davila7-claude-code-templates",
-      "fingerprint": "academic-cv-builder::d59cd758983a26b8",
-      "score": 100,
-      "hasScriptsHint": false,
-      "requiresManualReview": false,
-      "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:14.489Z"
-    },
-    {
-      "id": "aitmpl-offer-comparison-analyzer",
-      "name": "offer-comparison-analyzer",
-      "description": "Compare multiple job offers side-by-side with total compensation analysis. Use when the user has multiple offers and wants to compare salary, equity, benefits, or total comp.",
-      "license": "MIT",
-      "sourceUrl": "https://github.com/davila7/claude-code-templates/tree/HEAD/cli-tool/components/skills/career/offer-comparison-analyzer",
-      "rawUrl": "https://raw.githubusercontent.com/davila7/claude-code-templates/HEAD/cli-tool/components/skills/career/offer-comparison-analyzer/SKILL.md",
-      "sourceId": "davila7-claude-code-templates",
-      "fingerprint": "offer-comparison-analyzer::8a1ba47c2388ff8f",
-      "score": 100,
-      "hasScriptsHint": false,
-      "requiresManualReview": false,
-      "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:15.134Z"
-    },
-    {
-      "id": "aitmpl-portfolio-case-study-writer",
-      "name": "portfolio-case-study-writer",
-      "description": "Transform resume bullets into detailed portfolio case studies with context, action, and outcome. Use when the user mentions portfolio, case study, project write-up, or expanding a resume bullet into a longer narrative.",
-      "license": "MIT",
-      "sourceUrl": "https://github.com/davila7/claude-code-templates/tree/HEAD/cli-tool/components/skills/career/portfolio-case-study-writer",
-      "rawUrl": "https://raw.githubusercontent.com/davila7/claude-code-templates/HEAD/cli-tool/components/skills/career/portfolio-case-study-writer/SKILL.md",
-      "sourceId": "davila7-claude-code-templates",
-      "fingerprint": "portfolio-case-study-writer::028a12866b95ada7",
-      "score": 100,
-      "hasScriptsHint": false,
-      "requiresManualReview": false,
-      "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:15.197Z"
-    },
-    {
-      "id": "aitmpl-resume-ats-optimizer",
-      "name": "resume-ats-optimizer",
-      "description": "Optimize resumes for Applicant Tracking Systems, check ATS compatibility, and analyze keyword match. Use when the user mentions ATS, applicant tracking, keyword optimization, parsing, or getting past resume screening software.",
-      "license": "MIT",
-      "sourceUrl": "https://github.com/davila7/claude-code-templates/tree/HEAD/cli-tool/components/skills/career/resume-ats-optimizer",
-      "rawUrl": "https://raw.githubusercontent.com/davila7/claude-code-templates/HEAD/cli-tool/components/skills/career/resume-ats-optimizer/SKILL.md",
-      "sourceId": "davila7-claude-code-templates",
-      "fingerprint": "resume-ats-optimizer::6bc9319e49327478",
-      "score": 100,
-      "hasScriptsHint": false,
-      "requiresManualReview": false,
-      "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:15.341Z"
-    },
-    {
-      "id": "aitmpl-resume-bullet-writer",
-      "name": "resume-bullet-writer",
-      "description": "Transform weak resume bullets into achievement-focused statements with metrics and impact. Use when the user wants to rewrite bullets, strengthen accomplishments, or add action verbs and impact to their resume.",
-      "license": "MIT",
-      "sourceUrl": "https://github.com/davila7/claude-code-templates/tree/HEAD/cli-tool/components/skills/career/resume-bullet-writer",
-      "rawUrl": "https://raw.githubusercontent.com/davila7/claude-code-templates/HEAD/cli-tool/components/skills/career/resume-bullet-writer/SKILL.md",
-      "sourceId": "davila7-claude-code-templates",
-      "fingerprint": "resume-bullet-writer::a9f5bcc84bc51086",
-      "score": 100,
-      "hasScriptsHint": false,
-      "requiresManualReview": false,
-      "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:15.410Z"
+      "fetchedAt": "2026-12-11T10:00:26.891Z"
     },
     {
       "id": "ck-github-actions-templates",
@@ -3407,7 +3602,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:24.946Z"
+      "fetchedAt": "2026-12-11T10:00:37.155Z"
     },
     {
       "id": "remotion-elements",
@@ -3422,7 +3617,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:30.098Z"
+      "fetchedAt": "2026-12-11T10:00:42.251Z"
     },
     {
       "id": "remotion-interactivity",
@@ -3437,7 +3632,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:30.161Z"
+      "fetchedAt": "2026-12-11T10:00:42.309Z"
     },
     {
       "id": "remotion-license",
@@ -3452,7 +3647,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:30.233Z"
+      "fetchedAt": "2026-12-11T10:00:42.363Z"
     },
     {
       "id": "remotion-markup",
@@ -3467,7 +3662,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:30.370Z"
+      "fetchedAt": "2026-12-11T10:00:42.489Z"
     },
     {
       "id": "remotion-render",
@@ -3482,7 +3677,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:30.496Z"
+      "fetchedAt": "2026-12-11T10:00:42.609Z"
     },
     {
       "id": "surreal-sync",
@@ -3497,7 +3692,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:58.941Z"
+      "fetchedAt": "2026-12-11T10:01:14.380Z"
     },
     {
       "id": "surrealfs",
@@ -3512,7 +3707,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:59.038Z"
+      "fetchedAt": "2026-12-11T10:01:14.477Z"
     },
     {
       "id": "surrealism",
@@ -3527,7 +3722,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:59.145Z"
+      "fetchedAt": "2026-12-11T10:01:14.555Z"
     },
     {
       "id": "surrealkit",
@@ -3542,7 +3737,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:59.237Z"
+      "fetchedAt": "2026-12-11T10:01:14.648Z"
     },
     {
       "id": "surrealmcp",
@@ -3557,7 +3752,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:19:59.331Z"
+      "fetchedAt": "2026-12-11T10:01:14.737Z"
     },
     {
       "id": "chat-user",
@@ -3572,7 +3767,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:01.835Z"
+      "fetchedAt": "2026-12-11T10:01:17.416Z"
     },
     {
       "id": "cite",
@@ -3587,7 +3782,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:01.941Z"
+      "fetchedAt": "2026-12-11T10:01:17.517Z"
     },
     {
       "id": "edit",
@@ -3602,7 +3797,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:02.040Z"
+      "fetchedAt": "2026-12-11T10:01:17.614Z"
     },
     {
       "id": "execute-one",
@@ -3617,7 +3812,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:02.132Z"
+      "fetchedAt": "2026-12-11T10:01:17.708Z"
     },
     {
       "id": "execute",
@@ -3632,7 +3827,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:02.231Z"
+      "fetchedAt": "2026-12-11T10:01:17.793Z"
     },
     {
       "id": "figure",
@@ -3647,7 +3842,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:02.326Z"
+      "fetchedAt": "2026-12-11T10:01:17.887Z"
     },
     {
       "id": "ph",
@@ -3662,7 +3857,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:02.422Z"
+      "fetchedAt": "2026-12-11T10:01:17.961Z"
     },
     {
       "id": "plot",
@@ -3677,7 +3872,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:02.531Z"
+      "fetchedAt": "2026-12-11T10:01:18.046Z"
     },
     {
       "id": "proofread",
@@ -3692,7 +3887,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:02.621Z"
+      "fetchedAt": "2026-12-11T10:01:18.120Z"
     },
     {
       "id": "resolve",
@@ -3707,7 +3902,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:02.716Z"
+      "fetchedAt": "2026-12-11T10:01:18.197Z"
     },
     {
       "id": "skill-generator",
@@ -3722,7 +3917,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:02.796Z"
+      "fetchedAt": "2026-12-11T10:01:18.281Z"
     },
     {
       "id": "apple-claude-app-store",
@@ -3737,7 +3932,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:14.810Z"
+      "fetchedAt": "2026-12-11T10:01:30.186Z"
     },
     {
       "id": "apple-claude-apple-intelligence",
@@ -3752,7 +3947,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:14.922Z"
+      "fetchedAt": "2026-12-11T10:01:30.267Z"
     },
     {
       "id": "apple-claude-core-ml",
@@ -3767,7 +3962,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:15.039Z"
+      "fetchedAt": "2026-12-11T10:01:30.359Z"
     },
     {
       "id": "apple-claude-design",
@@ -3782,7 +3977,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:15.170Z"
+      "fetchedAt": "2026-12-11T10:01:30.462Z"
     },
     {
       "id": "apple-claude-foundation",
@@ -3797,7 +3992,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:15.283Z"
+      "fetchedAt": "2026-12-11T10:01:30.567Z"
     },
     {
       "id": "apple-claude-generators",
@@ -3812,7 +4007,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:15.373Z"
+      "fetchedAt": "2026-12-11T10:01:30.656Z"
     },
     {
       "id": "apple-claude-growth",
@@ -3827,7 +4022,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:15.513Z"
+      "fetchedAt": "2026-12-11T10:01:30.745Z"
     },
     {
       "id": "apple-claude-ios",
@@ -3842,7 +4037,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:15.623Z"
+      "fetchedAt": "2026-12-11T10:01:30.837Z"
     },
     {
       "id": "apple-claude-legal",
@@ -3857,7 +4052,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:15.729Z"
+      "fetchedAt": "2026-12-11T10:01:30.910Z"
     },
     {
       "id": "apple-claude-macos",
@@ -3872,7 +4067,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:15.837Z"
+      "fetchedAt": "2026-12-11T10:01:30.999Z"
     },
     {
       "id": "apple-claude-mapkit",
@@ -3887,7 +4082,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:15.922Z"
+      "fetchedAt": "2026-12-11T10:01:31.088Z"
     },
     {
       "id": "apple-claude-monetization",
@@ -3902,7 +4097,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:16.029Z"
+      "fetchedAt": "2026-12-11T10:01:31.158Z"
     },
     {
       "id": "apple-claude-performance",
@@ -3917,7 +4112,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:16.122Z"
+      "fetchedAt": "2026-12-11T10:01:31.250Z"
     },
     {
       "id": "apple-claude-product",
@@ -3932,7 +4127,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:16.208Z"
+      "fetchedAt": "2026-12-11T10:01:31.332Z"
     },
     {
       "id": "apple-claude-release-review",
@@ -3947,7 +4142,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:16.290Z"
+      "fetchedAt": "2026-12-11T10:01:31.414Z"
     },
     {
       "id": "apple-claude-security",
@@ -3962,7 +4157,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:16.376Z"
+      "fetchedAt": "2026-12-11T10:01:31.514Z"
     },
     {
       "id": "apple-claude-shared",
@@ -3977,7 +4172,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:16.483Z"
+      "fetchedAt": "2026-12-11T10:01:31.608Z"
     },
     {
       "id": "apple-claude-swift",
@@ -3992,7 +4187,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:16.569Z"
+      "fetchedAt": "2026-12-11T10:01:31.683Z"
     },
     {
       "id": "apple-claude-swiftdata",
@@ -4007,7 +4202,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:16.672Z"
+      "fetchedAt": "2026-12-11T10:01:31.766Z"
     },
     {
       "id": "apple-claude-swiftui",
@@ -4022,7 +4217,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:16.764Z"
+      "fetchedAt": "2026-12-11T10:01:31.885Z"
     },
     {
       "id": "apple-claude-testing",
@@ -4037,7 +4232,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:16.863Z"
+      "fetchedAt": "2026-12-11T10:01:31.962Z"
     },
     {
       "id": "apple-claude-visionos",
@@ -4052,7 +4247,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:16.968Z"
+      "fetchedAt": "2026-12-11T10:01:32.063Z"
     },
     {
       "id": "apple-claude-watchos",
@@ -4067,7 +4262,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:17.056Z"
+      "fetchedAt": "2026-12-11T10:01:32.221Z"
     },
     {
       "id": "apple-openai-ios-ios-app-intents",
@@ -4082,7 +4277,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:17.136Z"
+      "fetchedAt": "2026-12-11T10:01:32.303Z"
     },
     {
       "id": "apple-openai-ios-ios-debugger-agent",
@@ -4097,7 +4292,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:17.215Z"
+      "fetchedAt": "2026-12-11T10:01:32.377Z"
     },
     {
       "id": "apple-openai-ios-swiftui-liquid-glass",
@@ -4112,7 +4307,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:17.573Z"
+      "fetchedAt": "2026-12-11T10:01:32.754Z"
     },
     {
       "id": "apple-openai-ios-swiftui-view-refactor",
@@ -4127,7 +4322,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:17.663Z"
+      "fetchedAt": "2026-12-11T10:01:32.836Z"
     },
     {
       "id": "apple-openai-macos-appkit-interop",
@@ -4142,7 +4337,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:17.750Z"
+      "fetchedAt": "2026-12-11T10:01:32.967Z"
     },
     {
       "id": "apple-openai-macos-build-run-debug",
@@ -4157,7 +4352,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:17.844Z"
+      "fetchedAt": "2026-12-11T10:01:33.038Z"
     },
     {
       "id": "apple-openai-macos-liquid-glass",
@@ -4172,7 +4367,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:17.927Z"
+      "fetchedAt": "2026-12-11T10:01:33.109Z"
     },
     {
       "id": "apple-openai-macos-packaging-notarization",
@@ -4187,7 +4382,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:18.026Z"
+      "fetchedAt": "2026-12-11T10:01:33.246Z"
     },
     {
       "id": "apple-openai-macos-signing-entitlements",
@@ -4202,7 +4397,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:18.119Z"
+      "fetchedAt": "2026-12-11T10:01:33.316Z"
     },
     {
       "id": "apple-openai-macos-swiftpm-macos",
@@ -4217,7 +4412,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:18.218Z"
+      "fetchedAt": "2026-12-11T10:01:33.501Z"
     },
     {
       "id": "apple-openai-macos-swiftui-patterns",
@@ -4232,7 +4427,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:18.310Z"
+      "fetchedAt": "2026-12-11T10:01:33.575Z"
     },
     {
       "id": "apple-openai-macos-telemetry",
@@ -4247,7 +4442,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:18.420Z"
+      "fetchedAt": "2026-12-11T10:01:33.647Z"
     },
     {
       "id": "apple-openai-macos-test-triage",
@@ -4262,7 +4457,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:18.510Z"
+      "fetchedAt": "2026-12-11T10:01:33.796Z"
     },
     {
       "id": "apple-openai-macos-view-refactor",
@@ -4277,7 +4472,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:18.589Z"
+      "fetchedAt": "2026-12-11T10:01:33.875Z"
     },
     {
       "id": "apple-openai-macos-window-management",
@@ -4292,7 +4487,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:18.687Z"
+      "fetchedAt": "2026-12-11T10:01:34.016Z"
     },
     {
       "id": "apple-prisma-appintents",
@@ -4307,7 +4502,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:18.788Z"
+      "fetchedAt": "2026-12-11T10:01:34.102Z"
     },
     {
       "id": "apple-prisma-aso",
@@ -4322,7 +4517,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:18.876Z"
+      "fetchedAt": "2026-12-11T10:01:34.215Z"
     },
     {
       "id": "apple-prisma-backgroundtasks",
@@ -4337,7 +4532,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:18.968Z"
+      "fetchedAt": "2026-12-11T10:01:34.286Z"
     },
     {
       "id": "apple-prisma-combine",
@@ -4352,7 +4547,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:19.048Z"
+      "fetchedAt": "2026-12-11T10:01:34.356Z"
     },
     {
       "id": "apple-prisma-core-animation",
@@ -4367,7 +4562,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:19.128Z"
+      "fetchedAt": "2026-12-11T10:01:34.469Z"
     },
     {
       "id": "apple-prisma-corehaptics",
@@ -4382,7 +4577,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:19.236Z"
+      "fetchedAt": "2026-12-11T10:01:34.627Z"
     },
     {
       "id": "apple-prisma-docs-index",
@@ -4397,7 +4592,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:19.331Z"
+      "fetchedAt": "2026-12-11T10:01:34.715Z"
     },
     {
       "id": "apple-prisma-eventkit",
@@ -4412,7 +4607,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:19.425Z"
+      "fetchedAt": "2026-12-11T10:01:34.785Z"
     },
     {
       "id": "apple-prisma-guide-macos-spm-packaging",
@@ -4427,7 +4622,7 @@
       "hasScriptsHint": true,
       "requiresManualReview": true,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:19.520Z"
+      "fetchedAt": "2026-12-11T10:01:34.862Z"
     },
     {
       "id": "apple-prisma-guide-swift-concurrency",
@@ -4442,7 +4637,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:19.620Z"
+      "fetchedAt": "2026-12-11T10:01:34.974Z"
     },
     {
       "id": "apple-prisma-guide-swift-testing",
@@ -4457,7 +4652,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:19.702Z"
+      "fetchedAt": "2026-12-11T10:01:35.041Z"
     },
     {
       "id": "apple-prisma-guide-swiftdata",
@@ -4472,7 +4667,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:19.788Z"
+      "fetchedAt": "2026-12-11T10:01:35.108Z"
     },
     {
       "id": "apple-prisma-guide-swiftui-animations",
@@ -4487,7 +4682,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:19.876Z"
+      "fetchedAt": "2026-12-11T10:01:35.219Z"
     },
     {
       "id": "apple-prisma-guide-swiftui-charts",
@@ -4502,7 +4697,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:19.962Z"
+      "fetchedAt": "2026-12-11T10:01:35.328Z"
     },
     {
       "id": "apple-prisma-guide-swiftui-performance-audit",
@@ -4517,7 +4712,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:20.048Z"
+      "fetchedAt": "2026-12-11T10:01:35.438Z"
     },
     {
       "id": "apple-prisma-guide-swiftui-ui-patterns",
@@ -4532,7 +4727,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:20.135Z"
+      "fetchedAt": "2026-12-11T10:01:35.535Z"
     },
     {
       "id": "apple-prisma-healthkit",
@@ -4547,7 +4742,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:20.222Z"
+      "fetchedAt": "2026-12-11T10:01:35.608Z"
     },
     {
       "id": "apple-prisma-hig",
@@ -4562,7 +4757,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:20.305Z"
+      "fetchedAt": "2026-12-11T10:01:35.678Z"
     },
     {
       "id": "apple-prisma-ios-dev",
@@ -4577,7 +4772,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:20.397Z"
+      "fetchedAt": "2026-12-11T10:01:35.752Z"
     },
     {
       "id": "apple-prisma-ios-liquid-glass",
@@ -4592,7 +4787,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:20.490Z"
+      "fetchedAt": "2026-12-11T10:01:35.835Z"
     },
     {
       "id": "apple-prisma-mapkit",
@@ -4607,7 +4802,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:20.579Z"
+      "fetchedAt": "2026-12-11T10:01:35.923Z"
     },
     {
       "id": "apple-prisma-photosui",
@@ -4622,7 +4817,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:20.652Z"
+      "fetchedAt": "2026-12-11T10:01:35.997Z"
     },
     {
       "id": "apple-prisma-simulator-utils",
@@ -4637,7 +4832,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:20.741Z"
+      "fetchedAt": "2026-12-11T10:01:36.075Z"
     },
     {
       "id": "apple-prisma-storekit",
@@ -4652,7 +4847,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:20.817Z"
+      "fetchedAt": "2026-12-11T10:01:36.154Z"
     },
     {
       "id": "apple-prisma-swift-concurrency",
@@ -4667,7 +4862,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:20.908Z"
+      "fetchedAt": "2026-12-11T10:01:36.252Z"
     },
     {
       "id": "apple-prisma-swift-testing",
@@ -4682,7 +4877,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:20.983Z"
+      "fetchedAt": "2026-12-11T10:01:36.338Z"
     },
     {
       "id": "apple-prisma-swiftdata",
@@ -4697,7 +4892,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:21.074Z"
+      "fetchedAt": "2026-12-11T10:01:36.428Z"
     },
     {
       "id": "apple-prisma-swiftui",
@@ -4712,7 +4907,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:21.185Z"
+      "fetchedAt": "2026-12-11T10:01:36.498Z"
     },
     {
       "id": "apple-prisma-tipkit",
@@ -4727,7 +4922,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:21.270Z"
+      "fetchedAt": "2026-12-11T10:01:36.597Z"
     },
     {
       "id": "apple-prisma-uikit",
@@ -4742,7 +4937,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:21.357Z"
+      "fetchedAt": "2026-12-11T10:01:36.691Z"
     },
     {
       "id": "apple-prisma-usernotifications",
@@ -4757,7 +4952,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:21.434Z"
+      "fetchedAt": "2026-12-11T10:01:36.760Z"
     },
     {
       "id": "apple-prisma-widgetkit",
@@ -4772,7 +4967,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:21.506Z"
+      "fetchedAt": "2026-12-11T10:01:36.836Z"
     },
     {
       "id": "apple-prisma-xcuitest",
@@ -4787,7 +4982,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:21.627Z"
+      "fetchedAt": "2026-12-11T10:01:36.899Z"
     },
     {
       "id": "apple-uikit-max",
@@ -4802,7 +4997,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:21.727Z"
+      "fetchedAt": "2026-12-11T10:01:37.038Z"
     },
     {
       "id": "phxstack-build",
@@ -4817,7 +5012,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:21.806Z"
+      "fetchedAt": "2026-12-11T10:01:37.102Z"
     },
     {
       "id": "phxstack-check",
@@ -4832,7 +5027,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:21.884Z"
+      "fetchedAt": "2026-12-11T10:01:37.184Z"
     },
     {
       "id": "phxstack-counselors",
@@ -4847,7 +5042,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:21.986Z"
+      "fetchedAt": "2026-12-11T10:01:37.273Z"
     },
     {
       "id": "phxstack-document",
@@ -4862,7 +5057,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:22.083Z"
+      "fetchedAt": "2026-12-11T10:01:37.373Z"
     },
     {
       "id": "phxstack-elixir",
@@ -4877,7 +5072,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:22.181Z"
+      "fetchedAt": "2026-12-11T10:01:37.449Z"
     },
     {
       "id": "phxstack-forward-implementation-first",
@@ -4892,7 +5087,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:22.274Z"
+      "fetchedAt": "2026-12-11T10:01:37.544Z"
     },
     {
       "id": "phxstack-interview",
@@ -4907,7 +5102,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:22.363Z"
+      "fetchedAt": "2026-12-11T10:01:37.621Z"
     },
     {
       "id": "phxstack-learn",
@@ -4922,7 +5117,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:22.449Z"
+      "fetchedAt": "2026-12-11T10:01:37.707Z"
     },
     {
       "id": "phxstack-nail",
@@ -4937,7 +5132,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:22.535Z"
+      "fetchedAt": "2026-12-11T10:01:37.789Z"
     },
     {
       "id": "phxstack-plan",
@@ -4952,7 +5147,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:22.618Z"
+      "fetchedAt": "2026-12-11T10:01:37.888Z"
     },
     {
       "id": "phxstack-push",
@@ -4967,7 +5162,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:22.710Z"
+      "fetchedAt": "2026-12-11T10:01:37.959Z"
     },
     {
       "id": "phxstack-roast",
@@ -4982,7 +5177,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:22.810Z"
+      "fetchedAt": "2026-12-11T10:01:38.049Z"
     },
     {
       "id": "phxstack-simplify",
@@ -4997,7 +5192,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:22.904Z"
+      "fetchedAt": "2026-12-11T10:01:38.145Z"
     },
     {
       "id": "phxstack",
@@ -5012,7 +5207,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:22.978Z"
+      "fetchedAt": "2026-12-11T10:01:38.257Z"
     },
     {
       "id": "prototype",
@@ -5027,7 +5222,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:23.068Z"
+      "fetchedAt": "2026-12-11T10:01:38.332Z"
     },
     {
       "id": "research",
@@ -5042,7 +5237,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:23.157Z"
+      "fetchedAt": "2026-12-11T10:01:38.417Z"
     },
     {
       "id": "resolving-merge-conflicts",
@@ -5057,7 +5252,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:23.237Z"
+      "fetchedAt": "2026-12-11T10:01:38.507Z"
     },
     {
       "id": "tdd",
@@ -5072,7 +5267,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:23.309Z"
+      "fetchedAt": "2026-12-11T10:01:38.594Z"
     },
     {
       "id": "wizard",
@@ -5087,7 +5282,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:23.398Z"
+      "fetchedAt": "2026-12-11T10:01:38.699Z"
     },
     {
       "id": "manim-composer",
@@ -5102,7 +5297,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:25.379Z"
+      "fetchedAt": "2026-12-11T10:01:40.857Z"
     },
     {
       "id": "manimce-best-practices",
@@ -5117,7 +5312,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:25.475Z"
+      "fetchedAt": "2026-12-11T10:01:40.926Z"
     },
     {
       "id": "manimgl-best-practices",
@@ -5132,7 +5327,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:25.563Z"
+      "fetchedAt": "2026-12-11T10:01:41.024Z"
     },
     {
       "id": "compare-runs",
@@ -5147,7 +5342,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:26.579Z"
+      "fetchedAt": "2026-12-11T10:01:42.206Z"
     },
     {
       "id": "diagnose-failed-run",
@@ -5162,7 +5357,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:26.700Z"
+      "fetchedAt": "2026-12-11T10:01:42.293Z"
     },
     {
       "id": "evaluate-run",
@@ -5177,7 +5372,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:26.816Z"
+      "fetchedAt": "2026-12-11T10:01:42.380Z"
     },
     {
       "id": "file-run-issues",
@@ -5192,7 +5387,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:26.914Z"
+      "fetchedAt": "2026-12-11T10:01:42.468Z"
     },
     {
       "id": "run-summary",
@@ -5207,7 +5402,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:27.010Z"
+      "fetchedAt": "2026-12-11T10:01:42.574Z"
     },
     {
       "id": "update-optimal-blog",
@@ -5222,7 +5417,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:27.098Z"
+      "fetchedAt": "2026-12-11T10:01:42.685Z"
     },
     {
       "id": "ab-test",
@@ -5237,7 +5432,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:31.043Z"
+      "fetchedAt": "2026-12-11T10:01:46.900Z"
     },
     {
       "id": "audit",
@@ -5252,7 +5447,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:31.141Z"
+      "fetchedAt": "2026-12-11T10:01:47.016Z"
     },
     {
       "id": "cart",
@@ -5267,7 +5462,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:31.258Z"
+      "fetchedAt": "2026-12-11T10:01:47.104Z"
     },
     {
       "id": "conversion-carousel",
@@ -5282,7 +5477,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:31.363Z"
+      "fetchedAt": "2026-12-11T10:01:47.224Z"
     },
     {
       "id": "design-page",
@@ -5297,7 +5492,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:31.461Z"
+      "fetchedAt": "2026-12-11T10:01:47.331Z"
     },
     {
       "id": "full-funnel-analysis",
@@ -5312,7 +5507,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:31.554Z"
+      "fetchedAt": "2026-12-11T10:01:47.439Z"
     },
     {
       "id": "optimize",
@@ -5327,7 +5522,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:31.650Z"
+      "fetchedAt": "2026-12-11T10:01:47.531Z"
     },
     {
       "id": "plan-assets",
@@ -5342,7 +5537,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:31.743Z"
+      "fetchedAt": "2026-12-11T10:01:47.615Z"
     },
     {
       "id": "plan-campaign",
@@ -5357,7 +5552,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:31.843Z"
+      "fetchedAt": "2026-12-11T10:01:47.693Z"
     },
     {
       "id": "plan-page",
@@ -5372,7 +5567,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:31.933Z"
+      "fetchedAt": "2026-12-11T10:01:47.792Z"
     },
     {
       "id": "publish",
@@ -5387,7 +5582,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:32.026Z"
+      "fetchedAt": "2026-12-11T10:01:47.908Z"
     },
     {
       "id": "quiz",
@@ -5402,7 +5597,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:32.140Z"
+      "fetchedAt": "2026-12-11T10:01:48.024Z"
     },
     {
       "id": "setup",
@@ -5417,7 +5612,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:32.241Z"
+      "fetchedAt": "2026-12-11T10:01:48.117Z"
     },
     {
       "id": "visualize-page",
@@ -5432,22 +5627,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:32.357Z"
-    },
-    {
-      "id": "api-fuzzing-bug-bounty",
-      "name": "api-fuzzing-for-bug-bounty",
-      "description": "This skill should be used when the user asks to \"test API security\", \"fuzz APIs\", \"find IDOR vulnerabilities\", \"test REST API\", \"test GraphQL\", \"API penetration testing\", \"bug bounty API testing\", or needs guidance on API security assessment techniques.",
-      "license": "MIT",
-      "sourceUrl": "https://github.com/agent-skills-hub/agent-skills-hub/tree/HEAD/skills/api-fuzzing-bug-bounty",
-      "rawUrl": "https://raw.githubusercontent.com/agent-skills-hub/agent-skills-hub/HEAD/skills/api-fuzzing-bug-bounty/SKILL.md",
-      "sourceId": "discovered-agent-skills-hub-agent-skills-hub",
-      "fingerprint": "api-fuzzing-for-bug-bounty::e1ef4d99bd023c24",
-      "score": 95,
-      "hasScriptsHint": false,
-      "requiresManualReview": false,
-      "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:42.251Z"
+      "fetchedAt": "2026-12-11T10:01:48.202Z"
     },
     {
       "id": "ab-test-agent-skills-mcp-changes-with-caliper",
@@ -5462,7 +5642,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:47.478Z"
+      "fetchedAt": "2026-12-11T10:01:59.910Z"
     },
     {
       "id": "academic-paper-citation-network-mapper",
@@ -5477,7 +5657,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:47.552Z"
+      "fetchedAt": "2026-12-11T10:01:59.996Z"
     },
     {
       "id": "acf-custom-fields-rest-exposer",
@@ -5492,7 +5672,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:47.627Z"
+      "fetchedAt": "2026-12-11T10:02:00.088Z"
     },
     {
       "id": "acf-extended-advanced-custom-fields-workflows",
@@ -5507,7 +5687,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:47.709Z"
+      "fetchedAt": "2026-12-11T10:02:00.179Z"
     },
     {
       "id": "acf-to-gutenberg-block-migrator",
@@ -5522,7 +5702,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:47.788Z"
+      "fetchedAt": "2026-12-11T10:02:00.276Z"
     },
     {
       "id": "act-local-github-actions-runner",
@@ -5537,7 +5717,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:47.885Z"
+      "fetchedAt": "2026-12-11T10:02:00.362Z"
     },
     {
       "id": "activepieces-open-source-workflow-automation",
@@ -5552,7 +5732,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:47.988Z"
+      "fetchedAt": "2026-12-11T10:02:00.459Z"
     },
     {
       "id": "activitywatch-automated-time-tracker",
@@ -5567,7 +5747,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:48.078Z"
+      "fetchedAt": "2026-12-11T10:02:00.571Z"
     },
     {
       "id": "add-a-browser-review-checkpoint-before-risky-agent-actions-with-agentclick",
@@ -5582,7 +5762,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:48.153Z"
+      "fetchedAt": "2026-12-11T10:02:00.659Z"
     },
     {
       "id": "add-claude-design-system-and-accessibility-workflows-with-ux-ui-agent-skills",
@@ -5597,7 +5777,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:48.252Z"
+      "fetchedAt": "2026-12-11T10:02:00.750Z"
     },
     {
       "id": "add-graph-backed-memory-and-context-retrieval-to-agent-workflows",
@@ -5612,7 +5792,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:48.354Z"
+      "fetchedAt": "2026-12-11T10:02:00.843Z"
     },
     {
       "id": "add-ide-style-semantic-code-navigation-and-symbol-safe-refactors-to-coding-agents-through-serena",
@@ -5627,7 +5807,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:48.447Z"
+      "fetchedAt": "2026-12-11T10:02:00.933Z"
     },
     {
       "id": "add-managed-long-term-memory-to-langgraph-agents-with-langmem",
@@ -5642,7 +5822,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:48.526Z"
+      "fetchedAt": "2026-12-11T10:02:01.051Z"
     },
     {
       "id": "add-multimodal-lifelong-memory-to-mcp-and-python-agents-with-simplemem",
@@ -5657,7 +5837,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:48.624Z"
+      "fetchedAt": "2026-12-11T10:02:01.177Z"
     },
     {
       "id": "add-persistent-project-memory-and-hook-driven-synthesis-with-claude-memory-kit",
@@ -5672,7 +5852,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:48.702Z"
+      "fetchedAt": "2026-12-11T10:02:01.289Z"
     },
     {
       "id": "add-postgres-native-vector-retrieval-to-agent-and-rag-workflows-with-pgvector",
@@ -5687,7 +5867,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:48.780Z"
+      "fetchedAt": "2026-12-11T10:02:01.369Z"
     },
     {
       "id": "add-runtime-guardrails-to-typescript-agents-with-voltagent",
@@ -5702,7 +5882,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:48.859Z"
+      "fetchedAt": "2026-12-11T10:02:01.479Z"
     },
     {
       "id": "add-shell-and-cli-smoke-tests-before-refactors-ship",
@@ -5717,7 +5897,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:48.954Z"
+      "fetchedAt": "2026-12-11T10:02:01.602Z"
     },
     {
       "id": "add-temporal-context-memory-to-agent-workflows-with-zep",
@@ -5732,7 +5912,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:49.059Z"
+      "fetchedAt": "2026-12-11T10:02:01.698Z"
     },
     {
       "id": "address-github-pr-review-comments-from-the-current-branch-with-gh-address-comments",
@@ -5747,7 +5927,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:49.152Z"
+      "fetchedAt": "2026-12-11T10:02:01.792Z"
     },
     {
       "id": "adobe-firefly-api-batch-image-generator",
@@ -5762,7 +5942,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:49.225Z"
+      "fetchedAt": "2026-12-11T10:02:01.871Z"
     },
     {
       "id": "adobe-photoshop-api-batch-processor",
@@ -5777,7 +5957,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:49.310Z"
+      "fetchedAt": "2026-12-11T10:02:01.971Z"
     },
     {
       "id": "adspy-ad-research-mcp",
@@ -5792,7 +5972,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:49.388Z"
+      "fetchedAt": "2026-12-11T10:02:02.058Z"
     },
     {
       "id": "advance-gitops-app-manifests-to-newer-container-tags-with-argo-cd-image-updater",
@@ -5807,7 +5987,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:49.476Z"
+      "fetchedAt": "2026-12-11T10:02:02.171Z"
     },
     {
       "id": "advanced-custom-fields-rest-schema-mapper",
@@ -5822,187 +6002,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:49.554Z"
-    },
-    {
-      "id": "aerc-extensible-terminal-email-client",
-      "name": "aerc-extensible-terminal-email-client-with-imap-jmap-and-notmuch",
-      "description": "aerc is a terminal-based email client written in Go with first-class support for IMAP, SMTP, JMAP, Maildir, and Notmuch. It features Vim-like keybindings, email threading, HTML rendering, built-in patch management, and deep UNIX integration through pipes and commands.",
-      "license": "MIT",
-      "sourceUrl": "https://github.com/agentskillexchange/skills/tree/HEAD/skills/aerc-extensible-terminal-email-client",
-      "rawUrl": "https://raw.githubusercontent.com/agentskillexchange/skills/HEAD/skills/aerc-extensible-terminal-email-client/SKILL.md",
-      "sourceId": "discovered-agentskillexchange-skills",
-      "fingerprint": "aerc-extensible-terminal-email-client-with-imap-jmap-and-notmuch::511b1e2462cc8195",
-      "score": 95,
-      "hasScriptsHint": false,
-      "requiresManualReview": false,
-      "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:49.643Z"
-    },
-    {
-      "id": "affine-knowledge-base-collaborative-workspace-platform",
-      "name": "affine-knowledge-base-and-collaborative-workspace-platform",
-      "description": "AFFiNE is an open source workspace that combines docs, whiteboards, and lightweight databases in one product. This skill is useful when an agent needs to structure notes, maintain linked knowledge, or automate content workflows around AFFiNE workspaces and self-hosted deployments.",
-      "license": "MIT",
-      "sourceUrl": "https://github.com/agentskillexchange/skills/tree/HEAD/skills/affine-knowledge-base-collaborative-workspace-platform",
-      "rawUrl": "https://raw.githubusercontent.com/agentskillexchange/skills/HEAD/skills/affine-knowledge-base-collaborative-workspace-platform/SKILL.md",
-      "sourceId": "discovered-agentskillexchange-skills",
-      "fingerprint": "affine-knowledge-base-and-collaborative-workspace-platform::b1fdd6cb0ee788fa",
-      "score": 95,
-      "hasScriptsHint": false,
-      "requiresManualReview": false,
-      "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:49.721Z"
-    },
-    {
-      "id": "age-modern-file-encryption-tool",
-      "name": "age-modern-file-encryption-tool",
-      "description": "Encrypt and decrypt files with age (FiloSottile/age), a simple, modern encryption tool with small explicit keys, post-quantum support, no config options, and UNIX-style composability. A practical replacement for GPG in most workflows.",
-      "license": "MIT",
-      "sourceUrl": "https://github.com/agentskillexchange/skills/tree/HEAD/skills/age-modern-file-encryption-tool",
-      "rawUrl": "https://raw.githubusercontent.com/agentskillexchange/skills/HEAD/skills/age-modern-file-encryption-tool/SKILL.md",
-      "sourceId": "discovered-agentskillexchange-skills",
-      "fingerprint": "age-modern-file-encryption-tool::6a572f3b725ebfdb",
-      "score": 95,
-      "hasScriptsHint": false,
-      "requiresManualReview": false,
-      "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:49.799Z"
-    },
-    {
-      "id": "agent-browser-operator",
-      "name": "agent-browser-operator",
-      "description": "Interactive browser skill for logged-in flows, dynamic pages, and session-aware site operations.",
-      "license": "MIT",
-      "sourceUrl": "https://github.com/agentskillexchange/skills/tree/HEAD/skills/agent-browser-operator",
-      "rawUrl": "https://raw.githubusercontent.com/agentskillexchange/skills/HEAD/skills/agent-browser-operator/SKILL.md",
-      "sourceId": "discovered-agentskillexchange-skills",
-      "fingerprint": "agent-browser-operator::cbdc5536dbc5b57a",
-      "score": 95,
-      "hasScriptsHint": false,
-      "requiresManualReview": false,
-      "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:49.895Z"
-    },
-    {
-      "id": "agent-guild-trust",
-      "name": "check-agent-counterparty-trust-with-agent-guild",
-      "description": "Checks evidence about an unfamiliar autonomous agent before delegation, verifies signed Agent Guild passports, and returns a bounded hire, caution, or avoid recommendation without taking consequential action.",
-      "license": "MIT",
-      "sourceUrl": "https://github.com/agentskillexchange/skills/tree/HEAD/skills/agent-guild-trust",
-      "rawUrl": "https://raw.githubusercontent.com/agentskillexchange/skills/HEAD/skills/agent-guild-trust/SKILL.md",
-      "sourceId": "discovered-agentskillexchange-skills",
-      "fingerprint": "check-agent-counterparty-trust-with-agent-guild::84763dedfaf8fe87",
-      "score": 95,
-      "hasScriptsHint": false,
-      "requiresManualReview": false,
-      "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:49.968Z"
-    },
-    {
-      "id": "agent-media-ugc-video",
-      "name": "agent-media-ugc-video",
-      "description": "Use Agent Media when an agent needs to create captioned vertical UGC videos, narrated b-roll overlays, reusable characters, images, and voice through a hosted MCP server and companion skills.",
-      "license": "MIT",
-      "sourceUrl": "https://github.com/agentskillexchange/skills/tree/HEAD/skills/agent-media-ugc-video",
-      "rawUrl": "https://raw.githubusercontent.com/agentskillexchange/skills/HEAD/skills/agent-media-ugc-video/SKILL.md",
-      "sourceId": "discovered-agentskillexchange-skills",
-      "fingerprint": "agent-media-ugc-video::ab62d2223d5d4ad8",
-      "score": 95,
-      "hasScriptsHint": false,
-      "requiresManualReview": false,
-      "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:50.048Z"
-    },
-    {
-      "id": "agentql-natural-language-web-query-sdk-extraction-automation",
-      "name": "agentql-natural-language-web-query-sdk-for-extraction-and-automation",
-      "description": "AgentQL is TinyFish's web automation and extraction toolkit that layers a natural-language query system on top of live sites. Its Python and JavaScript SDKs integrate with Playwright and let agents target data and interface elements without depending on brittle CSS selectors alone.",
-      "license": "MIT",
-      "sourceUrl": "https://github.com/agentskillexchange/skills/tree/HEAD/skills/agentql-natural-language-web-query-sdk-extraction-automation",
-      "rawUrl": "https://raw.githubusercontent.com/agentskillexchange/skills/HEAD/skills/agentql-natural-language-web-query-sdk-extraction-automation/SKILL.md",
-      "sourceId": "discovered-agentskillexchange-skills",
-      "fingerprint": "agentql-natural-language-web-query-sdk-for-extraction-and-automation::fdf5a1bd2f6a2311",
-      "score": 95,
-      "hasScriptsHint": false,
-      "requiresManualReview": false,
-      "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:50.139Z"
-    },
-    {
-      "id": "agents-observe-claude-code-observability",
-      "name": "inspect-claude-code-multi-agent-runs-with-agents-observe",
-      "description": "Gives Claude Code operators a live dashboard for multi-agent sessions, tool calls, file activity, and nested task progress so debugging starts from what the agents are actually doing.",
-      "license": "MIT",
-      "sourceUrl": "https://github.com/agentskillexchange/skills/tree/HEAD/skills/agents-observe-claude-code-observability",
-      "rawUrl": "https://raw.githubusercontent.com/agentskillexchange/skills/HEAD/skills/agents-observe-claude-code-observability/SKILL.md",
-      "sourceId": "discovered-agentskillexchange-skills",
-      "fingerprint": "inspect-claude-code-multi-agent-runs-with-agents-observe::8423ef44e85ff53e",
-      "score": 95,
-      "hasScriptsHint": false,
-      "requiresManualReview": false,
-      "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:50.230Z"
-    },
-    {
-      "id": "agno-multi-modal-agent-runtime-platform",
-      "name": "agno-multi-modal-agent-runtime-platform",
-      "description": "Agno is a high-performance Python framework for building, running, and managing agentic software at scale. It provides a three-layer architecture — framework, runtime, and control plane — enabling developers to go from agent prototype to production API in roughly 20 lines of code.",
-      "license": "MIT",
-      "sourceUrl": "https://github.com/agentskillexchange/skills/tree/HEAD/skills/agno-multi-modal-agent-runtime-platform",
-      "rawUrl": "https://raw.githubusercontent.com/agentskillexchange/skills/HEAD/skills/agno-multi-modal-agent-runtime-platform/SKILL.md",
-      "sourceId": "discovered-agentskillexchange-skills",
-      "fingerprint": "agno-multi-modal-agent-runtime-platform::1dd1c043eaae8761",
-      "score": 95,
-      "hasScriptsHint": false,
-      "requiresManualReview": false,
-      "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:50.327Z"
-    },
-    {
-      "id": "ahrefs-backlink-content-planner",
-      "name": "ahrefs-backlink-content-planner",
-      "description": "Leverages Ahrefs REST API v3 to identify content gap opportunities through competing domain analysis. Pulls referring domains data, anchor text distributions, and DR metrics to prioritize content creation for link-worthy topics.",
-      "license": "MIT",
-      "sourceUrl": "https://github.com/agentskillexchange/skills/tree/HEAD/skills/ahrefs-backlink-content-planner",
-      "rawUrl": "https://raw.githubusercontent.com/agentskillexchange/skills/HEAD/skills/ahrefs-backlink-content-planner/SKILL.md",
-      "sourceId": "discovered-agentskillexchange-skills",
-      "fingerprint": "ahrefs-backlink-content-planner::de6d44c48523f0ea",
-      "score": 95,
-      "hasScriptsHint": false,
-      "requiresManualReview": false,
-      "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:50.399Z"
-    },
-    {
-      "id": "ahrefs-content-gap-finder-agent",
-      "name": "ahrefs-content-gap-finder",
-      "description": "Identifies content gaps using the Ahrefs API v3 /site-explorer/organic-keywords endpoint. Compares competitor keyword profiles and surfaces untapped opportunities with volume, KD, and SERP feature data.",
-      "license": "MIT",
-      "sourceUrl": "https://github.com/agentskillexchange/skills/tree/HEAD/skills/ahrefs-content-gap-finder-agent",
-      "rawUrl": "https://raw.githubusercontent.com/agentskillexchange/skills/HEAD/skills/ahrefs-content-gap-finder-agent/SKILL.md",
-      "sourceId": "discovered-agentskillexchange-skills",
-      "fingerprint": "ahrefs-content-gap-finder::9bea954ecf759cef",
-      "score": 95,
-      "hasScriptsHint": false,
-      "requiresManualReview": false,
-      "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:50.474Z"
-    },
-    {
-      "id": "ahrefs-keyword-gap-analysis-skill",
-      "name": "ahrefs-keyword-gap-analysis-skill",
-      "description": "Identifies keyword opportunities by comparing competitor rankings using Ahrefs' /v3/site-explorer/organic-keywords API endpoint. Calculates traffic potential from search volume, CPC, and keyword difficulty scores.",
-      "license": "MIT",
-      "sourceUrl": "https://github.com/agentskillexchange/skills/tree/HEAD/skills/ahrefs-keyword-gap-analysis-skill",
-      "rawUrl": "https://raw.githubusercontent.com/agentskillexchange/skills/HEAD/skills/ahrefs-keyword-gap-analysis-skill/SKILL.md",
-      "sourceId": "discovered-agentskillexchange-skills",
-      "fingerprint": "ahrefs-keyword-gap-analysis-skill::81b9623496b352cc",
-      "score": 95,
-      "hasScriptsHint": false,
-      "requiresManualReview": false,
-      "status": "staging",
-      "fetchedAt": "2026-12-11T04:20:50.591Z"
+      "fetchedAt": "2026-12-11T10:02:02.289Z"
     }
   ],
   "rejected": [
@@ -6695,14 +6695,6 @@
       "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-community-forum\"}"
     },
     {
-      "id": "kostja-directory-submission",
-      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/channels/community/directory-submission",
-      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/channels/community/directory-submission/SKILL.md",
-      "sourceId": "kostja94-marketing-skills",
-      "repo": "kostja94/marketing-skills",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-directory-submission\"}"
-    },
-    {
       "id": "kostja-product-hunt-launch",
       "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/channels/community/product-hunt-launch",
       "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/channels/community/product-hunt-launch/SKILL.md",
@@ -6717,14 +6709,6 @@
       "sourceId": "kostja94-marketing-skills",
       "repo": "kostja94/marketing-skills",
       "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-distribution-channels\"}"
-    },
-    {
-      "id": "kostja-email-marketing",
-      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/channels/owned/email-marketing",
-      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/channels/owned/email-marketing/SKILL.md",
-      "sourceId": "kostja94-marketing-skills",
-      "repo": "kostja94/marketing-skills",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-email-marketing\"}"
     },
     {
       "id": "kostja-employee-generated-content",
@@ -6781,14 +6765,6 @@
       "sourceId": "kostja94-marketing-skills",
       "repo": "kostja94/marketing-skills",
       "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-referral-program\"}"
-    },
-    {
-      "id": "kostja-competitor-research",
-      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/competitor-research",
-      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/competitor-research/SKILL.md",
-      "sourceId": "kostja94-marketing-skills",
-      "repo": "kostja94/marketing-skills",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-competitor-research\"}"
     },
     {
       "id": "kostja-tab-accordion",
@@ -6935,36 +6911,12 @@
       "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-display-ads\"}"
     },
     {
-      "id": "kostja-native-ads",
-      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/paid-ads/formats/native-ads",
-      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/paid-ads/formats/native-ads/SKILL.md",
-      "sourceId": "kostja94-marketing-skills",
-      "repo": "kostja94/marketing-skills",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-native-ads\"}"
-    },
-    {
-      "id": "kostja-google-ads",
-      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/paid-ads/platforms/google-ads",
-      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/paid-ads/platforms/google-ads/SKILL.md",
-      "sourceId": "kostja94-marketing-skills",
-      "repo": "kostja94/marketing-skills",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-google-ads\"}"
-    },
-    {
       "id": "kostja-linkedin-ads",
       "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/paid-ads/platforms/linkedin-ads",
       "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/paid-ads/platforms/linkedin-ads/SKILL.md",
       "sourceId": "kostja94-marketing-skills",
       "repo": "kostja94/marketing-skills",
       "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-linkedin-ads\"}"
-    },
-    {
-      "id": "kostja-meta-ads",
-      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/paid-ads/platforms/meta-ads",
-      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/paid-ads/platforms/meta-ads/SKILL.md",
-      "sourceId": "kostja94-marketing-skills",
-      "repo": "kostja94/marketing-skills",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-meta-ads\"}"
     },
     {
       "id": "kostja-reddit-ads",
@@ -6999,14 +6951,6 @@
       "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-github\"}"
     },
     {
-      "id": "kostja-content-optimization",
-      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/content/content-optimization",
-      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/content/content-optimization/SKILL.md",
-      "sourceId": "kostja94-marketing-skills",
-      "repo": "kostja94/marketing-skills",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-content-optimization\"}"
-    },
-    {
       "id": "kostja-content-strategy",
       "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/content/content-strategy",
       "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/content/content-strategy/SKILL.md",
@@ -7023,28 +6967,12 @@
       "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-eeat-signals\"}"
     },
     {
-      "id": "kostja-entity-seo",
-      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/entity-seo",
-      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/entity-seo/SKILL.md",
-      "sourceId": "kostja94-marketing-skills",
-      "repo": "kostja94/marketing-skills",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-entity-seo\"}"
-    },
-    {
       "id": "kostja-backlink-analysis",
       "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/off-page/backlink-analysis",
       "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/off-page/backlink-analysis/SKILL.md",
       "sourceId": "kostja94-marketing-skills",
       "repo": "kostja94/marketing-skills",
       "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-backlink-analysis\"}"
-    },
-    {
-      "id": "kostja-link-building",
-      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/off-page/link-building",
-      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/off-page/link-building/SKILL.md",
-      "sourceId": "kostja94-marketing-skills",
-      "repo": "kostja94/marketing-skills",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-link-building\"}"
     },
     {
       "id": "kostja-featured-snippet",
@@ -7071,14 +6999,6 @@
       "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-internal-links\"}"
     },
     {
-      "id": "kostja-open-graph",
-      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/on-page/open-graph",
-      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/on-page/open-graph/SKILL.md",
-      "sourceId": "kostja94-marketing-skills",
-      "repo": "kostja94/marketing-skills",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-open-graph\"}"
-    },
-    {
       "id": "kostja-outbound-links",
       "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/on-page/outbound-links",
       "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/on-page/outbound-links/SKILL.md",
@@ -7087,52 +7007,12 @@
       "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-outbound-links\"}"
     },
     {
-      "id": "kostja-serp-features",
-      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/on-page/serp-features",
-      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/on-page/serp-features/SKILL.md",
-      "sourceId": "kostja94-marketing-skills",
-      "repo": "kostja94/marketing-skills",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-serp-features\"}"
-    },
-    {
-      "id": "kostja-twitter-cards",
-      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/on-page/twitter-cards",
-      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/on-page/twitter-cards/SKILL.md",
-      "sourceId": "kostja94-marketing-skills",
-      "repo": "kostja94/marketing-skills",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-twitter-cards\"}"
-    },
-    {
-      "id": "kostja-url-structure",
-      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/on-page/url-structure",
-      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/on-page/url-structure/SKILL.md",
-      "sourceId": "kostja94-marketing-skills",
-      "repo": "kostja94/marketing-skills",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-url-structure\"}"
-    },
-    {
       "id": "kostja-video-optimization",
       "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/on-page/video-optimization",
       "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/on-page/video-optimization/SKILL.md",
       "sourceId": "kostja94-marketing-skills",
       "repo": "kostja94/marketing-skills",
       "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-video-optimization\"}"
-    },
-    {
-      "id": "kostja-parasite-seo",
-      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/parasite-seo",
-      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/parasite-seo/SKILL.md",
-      "sourceId": "kostja94-marketing-skills",
-      "repo": "kostja94/marketing-skills",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-parasite-seo\"}"
-    },
-    {
-      "id": "kostja-programmatic-seo",
-      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/programmatic-seo",
-      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/programmatic-seo/SKILL.md",
-      "sourceId": "kostja94-marketing-skills",
-      "repo": "kostja94/marketing-skills",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-programmatic-seo\"}"
     },
     {
       "id": "kostja-core-web-vitals",
@@ -7159,36 +7039,12 @@
       "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-indexnow\"}"
     },
     {
-      "id": "kostja-mobile-friendly",
-      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/technical/mobile-friendly",
-      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/technical/mobile-friendly/SKILL.md",
-      "sourceId": "kostja94-marketing-skills",
-      "repo": "kostja94/marketing-skills",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-mobile-friendly\"}"
-    },
-    {
-      "id": "kostja-rendering-strategies",
-      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/seo/technical/rendering-strategies",
-      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/seo/technical/rendering-strategies/SKILL.md",
-      "sourceId": "kostja94-marketing-skills",
-      "repo": "kostja94/marketing-skills",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-rendering-strategies\"}"
-    },
-    {
       "id": "kostja-brand-monitoring",
       "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/strategies/brand/brand-monitoring",
       "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/strategies/brand/brand-monitoring/SKILL.md",
       "sourceId": "kostja94-marketing-skills",
       "repo": "kostja94/marketing-skills",
       "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-brand-monitoring\"}"
-    },
-    {
-      "id": "kostja-brand-protection",
-      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/strategies/brand/brand-protection",
-      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/strategies/brand/brand-protection/SKILL.md",
-      "sourceId": "kostja94-marketing-skills",
-      "repo": "kostja94/marketing-skills",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-brand-protection\"}"
     },
     {
       "id": "kostja-branding",
@@ -7221,14 +7077,6 @@
       "sourceId": "kostja94-marketing-skills",
       "repo": "kostja94/marketing-skills",
       "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-domain-architecture\"}"
-    },
-    {
-      "id": "kostja-domain-selection",
-      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/strategies/commercial/domain/domain-selection",
-      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/strategies/commercial/domain/domain-selection/SKILL.md",
-      "sourceId": "kostja94-marketing-skills",
-      "repo": "kostja94/marketing-skills",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-domain-selection\"}"
     },
     {
       "id": "kostja-multi-domain-brand-seo",
@@ -7277,14 +7125,6 @@
       "sourceId": "kostja94-marketing-skills",
       "repo": "kostja94/marketing-skills",
       "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-seo-audit\"}"
-    },
-    {
-      "id": "kostja-website-structure",
-      "sourceUrl": "https://github.com/kostja94/marketing-skills/tree/HEAD/skills/strategies/structure/website-structure",
-      "rawUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills/strategies/structure/website-structure/SKILL.md",
-      "sourceId": "kostja94-marketing-skills",
-      "repo": "kostja94/marketing-skills",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"kostja-website-structure\"}"
     },
     {
       "id": "aaron-seo-domain-authority-auditor",
@@ -9247,110 +9087,6 @@
       "reason": "pasta scripts/ → só review manual (não auto-staging)"
     },
     {
-      "id": "aitmpl-seo-optimizer",
-      "sourceUrl": "https://github.com/davila7/claude-code-templates/tree/HEAD/cli-tool/components/skills/business-marketing/seo-optimizer",
-      "rawUrl": "https://raw.githubusercontent.com/davila7/claude-code-templates/HEAD/cli-tool/components/skills/business-marketing/seo-optimizer/SKILL.md",
-      "sourceId": "davila7-claude-code-templates",
-      "repo": "davila7/claude-code-templates",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"aitmpl-seo-optimizer\"}"
-    },
-    {
-      "id": "aitmpl-seoagent",
-      "sourceUrl": "https://github.com/davila7/claude-code-templates/tree/HEAD/cli-tool/components/skills/business-marketing/seoagent",
-      "rawUrl": "https://raw.githubusercontent.com/davila7/claude-code-templates/HEAD/cli-tool/components/skills/business-marketing/seoagent/SKILL.md",
-      "sourceId": "davila7-claude-code-templates",
-      "repo": "davila7/claude-code-templates",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"aitmpl-seoagent\"}"
-    },
-    {
-      "id": "aitmpl-signup-flow-cro",
-      "sourceUrl": "https://github.com/davila7/claude-code-templates/tree/HEAD/cli-tool/components/skills/business-marketing/signup-flow-cro",
-      "rawUrl": "https://raw.githubusercontent.com/davila7/claude-code-templates/HEAD/cli-tool/components/skills/business-marketing/signup-flow-cro/SKILL.md",
-      "sourceId": "davila7-claude-code-templates",
-      "repo": "davila7/claude-code-templates",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"aitmpl-signup-flow-cro\"}"
-    },
-    {
-      "id": "aitmpl-viral-generator-builder",
-      "sourceUrl": "https://github.com/davila7/claude-code-templates/tree/HEAD/cli-tool/components/skills/business-marketing/viral-generator-builder",
-      "rawUrl": "https://raw.githubusercontent.com/davila7/claude-code-templates/HEAD/cli-tool/components/skills/business-marketing/viral-generator-builder/SKILL.md",
-      "sourceId": "davila7-claude-code-templates",
-      "repo": "davila7/claude-code-templates",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"aitmpl-viral-generator-builder\"}"
-    },
-    {
-      "id": "aitmpl-career-changer-translator",
-      "sourceUrl": "https://github.com/davila7/claude-code-templates/tree/HEAD/cli-tool/components/skills/career/career-changer-translator",
-      "rawUrl": "https://raw.githubusercontent.com/davila7/claude-code-templates/HEAD/cli-tool/components/skills/career/career-changer-translator/SKILL.md",
-      "sourceId": "davila7-claude-code-templates",
-      "repo": "davila7/claude-code-templates",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"aitmpl-career-changer-translator\"}"
-    },
-    {
-      "id": "aitmpl-cover-letter-generator",
-      "sourceUrl": "https://github.com/davila7/claude-code-templates/tree/HEAD/cli-tool/components/skills/career/cover-letter-generator",
-      "rawUrl": "https://raw.githubusercontent.com/davila7/claude-code-templates/HEAD/cli-tool/components/skills/career/cover-letter-generator/SKILL.md",
-      "sourceId": "davila7-claude-code-templates",
-      "repo": "davila7/claude-code-templates",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"aitmpl-cover-letter-generator\"}"
-    },
-    {
-      "id": "aitmpl-creative-portfolio-resume",
-      "sourceUrl": "https://github.com/davila7/claude-code-templates/tree/HEAD/cli-tool/components/skills/career/creative-portfolio-resume",
-      "rawUrl": "https://raw.githubusercontent.com/davila7/claude-code-templates/HEAD/cli-tool/components/skills/career/creative-portfolio-resume/SKILL.md",
-      "sourceId": "davila7-claude-code-templates",
-      "repo": "davila7/claude-code-templates",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"aitmpl-creative-portfolio-resume\"}"
-    },
-    {
-      "id": "aitmpl-executive-resume-writer",
-      "sourceUrl": "https://github.com/davila7/claude-code-templates/tree/HEAD/cli-tool/components/skills/career/executive-resume-writer",
-      "rawUrl": "https://raw.githubusercontent.com/davila7/claude-code-templates/HEAD/cli-tool/components/skills/career/executive-resume-writer/SKILL.md",
-      "sourceId": "davila7-claude-code-templates",
-      "repo": "davila7/claude-code-templates",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"aitmpl-executive-resume-writer\"}"
-    },
-    {
-      "id": "aitmpl-healthcare-job-search",
-      "sourceUrl": "https://github.com/davila7/claude-code-templates/tree/HEAD/cli-tool/components/skills/career/healthcare-job-search",
-      "rawUrl": "https://raw.githubusercontent.com/davila7/claude-code-templates/HEAD/cli-tool/components/skills/career/healthcare-job-search/SKILL.md",
-      "sourceId": "davila7-claude-code-templates",
-      "repo": "davila7/claude-code-templates",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"aitmpl-healthcare-job-search\"}"
-    },
-    {
-      "id": "aitmpl-interview-prep-generator",
-      "sourceUrl": "https://github.com/davila7/claude-code-templates/tree/HEAD/cli-tool/components/skills/career/interview-prep-generator",
-      "rawUrl": "https://raw.githubusercontent.com/davila7/claude-code-templates/HEAD/cli-tool/components/skills/career/interview-prep-generator/SKILL.md",
-      "sourceId": "davila7-claude-code-templates",
-      "repo": "davila7/claude-code-templates",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"aitmpl-interview-prep-generator\"}"
-    },
-    {
-      "id": "aitmpl-job-description-analyzer",
-      "sourceUrl": "https://github.com/davila7/claude-code-templates/tree/HEAD/cli-tool/components/skills/career/job-description-analyzer",
-      "rawUrl": "https://raw.githubusercontent.com/davila7/claude-code-templates/HEAD/cli-tool/components/skills/career/job-description-analyzer/SKILL.md",
-      "sourceId": "davila7-claude-code-templates",
-      "repo": "davila7/claude-code-templates",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"aitmpl-job-description-analyzer\"}"
-    },
-    {
-      "id": "aitmpl-linkedin-profile-optimizer",
-      "sourceUrl": "https://github.com/davila7/claude-code-templates/tree/HEAD/cli-tool/components/skills/career/linkedin-profile-optimizer",
-      "rawUrl": "https://raw.githubusercontent.com/davila7/claude-code-templates/HEAD/cli-tool/components/skills/career/linkedin-profile-optimizer/SKILL.md",
-      "sourceId": "davila7-claude-code-templates",
-      "repo": "davila7/claude-code-templates",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"aitmpl-linkedin-profile-optimizer\"}"
-    },
-    {
-      "id": "aitmpl-reference-list-builder",
-      "sourceUrl": "https://github.com/davila7/claude-code-templates/tree/HEAD/cli-tool/components/skills/career/reference-list-builder",
-      "rawUrl": "https://raw.githubusercontent.com/davila7/claude-code-templates/HEAD/cli-tool/components/skills/career/reference-list-builder/SKILL.md",
-      "sourceId": "davila7-claude-code-templates",
-      "repo": "davila7/claude-code-templates",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"aitmpl-reference-list-builder\"}"
-    },
-    {
       "id": "ck-agent-browser",
       "sourceUrl": "https://github.com/ckorhonen/claude-skills/tree/HEAD/skills/agent-browser",
       "rawUrl": "https://raw.githubusercontent.com/ckorhonen/claude-skills/HEAD/skills/agent-browser/SKILL.md",
@@ -11111,102 +10847,6 @@
       "sourceId": "discovered-agent-skills-hub-agent-skills-hub",
       "repo": "agent-skills-hub/agent-skills-hub",
       "reason": "duplicata de {\"origin\":\"community\",\"id\":\"alpha-vantage\"}"
-    },
-    {
-      "id": "alphafold-database",
-      "sourceUrl": "https://github.com/agent-skills-hub/agent-skills-hub/tree/HEAD/skills/alphafold-database",
-      "rawUrl": "https://raw.githubusercontent.com/agent-skills-hub/agent-skills-hub/HEAD/skills/alphafold-database/SKILL.md",
-      "sourceId": "discovered-agent-skills-hub-agent-skills-hub",
-      "repo": "agent-skills-hub/agent-skills-hub",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"alphafold-database\"}"
-    },
-    {
-      "id": "analytics-tracking",
-      "sourceUrl": "https://github.com/agent-skills-hub/agent-skills-hub/tree/HEAD/skills/analytics-tracking",
-      "rawUrl": "https://raw.githubusercontent.com/agent-skills-hub/agent-skills-hub/HEAD/skills/analytics-tracking/SKILL.md",
-      "sourceId": "discovered-agent-skills-hub-agent-skills-hub",
-      "repo": "agent-skills-hub/agent-skills-hub",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"analytics-tracking\"}"
-    },
-    {
-      "id": "angular-best-practices",
-      "sourceUrl": "https://github.com/agent-skills-hub/agent-skills-hub/tree/HEAD/skills/angular-best-practices",
-      "rawUrl": "https://raw.githubusercontent.com/agent-skills-hub/agent-skills-hub/HEAD/skills/angular-best-practices/SKILL.md",
-      "sourceId": "discovered-agent-skills-hub-agent-skills-hub",
-      "repo": "agent-skills-hub/agent-skills-hub",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"angular-best-practices\"}"
-    },
-    {
-      "id": "angular-migration",
-      "sourceUrl": "https://github.com/agent-skills-hub/agent-skills-hub/tree/HEAD/skills/angular-migration",
-      "rawUrl": "https://raw.githubusercontent.com/agent-skills-hub/agent-skills-hub/HEAD/skills/angular-migration/SKILL.md",
-      "sourceId": "discovered-agent-skills-hub-agent-skills-hub",
-      "repo": "agent-skills-hub/agent-skills-hub",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"angular-migration\"}"
-    },
-    {
-      "id": "angular-state-management",
-      "sourceUrl": "https://github.com/agent-skills-hub/agent-skills-hub/tree/HEAD/skills/angular-state-management",
-      "rawUrl": "https://raw.githubusercontent.com/agent-skills-hub/agent-skills-hub/HEAD/skills/angular-state-management/SKILL.md",
-      "sourceId": "discovered-agent-skills-hub-agent-skills-hub",
-      "repo": "agent-skills-hub/agent-skills-hub",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"angular-state-management\"}"
-    },
-    {
-      "id": "angular-ui-patterns",
-      "sourceUrl": "https://github.com/agent-skills-hub/agent-skills-hub/tree/HEAD/skills/angular-ui-patterns",
-      "rawUrl": "https://raw.githubusercontent.com/agent-skills-hub/agent-skills-hub/HEAD/skills/angular-ui-patterns/SKILL.md",
-      "sourceId": "discovered-agent-skills-hub-agent-skills-hub",
-      "repo": "agent-skills-hub/agent-skills-hub",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"angular-ui-patterns\"}"
-    },
-    {
-      "id": "angular",
-      "sourceUrl": "https://github.com/agent-skills-hub/agent-skills-hub/tree/HEAD/skills/angular",
-      "rawUrl": "https://raw.githubusercontent.com/agent-skills-hub/agent-skills-hub/HEAD/skills/angular/SKILL.md",
-      "sourceId": "discovered-agent-skills-hub-agent-skills-hub",
-      "repo": "agent-skills-hub/agent-skills-hub",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"aitmpl-angular\"}"
-    },
-    {
-      "id": "anndata",
-      "sourceUrl": "https://github.com/agent-skills-hub/agent-skills-hub/tree/HEAD/skills/anndata",
-      "rawUrl": "https://raw.githubusercontent.com/agent-skills-hub/agent-skills-hub/HEAD/skills/anndata/SKILL.md",
-      "sourceId": "discovered-agent-skills-hub-agent-skills-hub",
-      "repo": "agent-skills-hub/agent-skills-hub",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"anndata\"}"
-    },
-    {
-      "id": "anti-reversing-techniques",
-      "sourceUrl": "https://github.com/agent-skills-hub/agent-skills-hub/tree/HEAD/skills/anti-reversing-techniques",
-      "rawUrl": "https://raw.githubusercontent.com/agent-skills-hub/agent-skills-hub/HEAD/skills/anti-reversing-techniques/SKILL.md",
-      "sourceId": "discovered-agent-skills-hub-agent-skills-hub",
-      "repo": "agent-skills-hub/agent-skills-hub",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"anti-reversing-techniques\"}"
-    },
-    {
-      "id": "api-design-principles",
-      "sourceUrl": "https://github.com/agent-skills-hub/agent-skills-hub/tree/HEAD/skills/api-design-principles",
-      "rawUrl": "https://raw.githubusercontent.com/agent-skills-hub/agent-skills-hub/HEAD/skills/api-design-principles/SKILL.md",
-      "sourceId": "discovered-agent-skills-hub-agent-skills-hub",
-      "repo": "agent-skills-hub/agent-skills-hub",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"aitmpl-api-design-principles\"}"
-    },
-    {
-      "id": "api-documentation-generator",
-      "sourceUrl": "https://github.com/agent-skills-hub/agent-skills-hub/tree/HEAD/skills/api-documentation-generator",
-      "rawUrl": "https://raw.githubusercontent.com/agent-skills-hub/agent-skills-hub/HEAD/skills/api-documentation-generator/SKILL.md",
-      "sourceId": "discovered-agent-skills-hub-agent-skills-hub",
-      "repo": "agent-skills-hub/agent-skills-hub",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"aitmpl-api-documentation-generator\"}"
-    },
-    {
-      "id": "api-documenter",
-      "sourceUrl": "https://github.com/agent-skills-hub/agent-skills-hub/tree/HEAD/skills/api-documenter",
-      "rawUrl": "https://raw.githubusercontent.com/agent-skills-hub/agent-skills-hub/HEAD/skills/api-documenter/SKILL.md",
-      "sourceId": "discovered-agent-skills-hub-agent-skills-hub",
-      "repo": "agent-skills-hub/agent-skills-hub",
-      "reason": "duplicata de {\"origin\":\"community\",\"id\":\"api-documenter\"}"
     },
     {
       "id": "drawio-skill",
