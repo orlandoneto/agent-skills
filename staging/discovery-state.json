@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T04:02:20.522Z",
+  "updatedAt": "2026-12-12T10:24:50.728Z",
   "note": "Cache de descoberta (repos/queries). Postgres/Redis = futuro se volume exigir.",
   "queries": {
     "code-skill-md-skills-path": {
@@ -32,7 +32,7 @@
   "repos": {
     "addyosmani/agent-skills": {
       "firstSeenAt": "2026-11-12T18:46:12.854Z",
-      "lastCheckedAt": "2026-12-12T04:02:14.810Z",
+      "lastCheckedAt": "2026-12-12T10:24:43.922Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -195,7 +195,7 @@
     },
     "anthropics/skills": {
       "firstSeenAt": "2026-11-12T18:46:29.019Z",
-      "lastCheckedAt": "2026-12-11T09:58:03.826Z",
+      "lastCheckedAt": "2026-12-12T10:24:48.348Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -413,14 +413,14 @@
     },
     "alchaincyf/huashu-motion": {
       "firstSeenAt": "2026-11-13T00:53:26.412Z",
-      "lastCheckedAt": "2026-12-04T19:39:32.551Z",
+      "lastCheckedAt": "2026-12-12T10:24:45.902Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 3456,
-      "pushedAt": "2026-11-23T06:08:00Z"
+      "stars": 3621,
+      "pushedAt": "2026-12-10T12:34:19Z"
     },
     "alchaincyf/huashu-skills": {
       "firstSeenAt": "2026-11-13T00:53:27.200Z",
@@ -446,14 +446,14 @@
     },
     "alexgreensh/anidoodle": {
       "firstSeenAt": "2026-11-13T00:53:28.632Z",
-      "lastCheckedAt": "2026-12-04T19:39:33.313Z",
+      "lastCheckedAt": "2026-12-12T10:24:46.699Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "skillsPathOk": true,
-      "stars": 2695,
-      "pushedAt": "2026-11-05T20:35:49Z"
+      "stars": 3079,
+      "pushedAt": "2026-12-07T17:40:48Z"
     },
     "alexgreensh/attention-span": {
       "firstSeenAt": "2026-11-13T00:53:29.350Z",
@@ -479,14 +479,14 @@
     },
     "antfu/skills": {
       "firstSeenAt": "2026-11-13T00:53:30.800Z",
-      "lastCheckedAt": "2026-12-04T19:39:34.037Z",
+      "lastCheckedAt": "2026-12-12T10:24:48.348Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 6115,
-      "pushedAt": "2026-12-04T10:29:00Z"
+      "stars": 6143,
+      "pushedAt": "2026-12-09T06:19:41Z"
     },
     "antonbabenko/terraform-skill": {
       "firstSeenAt": "2026-11-13T00:53:31.564Z",
@@ -501,25 +501,25 @@
     },
     "antvis/l7": {
       "firstSeenAt": "2026-11-13T00:53:32.292Z",
-      "lastCheckedAt": "2026-12-04T19:39:34.845Z",
+      "lastCheckedAt": "2026-12-12T10:24:49.189Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 4089,
-      "pushedAt": "2026-12-04T15:14:29Z"
+      "stars": 4094,
+      "pushedAt": "2026-12-12T09:28:36Z"
     },
     "ar9av/obsidian-wiki": {
       "firstSeenAt": "2026-11-13T00:53:33.025Z",
-      "lastCheckedAt": "2026-12-04T19:39:35.603Z",
+      "lastCheckedAt": "2026-12-12T10:24:49.977Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 3851,
-      "pushedAt": "2026-12-04T13:22:03Z"
+      "stars": 3951,
+      "pushedAt": "2026-12-11T05:50:46Z"
     },
     "arjun988/blender-skills": {
       "firstSeenAt": "2026-11-13T00:53:33.771Z",
@@ -534,14 +534,14 @@
     },
     "arpitg1304/robotics-agent-skills": {
       "firstSeenAt": "2026-11-13T00:53:34.506Z",
-      "lastCheckedAt": "2026-12-04T19:39:36.392Z",
+      "lastCheckedAt": "2026-12-12T10:24:50.723Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "skillsPathOk": true,
-      "stars": 439,
-      "pushedAt": "2026-11-19T06:02:10Z"
+      "stars": 454,
+      "pushedAt": "2026-12-12T05:53:40Z"
     },
     "0xintuition/agent-skills": {
       "firstSeenAt": "2026-11-13T18:28:44.143Z",
@@ -567,7 +567,7 @@
     },
     "aaron-he-zhu/aaron-marketing-skills": {
       "firstSeenAt": "2026-11-13T18:28:46.044Z",
-      "lastCheckedAt": "2026-12-12T04:02:14.810Z",
+      "lastCheckedAt": "2026-12-12T10:24:43.922Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -642,13 +642,13 @@
     },
     "aiworkskills/wechat-article-skills": {
       "firstSeenAt": "2026-11-13T18:28:51.810Z",
-      "lastCheckedAt": "2026-12-05T02:14:31.948Z",
+      "lastCheckedAt": "2026-12-12T10:24:45.147Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "skillsPathOk": true,
-      "stars": 789,
+      "stars": 798,
       "pushedAt": "2026-09-23T01:36:09Z"
     },
     "alchaincyf/huashu-md-html": {
@@ -697,14 +697,14 @@
     },
     "amelnagdy/delegate-skills": {
       "firstSeenAt": "2026-11-13T18:28:56.623Z",
-      "lastCheckedAt": "2026-12-05T02:14:32.806Z",
+      "lastCheckedAt": "2026-12-12T10:24:47.527Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 2701,
-      "pushedAt": "2026-12-02T11:14:59Z"
+      "stars": 2744,
+      "pushedAt": "2026-12-09T16:46:42Z"
     },
     "ar9av/paperorchestra": {
       "firstSeenAt": "2026-11-13T18:28:57.507Z",

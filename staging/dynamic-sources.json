@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T04:02:20.522Z",
+  "updatedAt": "2026-12-12T10:24:50.728Z",
   "policyVersion": 1,
   "note": "Fontes descobertas automaticamente. Crawl mescla com policy.sourcesAllowlist. Postgres = futuro.",
   "sources": [
@@ -226,7 +226,7 @@
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
-      "discoveredAt": "2026-12-05"
+      "discoveredAt": "2026-12-12"
     },
     {
       "id": "discovered-ajnart-self-host",
@@ -253,7 +253,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-04"
+      "discoveredAt": "2026-12-12"
     },
     {
       "id": "discovered-alexgreensh-anidoodle",
@@ -262,7 +262,7 @@
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
-      "discoveredAt": "2026-12-04"
+      "discoveredAt": "2026-12-12"
     },
     {
       "id": "discovered-alexyc9381-court-skill",
@@ -307,7 +307,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-05"
+      "discoveredAt": "2026-12-12"
     },
     {
       "id": "discovered-amstaff666-figma-pilot",
@@ -352,7 +352,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-04"
+      "discoveredAt": "2026-12-12"
     },
     {
       "id": "discovered-antvis-ava",
@@ -370,7 +370,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-04"
+      "discoveredAt": "2026-12-12"
     },
     {
       "id": "discovered-anysiteio-agent-skills",
@@ -397,7 +397,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-04"
+      "discoveredAt": "2026-12-12"
     },
     {
       "id": "discovered-arch3rpro-1panel-appstore",
@@ -433,7 +433,7 @@
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
-      "discoveredAt": "2026-12-04"
+      "discoveredAt": "2026-12-12"
     },
     {
       "id": "discovered-authrain-cloud-abdullahformuli-telnyx-ai",
