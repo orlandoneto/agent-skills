@@ -1,0 +1,295 @@
+{
+  "date": "2026-12-12",
+  "newDynamic": [
+    {
+      "id": "discovered-0x0funky-agent-sprite-forge",
+      "type": "github-repo-skills",
+      "repo": "0x0funky/agent-sprite-forge",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-12-12"
+    },
+    {
+      "id": "discovered-0xintuition-agent-skills",
+      "type": "github-repo-skills",
+      "repo": "0xintuition/agent-skills",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-12-12"
+    },
+    {
+      "id": "discovered-addyosmani-web-quality-skills",
+      "type": "github-repo-skills",
+      "repo": "addyosmani/web-quality-skills",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-12-12"
+    },
+    {
+      "id": "discovered-adrianco-retort",
+      "type": "github-repo-skills",
+      "repo": "adrianco/retort",
+      "path": "skills",
+      "defaultLicense": "Apache-2.0",
+      "enabled": true,
+      "discoveredAt": "2026-12-12"
+    },
+    {
+      "id": "discovered-aerospike-agent-skills",
+      "type": "github-repo-skills",
+      "repo": "aerospike/agent-skills",
+      "path": "skills",
+      "defaultLicense": "Apache-2.0",
+      "enabled": true,
+      "discoveredAt": "2026-12-12"
+    },
+    {
+      "id": "discovered-agent-skills-hub-agent-skills-hub",
+      "type": "github-repo-skills",
+      "repo": "agent-skills-hub/agent-skills-hub",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-12-12"
+    },
+    {
+      "id": "discovered-agricidaniel-claude-blog",
+      "type": "github-repo-skills",
+      "repo": "agricidaniel/claude-blog",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-12-12"
+    },
+    {
+      "id": "discovered-ahacker-1-cre-agent-skills",
+      "type": "github-repo-skills",
+      "repo": "ahacker-1/cre-agent-skills",
+      "path": "skills",
+      "defaultLicense": "Apache-2.0",
+      "enabled": true,
+      "discoveredAt": "2026-12-12"
+    }
+  ],
+  "inspected": [
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 6742
+    },
+    {
+      "repo": "0xintuition/agent-skills",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 22
+    },
+    {
+      "repo": "addyosmani/web-quality-skills",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 3223
+    },
+    {
+      "repo": "adrianco/retort",
+      "skillsPathOk": true,
+      "license": "Apache-2.0",
+      "stars": 217
+    },
+    {
+      "repo": "aerospike/agent-skills",
+      "skillsPathOk": true,
+      "license": "Apache-2.0",
+      "stars": 20
+    },
+    {
+      "repo": "agent-skills-hub/agent-skills-hub",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 149
+    },
+    {
+      "repo": "agricidaniel/claude-blog",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 3072
+    },
+    {
+      "repo": "ahacker-1/cre-agent-skills",
+      "skillsPathOk": true,
+      "license": "Apache-2.0",
+      "stars": 157
+    }
+  ],
+  "skipped": [
+    {
+      "repo": "0xnyk/awesome-hermes-agent",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "0xquqi/sun-skill",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "0xsline/openchatcut",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "12505011/agent-workspace",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "2016judea/brick-mortar-skills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "24601/surreal-skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "24kchengye/human-skill-tree",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "917dhj/deeppapernote",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "a554b554/reactant",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "a5c-ai/babysitter",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "aaaaqwq/openclaw-team",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "aaron-he-zhu/aaron-marketing-skills",
+      "reason": "já na policy allowlist"
+    },
+    {
+      "repo": "aarondevl/dungeonpuzzle",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "aashaexo/soundshuman",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "abdulhayykhan/aegis",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "abpaul/phxstack",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "acciowork/agent-skills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "achuan-2/siyuan-plugin-task-note-management",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "actboy168/bee.lua",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "activeloopai/hivemind",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "adamtpang/summon.guide",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "reason": "já na policy allowlist"
+    },
+    {
+      "repo": "aden-hive/hive",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "adithya-s-k/manim_skill",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "aedev-tools/adobe-agent-skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "aeonfun/soul.md",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "aerovato/container",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "aerovato/operator-memory",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "aetheria-labs1/storefront-skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "affitor/affiliate-skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "agamm/claude-code-owasp",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "agent37-platform/agent37-skills-collection",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "agentdock/agentdock",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "agentplugins/agent-plugins-spec",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "agents365-ai/drawio-skill",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "agentskillexchange/skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "agentskills/agentskills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "agentspace-so/agent-skills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "agenttestingclamp/r02-alirezarezvani-claude-skills-seo",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "agricidaniel/claude-ads",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "agricidaniel/claude-obsidian",
+      "reason": "recheck em 7d"
+    }
+  ],
+  "rejected": [],
+  "note": "Descoberta GitHub-only. Google/SERP = fora. Banco grande = futuro."
+}

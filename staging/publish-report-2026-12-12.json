@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-12",
+  "published": [],
+  "skipped": [
+    {
+      "id": "browser-testing-with-devtools",
+      "reason": "já publicado (id)"
+    },
+    {
+      "id": "ci-cd-and-automation",
+      "reason": "já publicado (id)"
+    },
+    {
+      "id": "code-review-and-quality",
+      "reason": "já publicado (id)"
+    },
+    {
+      "id": "context-engineering",
+      "reason": "já publicado (id)"
+    },
+    {
+      "id": "debugging-and-error-recovery",
+      "reason": "já publicado (id)"
+    },
+    {
+      "id": "documentation-and-adrs",
+      "reason": "já publicado (id)"
+    },
+    {
+      "id": "doubt-driven-development",
+      "reason": "já publicado (id)"
+    },
+    {
+      "id": "frontend-ui-engineering",
+      "reason": "já publicado (id)"
+    },
+    {
+      "id": "git-workflow-and-versioning",
+      "reason": "já publicado (id)"
+    },
+    {
+      "id": "incremental-implementation",
+      "reason": "já publicado (id)"
+    },
+    {
+      "id": "observability-and-instrumentation",
+      "reason": "já publicado (id)"
+    },
+    {
+      "id": "performance-optimization",
+      "reason": "já publicado (id)"
+    },
+    {
+      "id": "planning-and-task-breakdown",
+      "reason": "já publicado (id)"
+    },
+    {
+      "id": "security-and-hardening",
+      "reason": "já publicado (id)"
+    },
+    {
+      "id": "shipping-and-launch",
+      "reason": "já publicado (id)"
+    },
+    {
+      "id": "source-driven-development",
+      "reason": "já publicado (id)"
+    },
+    {
+      "id": "spec-driven-development",
+      "reason": "já publicado (id)"
+    },
+    {
+      "id": "test-driven-development",
+      "reason": "já publicado (id)"
+    },
+    {
+      "id": "using-agent-skills",
+      "reason": "já publicado (id)"
+    },
+    {
+      "id": "claude-api",
+      "reason": "já publicado (id)"
+    },
+    {
+      "id": "doc-coauthoring",
+      "reason": "já publicado (id)"
+    }
+  ],
+  "held": [
+    {
+      "id": "react-view-transitions",
+      "reason": "maxPublishedCommunity"
+    }
+  ]
+}

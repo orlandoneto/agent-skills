@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:58:03.831Z",
+  "updatedAt": "2026-12-12T04:02:20.522Z",
   "policyVersion": 1,
   "note": "Fontes descobertas automaticamente. Crawl mescla com policy.sourcesAllowlist. Postgres = futuro.",
   "sources": [
@@ -10,7 +10,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-04"
+      "discoveredAt": "2026-12-12"
     },
     {
       "id": "discovered-0xintuition-agent-skills",
@@ -19,7 +19,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-05"
+      "discoveredAt": "2026-12-12"
     },
     {
       "id": "discovered-24601-surreal-skills",
@@ -64,7 +64,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-04"
+      "discoveredAt": "2026-12-12"
     },
     {
       "id": "discovered-adithya-s-k-manim_skill",
@@ -82,7 +82,7 @@
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
-      "discoveredAt": "2026-12-05"
+      "discoveredAt": "2026-12-12"
     },
     {
       "id": "discovered-aedev-tools-adobe-agent-skills",
@@ -100,7 +100,7 @@
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
-      "discoveredAt": "2026-12-05"
+      "discoveredAt": "2026-12-12"
     },
     {
       "id": "discovered-aerovato-container",
@@ -136,7 +136,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-05"
+      "discoveredAt": "2026-12-12"
     },
     {
       "id": "discovered-agents365-ai-drawio-skill",
@@ -172,7 +172,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-05"
+      "discoveredAt": "2026-12-12"
     },
     {
       "id": "discovered-agricidaniel-claude-obsidian",
@@ -190,7 +190,7 @@
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
-      "discoveredAt": "2026-12-05"
+      "discoveredAt": "2026-12-12"
     },
     {
       "id": "discovered-ahgraber-skills",
