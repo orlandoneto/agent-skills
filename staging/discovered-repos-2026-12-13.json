@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-13",
+  "newDynamic": [
+    {
+      "id": "discovered-917dhj-deeppapernote",
+      "type": "github-repo-skills",
+      "repo": "917dhj/deeppapernote",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-12-13"
+    },
+    {
+      "id": "discovered-abpaul-phxstack",
+      "type": "github-repo-skills",
+      "repo": "abpaul/phxstack",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-12-13"
+    },
+    {
+      "id": "discovered-adithya-s-k-manim_skill",
+      "type": "github-repo-skills",
+      "repo": "adithya-s-k/manim_skill",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-12-13"
+    },
+    {
+      "id": "discovered-aedev-tools-adobe-agent-skills",
+      "type": "github-repo-skills",
+      "repo": "aedev-tools/adobe-agent-skills",
+      "path": "skills",
+      "defaultLicense": "Apache-2.0",
+      "enabled": true,
+      "discoveredAt": "2026-12-13"
+    },
+    {
+      "id": "discovered-aerovato-container",
+      "type": "github-repo-skills",
+      "repo": "aerovato/container",
+      "path": "skills",
+      "defaultLicense": "BSD-3-Clause",
+      "enabled": true,
+      "discoveredAt": "2026-12-13"
+    },
+    {
+      "id": "discovered-aidevgtm-gtm-cofounder",
+      "type": "github-repo-skills",
+      "repo": "aidevgtm/gtm-cofounder",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-12-13"
+    },
+    {
+      "id": "discovered-aiscientists-dev-flowtrace",
+      "type": "github-repo-skills",
+      "repo": "aiscientists-dev/flowtrace",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2026-12-13"
+    },
+    {
+      "id": "discovered-ajnart-self-host",
+      "type": "github-repo-skills",
+      "repo": "ajnart/self-host",
+      "path": "skills",
+      "defaultLicense": "Apache-2.0",
+      "enabled": true,
+      "discoveredAt": "2026-12-13"
+    }
+  ],
+  "inspected": [
+    {
+      "repo": "917dhj/deeppapernote",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 1562
+    },
+    {
+      "repo": "abpaul/phxstack",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 0
+    },
+    {
+      "repo": "adithya-s-k/manim_skill",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 1437
+    },
+    {
+      "repo": "aedev-tools/adobe-agent-skills",
+      "skillsPathOk": true,
+      "license": "Apache-2.0",
+      "stars": 122
+    },
+    {
+      "repo": "aerovato/container",
+      "skillsPathOk": true,
+      "license": "BSD-3-Clause",
+      "stars": 392
+    },
+    {
+      "repo": "aidevgtm/gtm-cofounder",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 352
+    },
+    {
+      "repo": "aiscientists-dev/flowtrace",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 482
+    },
+    {
+      "repo": "ajnart/self-host",
+      "skillsPathOk": true,
+      "license": "Apache-2.0",
+      "stars": 1618
+    }
+  ],
+  "skipped": [
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "0xintuition/agent-skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "0xnyk/awesome-hermes-agent",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "0xquqi/sun-skill",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "0xsline/openchatcut",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "12505011/agent-workspace",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "2016judea/brick-mortar-skills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "24601/surreal-skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "24kchengye/human-skill-tree",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "a554b554/reactant",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "a5c-ai/babysitter",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "aaaaqwq/openclaw-team",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "aaron-he-zhu/aaron-marketing-skills",
+      "reason": "já na policy allowlist"
+    },
+    {
+      "repo": "aarondevl/dungeonpuzzle",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "aashaexo/soundshuman",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "abdulhayykhan/aegis",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "acciowork/agent-skills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "achuan-2/siyuan-plugin-task-note-management",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "actboy168/bee.lua",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "activeloopai/hivemind",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "adamtpang/summon.guide",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "reason": "já na policy allowlist"
+    },
+    {
+      "repo": "addyosmani/web-quality-skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "aden-hive/hive",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "adrianco/retort",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "aeonfun/soul.md",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "aerospike/agent-skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "aerovato/operator-memory",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "aetheria-labs1/storefront-skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "affitor/affiliate-skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "agamm/claude-code-owasp",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "agent-skills-hub/agent-skills-hub",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "agent37-platform/agent37-skills-collection",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "agentdock/agentdock",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "agentplugins/agent-plugins-spec",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "agents365-ai/drawio-skill",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "agentskillexchange/skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "agentskills/agentskills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "agentspace-so/agent-skills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "agenttestingclamp/r02-alirezarezvani-claude-skills-seo",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "agricidaniel/claude-ads",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "agricidaniel/claude-blog",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "agricidaniel/claude-obsidian",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "ahacker-1/cre-agent-skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "ahgraber/skills",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "ahmadawais/ramadan-cli",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "ahstn/oceans-llm",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "ai-builder-club/skills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "ai-evos/agent-skills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "aipexstudio/aipex",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "aipoch/open-science",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "aisa-team/agent-skills",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "aiskillstore/marketplace",
+      "reason": "status=rejected"
+    },
+    {
+      "repo": "aiworkskills/wechat-article-skills",
+      "reason": "recheck em 7d"
+    }
+  ],
+  "rejected": [],
+  "note": "Descoberta GitHub-only. Google/SERP = fora. Banco grande = futuro."
+}
