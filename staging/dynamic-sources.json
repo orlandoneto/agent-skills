@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T02:23:46.772Z",
+  "updatedAt": "2026-12-14T08:53:37.399Z",
   "policyVersion": 1,
   "note": "Fontes descobertas automaticamente. Crawl mescla com policy.sourcesAllowlist. Postgres = futuro.",
   "sources": [
@@ -640,7 +640,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-07"
+      "discoveredAt": "2026-12-14"
     },
     {
       "id": "discovered-hardhackerlabs-podwise-cli",
@@ -649,7 +649,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-07"
+      "discoveredAt": "2026-12-14"
     },
     {
       "id": "discovered-johnalbertini14-glitch-openclaw-skills",
@@ -721,7 +721,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-07"
+      "discoveredAt": "2026-12-14"
     },
     {
       "id": "discovered-sdf-01-gloriousagentskills",
