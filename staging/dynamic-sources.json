@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:09:15.984Z",
+  "updatedAt": "2026-12-17T23:20:30.357Z",
   "policyVersion": 1,
   "note": "Fontes descobertas automaticamente. Crawl mescla com policy.sourcesAllowlist. Postgres = futuro.",
   "sources": [
@@ -667,7 +667,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-10"
+      "discoveredAt": "2026-12-17"
     },
     {
       "id": "discovered-kbarbel640-del-skills",
@@ -685,7 +685,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-10"
+      "discoveredAt": "2026-12-17"
     },
     {
       "id": "discovered-meltedinhex-analyst-ai-pack",
@@ -694,7 +694,7 @@
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
-      "discoveredAt": "2026-12-10"
+      "discoveredAt": "2026-12-17"
     },
     {
       "id": "discovered-odinfree-storm-ecdsa-harness",
@@ -703,7 +703,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-10"
+      "discoveredAt": "2026-12-17"
     },
     {
       "id": "discovered-ouros-app-ouros-skills",
@@ -712,7 +712,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-10"
+      "discoveredAt": "2026-12-17"
     },
     {
       "id": "discovered-plurigrid-asi",
@@ -739,7 +739,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-10"
+      "discoveredAt": "2026-12-17"
     },
     {
       "id": "discovered-usmedishetty-antigravity-ecc",
@@ -748,7 +748,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-10"
+      "discoveredAt": "2026-12-17"
     }
   ]
 }
