@@ -2,8 +2,8 @@
 
 - **Novos publicados:** 0
 - **Candidatos staging:** 400
-- **Rejeitados no crawl:** 478
-- **Skipped no publish:** 21
+- **Rejeitados no crawl:** 476
+- **Skipped no publish:** 22
 - **Held (manual/teto):** 1
 
 ## Adicionados neste run
@@ -15,6 +15,7 @@ _Nenhum skill novo SAFE hoje._
 - `code-review-and-quality`: já publicado (id)
 - `context-engineering`: já publicado (id)
 - `debugging-and-error-recovery`: já publicado (id)
+- `deprecation-and-migration`: já publicado (id)
 - `documentation-and-adrs`: já publicado (id)
 - `doubt-driven-development`: já publicado (id)
 - `frontend-ui-engineering`: já publicado (id)
@@ -42,7 +43,7 @@ _Nenhum skill novo SAFE hoje._
 - **2026-11-11** — 70: academy-guide, agent-skill-creator, algorithmic-art, analyze-experiment, api-and-interface-design, brand-guidelines, browser-testing-with-devtools, canvas-design, ci-cd-and-automation, claude-api, code-review-and-quality, code-simplification (+58)
 
 ## Rejeições (top)
-- 304× duplicata
+- 302× duplicata
 - 90× licença ausente ou fora da allowlist
 - 72× pasta scripts/
 - 12× description curta / ausente (anti-lixo)
