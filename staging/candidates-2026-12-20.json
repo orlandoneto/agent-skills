@@ -17,7 +17,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:00:49.414Z"
+      "fetchedAt": "2026-12-20T23:02:27.616Z"
     },
     {
       "id": "ci-cd-and-automation",
@@ -32,7 +32,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:00:49.551Z"
+      "fetchedAt": "2026-12-20T23:02:27.700Z"
     },
     {
       "id": "code-review-and-quality",
@@ -47,7 +47,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:00:49.677Z"
+      "fetchedAt": "2026-12-20T23:02:27.795Z"
     },
     {
       "id": "context-engineering",
@@ -62,7 +62,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:00:50.112Z"
+      "fetchedAt": "2026-12-20T23:02:28.011Z"
     },
     {
       "id": "debugging-and-error-recovery",
@@ -77,7 +77,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:00:50.247Z"
+      "fetchedAt": "2026-12-20T23:02:28.102Z"
     },
     {
       "id": "deprecation-and-migration",
@@ -92,7 +92,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:00:50.418Z"
+      "fetchedAt": "2026-12-20T23:02:28.183Z"
     },
     {
       "id": "documentation-and-adrs",
@@ -107,7 +107,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:00:50.547Z"
+      "fetchedAt": "2026-12-20T23:02:28.257Z"
     },
     {
       "id": "doubt-driven-development",
@@ -122,7 +122,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:00:50.686Z"
+      "fetchedAt": "2026-12-20T23:02:28.342Z"
     },
     {
       "id": "frontend-ui-engineering",
@@ -137,7 +137,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:00:50.826Z"
+      "fetchedAt": "2026-12-20T23:02:28.417Z"
     },
     {
       "id": "git-workflow-and-versioning",
@@ -152,7 +152,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:00:50.974Z"
+      "fetchedAt": "2026-12-20T23:02:28.487Z"
     },
     {
       "id": "incremental-implementation",
@@ -167,7 +167,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:00:51.271Z"
+      "fetchedAt": "2026-12-20T23:02:28.669Z"
     },
     {
       "id": "observability-and-instrumentation",
@@ -182,7 +182,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:00:51.551Z"
+      "fetchedAt": "2026-12-20T23:02:28.839Z"
     },
     {
       "id": "performance-optimization",
@@ -197,7 +197,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:00:51.733Z"
+      "fetchedAt": "2026-12-20T23:02:28.912Z"
     },
     {
       "id": "planning-and-task-breakdown",
@@ -212,7 +212,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:00:51.874Z"
+      "fetchedAt": "2026-12-20T23:02:28.972Z"
     },
     {
       "id": "security-and-hardening",
@@ -227,7 +227,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:00:52.000Z"
+      "fetchedAt": "2026-12-20T23:02:29.040Z"
     },
     {
       "id": "shipping-and-launch",
@@ -242,7 +242,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:00:52.149Z"
+      "fetchedAt": "2026-12-20T23:02:29.090Z"
     },
     {
       "id": "source-driven-development",
@@ -257,7 +257,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:00:52.282Z"
+      "fetchedAt": "2026-12-20T23:02:29.160Z"
     },
     {
       "id": "spec-driven-development",
@@ -272,7 +272,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:00:52.421Z"
+      "fetchedAt": "2026-12-20T23:02:29.244Z"
     },
     {
       "id": "test-driven-development",
@@ -287,7 +287,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:00:52.580Z"
+      "fetchedAt": "2026-12-20T23:02:29.299Z"
     },
     {
       "id": "using-agent-skills",
@@ -302,7 +302,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:00:52.728Z"
+      "fetchedAt": "2026-12-20T23:02:29.346Z"
     },
     {
       "id": "claude-api",
@@ -317,7 +317,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:00:56.575Z"
+      "fetchedAt": "2026-12-20T23:02:31.769Z"
     },
     {
       "id": "doc-coauthoring",
@@ -332,7 +332,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:00:56.826Z"
+      "fetchedAt": "2026-12-20T23:02:31.919Z"
     },
     {
       "id": "react-best-practices",
@@ -347,7 +347,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:00.431Z"
+      "fetchedAt": "2026-12-20T23:02:34.015Z"
     },
     {
       "id": "react-view-transitions",
@@ -362,7 +362,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:00.698Z"
+      "fetchedAt": "2026-12-20T23:02:34.166Z"
     },
     {
       "id": "web-design-guidelines",
@@ -377,7 +377,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:01.101Z"
+      "fetchedAt": "2026-12-20T23:02:34.364Z"
     },
     {
       "id": "analyze-experiment",
@@ -392,7 +392,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:10.002Z"
+      "fetchedAt": "2026-12-20T23:02:39.924Z"
     },
     {
       "id": "generative-engine-optimization",
@@ -407,7 +407,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:10.365Z"
+      "fetchedAt": "2026-12-20T23:02:40.150Z"
     },
     {
       "id": "prompting-company",
@@ -422,7 +422,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:10.544Z"
+      "fetchedAt": "2026-12-20T23:02:40.229Z"
     },
     {
       "id": "setup-experiment",
@@ -437,7 +437,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:10.860Z"
+      "fetchedAt": "2026-12-20T23:02:40.401Z"
     },
     {
       "id": "ms-ab-testing",
@@ -452,7 +452,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:19.824Z"
+      "fetchedAt": "2026-12-20T23:02:45.467Z"
     },
     {
       "id": "ms-ad-creative",
@@ -467,7 +467,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:19.981Z"
+      "fetchedAt": "2026-12-20T23:02:45.531Z"
     },
     {
       "id": "ms-ads",
@@ -482,7 +482,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:20.115Z"
+      "fetchedAt": "2026-12-20T23:02:45.611Z"
     },
     {
       "id": "ms-analytics",
@@ -497,7 +497,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:20.395Z"
+      "fetchedAt": "2026-12-20T23:02:45.757Z"
     },
     {
       "id": "ms-aso",
@@ -512,7 +512,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:20.553Z"
+      "fetchedAt": "2026-12-20T23:02:45.811Z"
     },
     {
       "id": "ms-attribution",
@@ -527,7 +527,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:20.686Z"
+      "fetchedAt": "2026-12-20T23:02:45.869Z"
     },
     {
       "id": "ms-churn-prevention",
@@ -542,7 +542,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:20.813Z"
+      "fetchedAt": "2026-12-20T23:02:45.948Z"
     },
     {
       "id": "ms-co-marketing",
@@ -557,7 +557,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:20.947Z"
+      "fetchedAt": "2026-12-20T23:02:46.024Z"
     },
     {
       "id": "ms-cold-email",
@@ -572,7 +572,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:21.085Z"
+      "fetchedAt": "2026-12-20T23:02:46.116Z"
     },
     {
       "id": "ms-competitor-profiling",
@@ -587,7 +587,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:21.368Z"
+      "fetchedAt": "2026-12-20T23:02:46.236Z"
     },
     {
       "id": "ms-competitors",
@@ -602,7 +602,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:21.489Z"
+      "fetchedAt": "2026-12-20T23:02:46.309Z"
     },
     {
       "id": "ms-copy-editing",
@@ -617,7 +617,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:21.919Z"
+      "fetchedAt": "2026-12-20T23:02:46.534Z"
     },
     {
       "id": "ms-copywriting",
@@ -632,7 +632,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:22.053Z"
+      "fetchedAt": "2026-12-20T23:02:46.613Z"
     },
     {
       "id": "ms-directory-submissions",
@@ -647,7 +647,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:22.450Z"
+      "fetchedAt": "2026-12-20T23:02:46.834Z"
     },
     {
       "id": "ms-emails",
@@ -662,7 +662,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:22.598Z"
+      "fetchedAt": "2026-12-20T23:02:46.900Z"
     },
     {
       "id": "ms-events",
@@ -677,7 +677,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:22.731Z"
+      "fetchedAt": "2026-12-20T23:02:46.971Z"
     },
     {
       "id": "ms-image",
@@ -692,7 +692,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:23.008Z"
+      "fetchedAt": "2026-12-20T23:02:47.099Z"
     },
     {
       "id": "ms-influencer-marketing",
@@ -707,7 +707,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:23.169Z"
+      "fetchedAt": "2026-12-20T23:02:47.168Z"
     },
     {
       "id": "ms-launch",
@@ -722,7 +722,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:23.298Z"
+      "fetchedAt": "2026-12-20T23:02:47.233Z"
     },
     {
       "id": "ms-link-building",
@@ -737,7 +737,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:23.623Z"
+      "fetchedAt": "2026-12-20T23:02:47.378Z"
     },
     {
       "id": "ms-marketing-council",
@@ -752,7 +752,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:23.761Z"
+      "fetchedAt": "2026-12-20T23:02:47.445Z"
     },
     {
       "id": "ms-marketing-loops",
@@ -767,7 +767,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:24.047Z"
+      "fetchedAt": "2026-12-20T23:02:47.601Z"
     },
     {
       "id": "ms-marketing-plan",
@@ -782,7 +782,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:24.228Z"
+      "fetchedAt": "2026-12-20T23:02:47.658Z"
     },
     {
       "id": "ms-onboarding",
@@ -797,7 +797,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:24.669Z"
+      "fetchedAt": "2026-12-20T23:02:47.876Z"
     },
     {
       "id": "ms-paywalls",
@@ -812,7 +812,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:25.131Z"
+      "fetchedAt": "2026-12-20T23:02:47.963Z"
     },
     {
       "id": "ms-pricing",
@@ -827,7 +827,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:25.505Z"
+      "fetchedAt": "2026-12-20T23:02:48.108Z"
     },
     {
       "id": "ms-product-marketing",
@@ -842,7 +842,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:25.639Z"
+      "fetchedAt": "2026-12-20T23:02:48.177Z"
     },
     {
       "id": "ms-prospecting",
@@ -857,7 +857,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:25.911Z"
+      "fetchedAt": "2026-12-20T23:02:48.284Z"
     },
     {
       "id": "ms-public-relations",
@@ -872,7 +872,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:26.055Z"
+      "fetchedAt": "2026-12-20T23:02:48.350Z"
     },
     {
       "id": "ms-referrals",
@@ -887,7 +887,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:26.195Z"
+      "fetchedAt": "2026-12-20T23:02:48.410Z"
     },
     {
       "id": "ms-revops",
@@ -902,7 +902,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:26.485Z"
+      "fetchedAt": "2026-12-20T23:02:48.543Z"
     },
     {
       "id": "ms-sales-enablement",
@@ -917,7 +917,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:26.620Z"
+      "fetchedAt": "2026-12-20T23:02:48.617Z"
     },
     {
       "id": "ms-seo-audit",
@@ -932,7 +932,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:26.744Z"
+      "fetchedAt": "2026-12-20T23:02:48.679Z"
     },
     {
       "id": "ms-signup",
@@ -947,7 +947,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:26.880Z"
+      "fetchedAt": "2026-12-20T23:02:48.760Z"
     },
     {
       "id": "ms-sms",
@@ -962,7 +962,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:27.172Z"
+      "fetchedAt": "2026-12-20T23:02:48.909Z"
     },
     {
       "id": "ms-social",
@@ -977,7 +977,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:27.315Z"
+      "fetchedAt": "2026-12-20T23:02:48.970Z"
     },
     {
       "id": "ms-video",
@@ -992,7 +992,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:27.442Z"
+      "fetchedAt": "2026-12-20T23:02:49.037Z"
     },
     {
       "id": "claude-seo-seo-agentic",
@@ -1007,7 +1007,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:32.797Z"
+      "fetchedAt": "2026-12-20T23:02:51.984Z"
     },
     {
       "id": "claude-seo-seo-audit",
@@ -1022,7 +1022,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:32.934Z"
+      "fetchedAt": "2026-12-20T23:02:52.039Z"
     },
     {
       "id": "claude-seo-seo-backlinks",
@@ -1037,7 +1037,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:33.071Z"
+      "fetchedAt": "2026-12-20T23:02:52.113Z"
     },
     {
       "id": "claude-seo-seo-bing",
@@ -1052,7 +1052,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:33.227Z"
+      "fetchedAt": "2026-12-20T23:02:52.254Z"
     },
     {
       "id": "claude-seo-seo-cluster",
@@ -1067,7 +1067,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:33.404Z"
+      "fetchedAt": "2026-12-20T23:02:52.330Z"
     },
     {
       "id": "claude-seo-seo-content-brief",
@@ -1082,7 +1082,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:33.702Z"
+      "fetchedAt": "2026-12-20T23:02:52.479Z"
     },
     {
       "id": "claude-seo-seo-content",
@@ -1097,7 +1097,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:33.902Z"
+      "fetchedAt": "2026-12-20T23:02:52.559Z"
     },
     {
       "id": "claude-seo-seo-dataforseo",
@@ -1112,7 +1112,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:34.185Z"
+      "fetchedAt": "2026-12-20T23:02:52.646Z"
     },
     {
       "id": "claude-seo-seo-drift",
@@ -1127,7 +1127,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:34.323Z"
+      "fetchedAt": "2026-12-20T23:02:52.724Z"
     },
     {
       "id": "claude-seo-seo-ecommerce",
@@ -1142,7 +1142,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:34.465Z"
+      "fetchedAt": "2026-12-20T23:02:52.776Z"
     },
     {
       "id": "claude-seo-seo-geo",
@@ -1157,7 +1157,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:34.777Z"
+      "fetchedAt": "2026-12-20T23:02:52.947Z"
     },
     {
       "id": "claude-seo-seo-google",
@@ -1172,7 +1172,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:34.927Z"
+      "fetchedAt": "2026-12-20T23:02:53.028Z"
     },
     {
       "id": "claude-seo-seo-image-gen",
@@ -1187,7 +1187,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:35.243Z"
+      "fetchedAt": "2026-12-20T23:02:53.179Z"
     },
     {
       "id": "claude-seo-seo-images",
@@ -1202,7 +1202,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:35.374Z"
+      "fetchedAt": "2026-12-20T23:02:53.276Z"
     },
     {
       "id": "claude-seo-seo-local",
@@ -1217,7 +1217,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:35.519Z"
+      "fetchedAt": "2026-12-20T23:02:53.344Z"
     },
     {
       "id": "claude-seo-seo-maps",
@@ -1232,7 +1232,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:35.667Z"
+      "fetchedAt": "2026-12-20T23:02:53.411Z"
     },
     {
       "id": "claude-seo-seo-page",
@@ -1247,7 +1247,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:35.812Z"
+      "fetchedAt": "2026-12-20T23:02:53.527Z"
     },
     {
       "id": "claude-seo-seo-posthog",
@@ -1262,7 +1262,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:36.074Z"
+      "fetchedAt": "2026-12-20T23:02:53.670Z"
     },
     {
       "id": "claude-seo-seo-publish",
@@ -1277,7 +1277,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:36.350Z"
+      "fetchedAt": "2026-12-20T23:02:53.829Z"
     },
     {
       "id": "claude-seo-seo-schema",
@@ -1292,7 +1292,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:36.486Z"
+      "fetchedAt": "2026-12-20T23:02:53.906Z"
     },
     {
       "id": "claude-seo-seo-shopify",
@@ -1307,7 +1307,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:36.632Z"
+      "fetchedAt": "2026-12-20T23:02:54.057Z"
     },
     {
       "id": "claude-seo-seo-sxo",
@@ -1322,7 +1322,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:36.917Z"
+      "fetchedAt": "2026-12-20T23:02:54.203Z"
     },
     {
       "id": "claude-seo-seo-technical",
@@ -1337,7 +1337,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:37.176Z"
+      "fetchedAt": "2026-12-20T23:02:54.267Z"
     },
     {
       "id": "claude-seo-seo",
@@ -1352,7 +1352,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:01:37.333Z"
+      "fetchedAt": "2026-12-20T23:02:54.339Z"
     },
     {
       "id": "kostja-ai-traffic",
@@ -1367,7 +1367,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:12.777Z"
+      "fetchedAt": "2026-12-20T23:03:15.249Z"
     },
     {
       "id": "kostja-traffic",
@@ -1382,7 +1382,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:12.921Z"
+      "fetchedAt": "2026-12-20T23:03:15.330Z"
     },
     {
       "id": "kostja-tracking",
@@ -1397,7 +1397,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:13.066Z"
+      "fetchedAt": "2026-12-20T23:03:15.417Z"
     },
     {
       "id": "kostja-community-forum",
@@ -1412,7 +1412,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:13.210Z"
+      "fetchedAt": "2026-12-20T23:03:15.504Z"
     },
     {
       "id": "kostja-directory-submission",
@@ -1427,7 +1427,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:13.369Z"
+      "fetchedAt": "2026-12-20T23:03:15.586Z"
     },
     {
       "id": "kostja-product-hunt-launch",
@@ -1442,7 +1442,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:13.521Z"
+      "fetchedAt": "2026-12-20T23:03:15.656Z"
     },
     {
       "id": "kostja-distribution-channels",
@@ -1457,7 +1457,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:13.675Z"
+      "fetchedAt": "2026-12-20T23:03:15.741Z"
     },
     {
       "id": "kostja-email-marketing",
@@ -1472,7 +1472,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:13.840Z"
+      "fetchedAt": "2026-12-20T23:03:15.809Z"
     },
     {
       "id": "kostja-employee-generated-content",
@@ -1487,7 +1487,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:13.981Z"
+      "fetchedAt": "2026-12-20T23:03:15.876Z"
     },
     {
       "id": "kostja-affiliate-marketing",
@@ -1502,7 +1502,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:14.129Z"
+      "fetchedAt": "2026-12-20T23:03:15.972Z"
     },
     {
       "id": "kostja-creator-program",
@@ -1517,7 +1517,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:14.274Z"
+      "fetchedAt": "2026-12-20T23:03:16.048Z"
     },
     {
       "id": "kostja-education-program",
@@ -1532,7 +1532,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:14.403Z"
+      "fetchedAt": "2026-12-20T23:03:16.125Z"
     },
     {
       "id": "kostja-influencer-marketing",
@@ -1547,7 +1547,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:14.616Z"
+      "fetchedAt": "2026-12-20T23:03:16.208Z"
     },
     {
       "id": "kostja-public-relations",
@@ -1562,7 +1562,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:14.753Z"
+      "fetchedAt": "2026-12-20T23:03:16.284Z"
     },
     {
       "id": "kostja-referral-program",
@@ -1577,7 +1577,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:14.892Z"
+      "fetchedAt": "2026-12-20T23:03:16.355Z"
     },
     {
       "id": "kostja-brand-visual",
@@ -1592,7 +1592,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:15.055Z"
+      "fetchedAt": "2026-12-20T23:03:16.430Z"
     },
     {
       "id": "kostja-favicon",
@@ -1607,7 +1607,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:15.228Z"
+      "fetchedAt": "2026-12-20T23:03:16.509Z"
     },
     {
       "id": "kostja-hero",
@@ -1622,7 +1622,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:15.378Z"
+      "fetchedAt": "2026-12-20T23:03:16.573Z"
     },
     {
       "id": "kostja-logo",
@@ -1637,7 +1637,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:15.540Z"
+      "fetchedAt": "2026-12-20T23:03:16.651Z"
     },
     {
       "id": "kostja-comparison-table",
@@ -1652,7 +1652,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:15.676Z"
+      "fetchedAt": "2026-12-20T23:03:16.720Z"
     },
     {
       "id": "kostja-howto-section",
@@ -1667,7 +1667,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:15.828Z"
+      "fetchedAt": "2026-12-20T23:03:16.805Z"
     },
     {
       "id": "kostja-cta",
@@ -1682,7 +1682,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:16.137Z"
+      "fetchedAt": "2026-12-20T23:03:16.943Z"
     },
     {
       "id": "kostja-newsletter-signup",
@@ -1697,7 +1697,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:16.301Z"
+      "fetchedAt": "2026-12-20T23:03:17.019Z"
     },
     {
       "id": "kostja-popup",
@@ -1712,7 +1712,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:16.452Z"
+      "fetchedAt": "2026-12-20T23:03:17.086Z"
     },
     {
       "id": "kostja-testimonials",
@@ -1727,7 +1727,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:16.583Z"
+      "fetchedAt": "2026-12-20T23:03:17.176Z"
     },
     {
       "id": "kostja-trust-badges",
@@ -1742,7 +1742,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:16.709Z"
+      "fetchedAt": "2026-12-20T23:03:17.245Z"
     },
     {
       "id": "kostja-breadcrumb",
@@ -1757,7 +1757,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:17.593Z"
+      "fetchedAt": "2026-12-20T23:03:17.706Z"
     },
     {
       "id": "kostja-footer",
@@ -1772,7 +1772,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:17.729Z"
+      "fetchedAt": "2026-12-20T23:03:17.780Z"
     },
     {
       "id": "kostja-navigation-menu",
@@ -1787,7 +1787,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:17.886Z"
+      "fetchedAt": "2026-12-20T23:03:17.853Z"
     },
     {
       "id": "kostja-sidebar",
@@ -1802,7 +1802,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:18.022Z"
+      "fetchedAt": "2026-12-20T23:03:17.922Z"
     },
     {
       "id": "kostja-toc",
@@ -1817,7 +1817,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:18.175Z"
+      "fetchedAt": "2026-12-20T23:03:18.021Z"
     },
     {
       "id": "kostja-social-share",
@@ -1832,7 +1832,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:18.310Z"
+      "fetchedAt": "2026-12-20T23:03:18.099Z"
     },
     {
       "id": "kostja-top-banner",
@@ -1847,7 +1847,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:18.460Z"
+      "fetchedAt": "2026-12-20T23:03:18.207Z"
     },
     {
       "id": "kostja-url-slug",
@@ -1862,7 +1862,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:18.588Z"
+      "fetchedAt": "2026-12-20T23:03:18.283Z"
     },
     {
       "id": "kostja-article",
@@ -1877,7 +1877,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:18.730Z"
+      "fetchedAt": "2026-12-20T23:03:18.348Z"
     },
     {
       "id": "kostja-copywriting",
@@ -1892,7 +1892,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:18.874Z"
+      "fetchedAt": "2026-12-20T23:03:18.424Z"
     },
     {
       "id": "kostja-podcast",
@@ -1907,7 +1907,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:19.013Z"
+      "fetchedAt": "2026-12-20T23:03:18.487Z"
     },
     {
       "id": "kostja-video",
@@ -1922,7 +1922,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:19.356Z"
+      "fetchedAt": "2026-12-20T23:03:18.620Z"
     },
     {
       "id": "kostja-visual-content",
@@ -1937,7 +1937,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:19.509Z"
+      "fetchedAt": "2026-12-20T23:03:18.688Z"
     },
     {
       "id": "kostja-about",
@@ -1952,7 +1952,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:19.743Z"
+      "fetchedAt": "2026-12-20T23:03:18.762Z"
     },
     {
       "id": "kostja-contact",
@@ -1967,7 +1967,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:19.888Z"
+      "fetchedAt": "2026-12-20T23:03:18.866Z"
     },
     {
       "id": "kostja-home",
@@ -1982,7 +1982,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:20.026Z"
+      "fetchedAt": "2026-12-20T23:03:18.928Z"
     },
     {
       "id": "kostja-api",
@@ -1997,7 +1997,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:20.183Z"
+      "fetchedAt": "2026-12-20T23:03:19.000Z"
     },
     {
       "id": "kostja-article",
@@ -2012,7 +2012,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:20.340Z"
+      "fetchedAt": "2026-12-20T23:03:19.065Z"
     },
     {
       "id": "kostja-blog",
@@ -2027,7 +2027,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:20.476Z"
+      "fetchedAt": "2026-12-20T23:03:19.132Z"
     },
     {
       "id": "kostja-faq",
@@ -2042,7 +2042,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:20.606Z"
+      "fetchedAt": "2026-12-20T23:03:19.202Z"
     },
     {
       "id": "kostja-features",
@@ -2057,7 +2057,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:20.749Z"
+      "fetchedAt": "2026-12-20T23:03:19.269Z"
     },
     {
       "id": "kostja-glossary",
@@ -2072,7 +2072,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:20.903Z"
+      "fetchedAt": "2026-12-20T23:03:19.348Z"
     },
     {
       "id": "kostja-resources",
@@ -2087,7 +2087,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:21.182Z"
+      "fetchedAt": "2026-12-20T23:03:19.407Z"
     },
     {
       "id": "kostja-template-page",
@@ -2102,7 +2102,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:21.339Z"
+      "fetchedAt": "2026-12-20T23:03:19.506Z"
     },
     {
       "id": "kostja-tools",
@@ -2117,7 +2117,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:21.522Z"
+      "fetchedAt": "2026-12-20T23:03:19.583Z"
     },
     {
       "id": "kostja-cookie-policy",
@@ -2132,7 +2132,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:21.667Z"
+      "fetchedAt": "2026-12-20T23:03:19.661Z"
     },
     {
       "id": "kostja-legal",
@@ -2147,7 +2147,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:21.816Z"
+      "fetchedAt": "2026-12-20T23:03:19.735Z"
     },
     {
       "id": "kostja-privacy",
@@ -2162,7 +2162,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:21.976Z"
+      "fetchedAt": "2026-12-20T23:03:19.806Z"
     },
     {
       "id": "kostja-refund",
@@ -2177,7 +2177,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:22.115Z"
+      "fetchedAt": "2026-12-20T23:03:19.875Z"
     },
     {
       "id": "kostja-shipping",
@@ -2192,7 +2192,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:22.268Z"
+      "fetchedAt": "2026-12-20T23:03:19.973Z"
     },
     {
       "id": "kostja-terms",
@@ -2207,7 +2207,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:22.414Z"
+      "fetchedAt": "2026-12-20T23:03:20.041Z"
     },
     {
       "id": "kostja-affiliate-program",
@@ -2222,7 +2222,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:22.534Z"
+      "fetchedAt": "2026-12-20T23:03:20.111Z"
     },
     {
       "id": "kostja-alternatives",
@@ -2237,7 +2237,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:22.955Z"
+      "fetchedAt": "2026-12-20T23:03:20.172Z"
     },
     {
       "id": "kostja-category-pages",
@@ -2252,7 +2252,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:23.194Z"
+      "fetchedAt": "2026-12-20T23:03:20.245Z"
     },
     {
       "id": "kostja-contest",
@@ -2267,7 +2267,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:23.337Z"
+      "fetchedAt": "2026-12-20T23:03:20.322Z"
     },
     {
       "id": "kostja-customer-stories",
@@ -2282,7 +2282,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:23.478Z"
+      "fetchedAt": "2026-12-20T23:03:20.389Z"
     },
     {
       "id": "kostja-download",
@@ -2297,7 +2297,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:23.632Z"
+      "fetchedAt": "2026-12-20T23:03:20.455Z"
     },
     {
       "id": "kostja-integrations",
@@ -2312,7 +2312,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:23.779Z"
+      "fetchedAt": "2026-12-20T23:03:20.514Z"
     },
     {
       "id": "kostja-landing-page",
@@ -2327,7 +2327,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:23.916Z"
+      "fetchedAt": "2026-12-20T23:03:20.575Z"
     },
     {
       "id": "kostja-media-kit",
@@ -2342,7 +2342,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:24.064Z"
+      "fetchedAt": "2026-12-20T23:03:20.644Z"
     },
     {
       "id": "kostja-migration",
@@ -2357,7 +2357,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:24.201Z"
+      "fetchedAt": "2026-12-20T23:03:20.714Z"
     },
     {
       "id": "kostja-press-coverage",
@@ -2372,7 +2372,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:24.350Z"
+      "fetchedAt": "2026-12-20T23:03:20.779Z"
     },
     {
       "id": "kostja-pricing",
@@ -2387,7 +2387,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:24.502Z"
+      "fetchedAt": "2026-12-20T23:03:20.852Z"
     },
     {
       "id": "kostja-products",
@@ -2402,7 +2402,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:24.662Z"
+      "fetchedAt": "2026-12-20T23:03:20.936Z"
     },
     {
       "id": "kostja-services",
@@ -2417,7 +2417,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:24.793Z"
+      "fetchedAt": "2026-12-20T23:03:21.005Z"
     },
     {
       "id": "kostja-showcase",
@@ -2432,7 +2432,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:24.928Z"
+      "fetchedAt": "2026-12-20T23:03:21.068Z"
     },
     {
       "id": "kostja-solutions",
@@ -2447,7 +2447,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:25.071Z"
+      "fetchedAt": "2026-12-20T23:03:21.136Z"
     },
     {
       "id": "kostja-startups",
@@ -2462,7 +2462,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:25.208Z"
+      "fetchedAt": "2026-12-20T23:03:21.201Z"
     },
     {
       "id": "kostja-use-cases",
@@ -2477,7 +2477,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:25.368Z"
+      "fetchedAt": "2026-12-20T23:03:21.291Z"
     },
     {
       "id": "kostja-404",
@@ -2492,7 +2492,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:25.503Z"
+      "fetchedAt": "2026-12-20T23:03:21.367Z"
     },
     {
       "id": "kostja-careers",
@@ -2507,7 +2507,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:25.663Z"
+      "fetchedAt": "2026-12-20T23:03:21.435Z"
     },
     {
       "id": "kostja-changelog",
@@ -2522,7 +2522,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:25.792Z"
+      "fetchedAt": "2026-12-20T23:03:21.509Z"
     },
     {
       "id": "kostja-disclosure",
@@ -2537,7 +2537,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:26.140Z"
+      "fetchedAt": "2026-12-20T23:03:21.577Z"
     },
     {
       "id": "kostja-feedback",
@@ -2552,7 +2552,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:26.295Z"
+      "fetchedAt": "2026-12-20T23:03:21.658Z"
     },
     {
       "id": "kostja-signup-login",
@@ -2567,7 +2567,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:26.468Z"
+      "fetchedAt": "2026-12-20T23:03:21.744Z"
     },
     {
       "id": "kostja-status",
@@ -2582,7 +2582,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:26.655Z"
+      "fetchedAt": "2026-12-20T23:03:21.817Z"
     },
     {
       "id": "kostja-app-ads",
@@ -2597,7 +2597,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:26.814Z"
+      "fetchedAt": "2026-12-20T23:03:21.900Z"
     },
     {
       "id": "kostja-ctv-ads",
@@ -2612,7 +2612,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:26.944Z"
+      "fetchedAt": "2026-12-20T23:03:22.009Z"
     },
     {
       "id": "kostja-directory-listing-ads",
@@ -2627,7 +2627,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:27.114Z"
+      "fetchedAt": "2026-12-20T23:03:22.084Z"
     },
     {
       "id": "kostja-display-ads",
@@ -2642,7 +2642,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:27.271Z"
+      "fetchedAt": "2026-12-20T23:03:22.145Z"
     },
     {
       "id": "kostja-native-ads",
@@ -2657,7 +2657,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:27.420Z"
+      "fetchedAt": "2026-12-20T23:03:22.205Z"
     },
     {
       "id": "kostja-google-ads",
@@ -2672,7 +2672,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:27.552Z"
+      "fetchedAt": "2026-12-20T23:03:22.276Z"
     },
     {
       "id": "kostja-linkedin-ads",
@@ -2687,7 +2687,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:27.689Z"
+      "fetchedAt": "2026-12-20T23:03:22.319Z"
     },
     {
       "id": "kostja-meta-ads",
@@ -2702,7 +2702,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:27.840Z"
+      "fetchedAt": "2026-12-20T23:03:22.408Z"
     },
     {
       "id": "kostja-reddit-ads",
@@ -2717,7 +2717,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:27.994Z"
+      "fetchedAt": "2026-12-20T23:03:22.467Z"
     },
     {
       "id": "kostja-tiktok-ads",
@@ -2732,7 +2732,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:28.154Z"
+      "fetchedAt": "2026-12-20T23:03:22.524Z"
     },
     {
       "id": "kostja-youtube-ads",
@@ -2747,7 +2747,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:28.294Z"
+      "fetchedAt": "2026-12-20T23:03:22.589Z"
     },
     {
       "id": "kostja-github",
@@ -2762,7 +2762,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:28.429Z"
+      "fetchedAt": "2026-12-20T23:03:22.649Z"
     },
     {
       "id": "kostja-grokipedia",
@@ -2777,7 +2777,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:28.602Z"
+      "fetchedAt": "2026-12-20T23:03:22.702Z"
     },
     {
       "id": "kostja-linkedin",
@@ -2792,7 +2792,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:28.750Z"
+      "fetchedAt": "2026-12-20T23:03:22.760Z"
     },
     {
       "id": "kostja-medium",
@@ -2807,7 +2807,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:29.106Z"
+      "fetchedAt": "2026-12-20T23:03:22.833Z"
     },
     {
       "id": "kostja-pinterest",
@@ -2822,7 +2822,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:29.243Z"
+      "fetchedAt": "2026-12-20T23:03:22.902Z"
     },
     {
       "id": "kostja-reddit",
@@ -2837,7 +2837,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:29.387Z"
+      "fetchedAt": "2026-12-20T23:03:22.973Z"
     },
     {
       "id": "kostja-tiktok",
@@ -2852,7 +2852,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:29.561Z"
+      "fetchedAt": "2026-12-20T23:03:23.044Z"
     },
     {
       "id": "kostja-x",
@@ -2867,7 +2867,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:29.684Z"
+      "fetchedAt": "2026-12-20T23:03:23.110Z"
     },
     {
       "id": "kostja-youtube",
@@ -2882,7 +2882,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:29.813Z"
+      "fetchedAt": "2026-12-20T23:03:23.173Z"
     },
     {
       "id": "kostja-competitor-research",
@@ -2897,7 +2897,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:29.952Z"
+      "fetchedAt": "2026-12-20T23:03:23.233Z"
     },
     {
       "id": "kostja-content-optimization",
@@ -2912,7 +2912,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:30.783Z"
+      "fetchedAt": "2026-12-20T23:03:23.627Z"
     },
     {
       "id": "kostja-content-strategy",
@@ -2927,7 +2927,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:31.048Z"
+      "fetchedAt": "2026-12-20T23:03:23.700Z"
     },
     {
       "id": "kostja-eeat-signals",
@@ -2942,7 +2942,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:31.221Z"
+      "fetchedAt": "2026-12-20T23:03:23.762Z"
     },
     {
       "id": "kostja-entity-seo",
@@ -2957,7 +2957,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:31.349Z"
+      "fetchedAt": "2026-12-20T23:03:23.826Z"
     },
     {
       "id": "kostja-local",
@@ -2972,7 +2972,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:31.481Z"
+      "fetchedAt": "2026-12-20T23:03:23.887Z"
     },
     {
       "id": "kostja-backlink-analysis",
@@ -2987,7 +2987,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:31.624Z"
+      "fetchedAt": "2026-12-20T23:03:23.950Z"
     },
     {
       "id": "kostja-link-building",
@@ -3002,7 +3002,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:31.761Z"
+      "fetchedAt": "2026-12-20T23:03:24.018Z"
     },
     {
       "id": "kostja-description",
@@ -3017,7 +3017,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:31.907Z"
+      "fetchedAt": "2026-12-20T23:03:24.097Z"
     },
     {
       "id": "kostja-featured-snippet",
@@ -3032,7 +3032,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:32.056Z"
+      "fetchedAt": "2026-12-20T23:03:24.168Z"
     },
     {
       "id": "kostja-heading",
@@ -3047,7 +3047,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:32.222Z"
+      "fetchedAt": "2026-12-20T23:03:24.234Z"
     },
     {
       "id": "kostja-image-optimization",
@@ -3062,7 +3062,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:32.374Z"
+      "fetchedAt": "2026-12-20T23:03:24.303Z"
     },
     {
       "id": "kostja-metadata",
@@ -3077,7 +3077,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:32.687Z"
+      "fetchedAt": "2026-12-20T23:03:24.437Z"
     },
     {
       "id": "kostja-open-graph",
@@ -3092,7 +3092,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:32.828Z"
+      "fetchedAt": "2026-12-20T23:03:24.557Z"
     },
     {
       "id": "kostja-serp-features",
@@ -3107,7 +3107,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:33.113Z"
+      "fetchedAt": "2026-12-20T23:03:24.690Z"
     },
     {
       "id": "kostja-title",
@@ -3122,7 +3122,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:33.260Z"
+      "fetchedAt": "2026-12-20T23:03:24.800Z"
     },
     {
       "id": "kostja-twitter-cards",
@@ -3137,7 +3137,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:33.406Z"
+      "fetchedAt": "2026-12-20T23:03:24.866Z"
     },
     {
       "id": "kostja-url-structure",
@@ -3152,7 +3152,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:33.574Z"
+      "fetchedAt": "2026-12-20T23:03:24.944Z"
     },
     {
       "id": "kostja-video-optimization",
@@ -3167,7 +3167,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:33.702Z"
+      "fetchedAt": "2026-12-20T23:03:25.057Z"
     },
     {
       "id": "kostja-parasite-seo",
@@ -3182,7 +3182,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:33.844Z"
+      "fetchedAt": "2026-12-20T23:03:25.115Z"
     },
     {
       "id": "kostja-programmatic-seo",
@@ -3197,7 +3197,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:34.045Z"
+      "fetchedAt": "2026-12-20T23:03:25.181Z"
     },
     {
       "id": "kostja-canonical",
@@ -3212,7 +3212,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:34.242Z"
+      "fetchedAt": "2026-12-20T23:03:25.243Z"
     },
     {
       "id": "kostja-core-web-vitals",
@@ -3227,7 +3227,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:34.387Z"
+      "fetchedAt": "2026-12-20T23:03:25.349Z"
     },
     {
       "id": "kostja-crawlability",
@@ -3242,7 +3242,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:34.548Z"
+      "fetchedAt": "2026-12-20T23:03:25.402Z"
     },
     {
       "id": "kostja-indexing",
@@ -3257,7 +3257,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:34.682Z"
+      "fetchedAt": "2026-12-20T23:03:25.459Z"
     },
     {
       "id": "kostja-indexnow",
@@ -3272,7 +3272,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:34.831Z"
+      "fetchedAt": "2026-12-20T23:03:25.519Z"
     },
     {
       "id": "kostja-mobile-friendly",
@@ -3287,7 +3287,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:34.986Z"
+      "fetchedAt": "2026-12-20T23:03:25.584Z"
     },
     {
       "id": "kostja-rendering-strategies",
@@ -3302,7 +3302,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:35.171Z"
+      "fetchedAt": "2026-12-20T23:03:25.654Z"
     },
     {
       "id": "kostja-robots",
@@ -3317,7 +3317,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:35.319Z"
+      "fetchedAt": "2026-12-20T23:03:25.720Z"
     },
     {
       "id": "kostja-sitemap",
@@ -3332,7 +3332,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:35.452Z"
+      "fetchedAt": "2026-12-20T23:03:25.791Z"
     },
     {
       "id": "kostja-brand-protection",
@@ -3347,7 +3347,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:35.738Z"
+      "fetchedAt": "2026-12-20T23:03:25.927Z"
     },
     {
       "id": "kostja-branding",
@@ -3362,7 +3362,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:35.879Z"
+      "fetchedAt": "2026-12-20T23:03:26.001Z"
     },
     {
       "id": "kostja-content-marketing",
@@ -3377,7 +3377,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:36.015Z"
+      "fetchedAt": "2026-12-20T23:03:26.063Z"
     },
     {
       "id": "kostja-integrated-marketing",
@@ -3392,7 +3392,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:36.176Z"
+      "fetchedAt": "2026-12-20T23:03:26.141Z"
     },
     {
       "id": "kostja-rebranding",
@@ -3407,7 +3407,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:36.312Z"
+      "fetchedAt": "2026-12-20T23:03:26.206Z"
     },
     {
       "id": "kostja-domain-selection",
@@ -3422,7 +3422,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:36.600Z"
+      "fetchedAt": "2026-12-20T23:03:26.331Z"
     },
     {
       "id": "kostja-geo",
@@ -3437,7 +3437,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:36.910Z"
+      "fetchedAt": "2026-12-20T23:03:26.464Z"
     },
     {
       "id": "kostja-localization",
@@ -3452,7 +3452,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:37.045Z"
+      "fetchedAt": "2026-12-20T23:03:26.572Z"
     },
     {
       "id": "kostja-open-source",
@@ -3467,7 +3467,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:37.186Z"
+      "fetchedAt": "2026-12-20T23:03:26.625Z"
     },
     {
       "id": "kostja-paid-ads",
@@ -3482,7 +3482,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:37.335Z"
+      "fetchedAt": "2026-12-20T23:03:26.698Z"
     },
     {
       "id": "kostja-discount-marketing",
@@ -3497,7 +3497,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:37.469Z"
+      "fetchedAt": "2026-12-20T23:03:26.758Z"
     },
     {
       "id": "kostja-pricing-strategy",
@@ -3512,7 +3512,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:37.610Z"
+      "fetchedAt": "2026-12-20T23:03:26.821Z"
     },
     {
       "id": "kostja-cold-start",
@@ -3527,7 +3527,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:37.768Z"
+      "fetchedAt": "2026-12-20T23:03:26.885Z"
     },
     {
       "id": "kostja-conversion",
@@ -3542,7 +3542,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:37.901Z"
+      "fetchedAt": "2026-12-20T23:03:26.949Z"
     },
     {
       "id": "kostja-gtm",
@@ -3557,7 +3557,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:38.198Z"
+      "fetchedAt": "2026-12-20T23:03:27.120Z"
     },
     {
       "id": "kostja-indie-hacker",
@@ -3572,7 +3572,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:38.341Z"
+      "fetchedAt": "2026-12-20T23:03:27.205Z"
     },
     {
       "id": "kostja-pmf",
@@ -3587,7 +3587,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:38.477Z"
+      "fetchedAt": "2026-12-20T23:03:27.265Z"
     },
     {
       "id": "kostja-retention",
@@ -3602,7 +3602,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:38.932Z"
+      "fetchedAt": "2026-12-20T23:03:27.457Z"
     },
     {
       "id": "kostja-seo-audit",
@@ -3617,7 +3617,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:39.080Z"
+      "fetchedAt": "2026-12-20T23:03:27.555Z"
     },
     {
       "id": "kostja-seo",
@@ -3632,7 +3632,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:39.235Z"
+      "fetchedAt": "2026-12-20T23:03:27.624Z"
     },
     {
       "id": "kostja-website-structure",
@@ -3647,7 +3647,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:02:39.398Z"
+      "fetchedAt": "2026-12-20T23:03:27.695Z"
     },
     {
       "id": "notque-joy-check",
@@ -3662,7 +3662,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:15.569Z"
+      "fetchedAt": "2026-12-20T23:03:48.809Z"
     },
     {
       "id": "notque-writing",
@@ -3677,7 +3677,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:16.411Z"
+      "fetchedAt": "2026-12-20T23:03:49.239Z"
     },
     {
       "id": "notque-domain",
@@ -3692,7 +3692,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:16.553Z"
+      "fetchedAt": "2026-12-20T23:03:49.322Z"
     },
     {
       "id": "notque-cli-design",
@@ -3707,7 +3707,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:16.702Z"
+      "fetchedAt": "2026-12-20T23:03:49.405Z"
     },
     {
       "id": "notque-frontend",
@@ -3722,7 +3722,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:16.847Z"
+      "fetchedAt": "2026-12-20T23:03:49.478Z"
     },
     {
       "id": "notque-deploy",
@@ -3737,7 +3737,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:17.320Z"
+      "fetchedAt": "2026-12-20T23:03:49.726Z"
     },
     {
       "id": "notque-kubernetes",
@@ -3752,7 +3752,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:17.484Z"
+      "fetchedAt": "2026-12-20T23:03:49.803Z"
     },
     {
       "id": "notque-github",
@@ -3767,7 +3767,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:17.683Z"
+      "fetchedAt": "2026-12-20T23:03:49.914Z"
     },
     {
       "id": "notque-accounts",
@@ -3782,7 +3782,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:17.830Z"
+      "fetchedAt": "2026-12-20T23:03:49.999Z"
     },
     {
       "id": "notque-auto-dream",
@@ -3797,7 +3797,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:17.991Z"
+      "fetchedAt": "2026-12-20T23:03:50.083Z"
     },
     {
       "id": "notque-codex",
@@ -3812,7 +3812,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:18.135Z"
+      "fetchedAt": "2026-12-20T23:03:50.152Z"
     },
     {
       "id": "notque-d",
@@ -3827,7 +3827,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:18.267Z"
+      "fetchedAt": "2026-12-20T23:03:50.252Z"
     },
     {
       "id": "notque-do",
@@ -3842,7 +3842,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:18.554Z"
+      "fetchedAt": "2026-12-20T23:03:50.450Z"
     },
     {
       "id": "notque-workflow-help",
@@ -3857,7 +3857,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:19.162Z"
+      "fetchedAt": "2026-12-20T23:03:50.807Z"
     },
     {
       "id": "notque-craft",
@@ -3872,7 +3872,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:19.305Z"
+      "fetchedAt": "2026-12-20T23:03:50.904Z"
     },
     {
       "id": "notque-debugging",
@@ -3887,7 +3887,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:19.456Z"
+      "fetchedAt": "2026-12-20T23:03:51.000Z"
     },
     {
       "id": "notque-improve",
@@ -3902,7 +3902,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:19.602Z"
+      "fetchedAt": "2026-12-20T23:03:51.063Z"
     },
     {
       "id": "notque-plant-seed",
@@ -3917,7 +3917,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:19.758Z"
+      "fetchedAt": "2026-12-20T23:03:51.150Z"
     },
     {
       "id": "notque-quick",
@@ -3932,7 +3932,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:20.210Z"
+      "fetchedAt": "2026-12-20T23:03:51.440Z"
     },
     {
       "id": "notque-testing",
@@ -3947,7 +3947,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:20.351Z"
+      "fetchedAt": "2026-12-20T23:03:51.522Z"
     },
     {
       "id": "notque-workflow",
@@ -3962,7 +3962,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:20.499Z"
+      "fetchedAt": "2026-12-20T23:03:51.587Z"
     },
     {
       "id": "notque-research",
@@ -3977,7 +3977,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:21.016Z"
+      "fetchedAt": "2026-12-20T23:03:51.841Z"
     },
     {
       "id": "notque-integration-checker",
@@ -3992,7 +3992,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:21.179Z"
+      "fetchedAt": "2026-12-20T23:03:51.897Z"
     },
     {
       "id": "notque-review",
@@ -4007,7 +4007,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:21.327Z"
+      "fetchedAt": "2026-12-20T23:03:51.989Z"
     },
     {
       "id": "notque-security",
@@ -4022,7 +4022,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:21.474Z"
+      "fetchedAt": "2026-12-20T23:03:52.061Z"
     },
     {
       "id": "aitmpl-data-processing-nemo-curator",
@@ -4037,7 +4037,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:47.617Z"
+      "fetchedAt": "2026-12-20T23:04:07.334Z"
     },
     {
       "id": "aitmpl-distributed-training-deepspeed",
@@ -4052,7 +4052,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:48.925Z"
+      "fetchedAt": "2026-12-20T23:04:07.938Z"
     },
     {
       "id": "aitmpl-distributed-training-pytorch-fsdp",
@@ -4067,7 +4067,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:49.251Z"
+      "fetchedAt": "2026-12-20T23:04:08.085Z"
     },
     {
       "id": "aitmpl-gemini",
@@ -4082,7 +4082,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:51.756Z"
+      "fetchedAt": "2026-12-20T23:04:09.428Z"
     },
     {
       "id": "aitmpl-inference-serving-llama-cpp",
@@ -4097,7 +4097,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:52.043Z"
+      "fetchedAt": "2026-12-20T23:04:09.579Z"
     },
     {
       "id": "aitmpl-infrastructure-lambda-labs",
@@ -4112,7 +4112,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:52.593Z"
+      "fetchedAt": "2026-12-20T23:04:09.868Z"
     },
     {
       "id": "aitmpl-llm-app-patterns",
@@ -4127,7 +4127,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:53.523Z"
+      "fetchedAt": "2026-12-20T23:04:10.301Z"
     },
     {
       "id": "aitmpl-post-training-simpo",
@@ -4142,7 +4142,7 @@
       "hasScriptsHint": true,
       "requiresManualReview": true,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:03:59.326Z"
+      "fetchedAt": "2026-12-20T23:04:12.905Z"
     },
     {
       "id": "aitmpl-prompt-engineering-outlines",
@@ -4157,7 +4157,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:04:00.808Z"
+      "fetchedAt": "2026-12-20T23:04:13.571Z"
     },
     {
       "id": "aitmpl-rag-milvus",
@@ -4172,7 +4172,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:04:02.219Z"
+      "fetchedAt": "2026-12-20T23:04:14.265Z"
     },
     {
       "id": "aitmpl-rag-pinecone",
@@ -4187,7 +4187,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:04:02.400Z"
+      "fetchedAt": "2026-12-20T23:04:14.348Z"
     },
     {
       "id": "ck-github-actions-templates",
@@ -4202,7 +4202,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:04:17.565Z"
+      "fetchedAt": "2026-12-20T23:04:23.157Z"
     },
     {
       "id": "remotion-elements",
@@ -4217,7 +4217,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:04:26.469Z"
+      "fetchedAt": "2026-12-20T23:04:27.936Z"
     },
     {
       "id": "remotion-interactivity",
@@ -4232,7 +4232,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:04:26.594Z"
+      "fetchedAt": "2026-12-20T23:04:28.018Z"
     },
     {
       "id": "remotion-license",
@@ -4247,7 +4247,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:04:26.726Z"
+      "fetchedAt": "2026-12-20T23:04:28.081Z"
     },
     {
       "id": "remotion-markup",
@@ -4262,7 +4262,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:04:26.962Z"
+      "fetchedAt": "2026-12-20T23:04:28.237Z"
     },
     {
       "id": "remotion-render",
@@ -4277,7 +4277,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:04:27.232Z"
+      "fetchedAt": "2026-12-20T23:04:28.383Z"
     },
     {
       "id": "surreal-sync",
@@ -4292,7 +4292,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:14.054Z"
+      "fetchedAt": "2026-12-20T23:04:56.151Z"
     },
     {
       "id": "surrealfs",
@@ -4307,7 +4307,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:14.200Z"
+      "fetchedAt": "2026-12-20T23:04:56.254Z"
     },
     {
       "id": "surrealism",
@@ -4322,7 +4322,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:14.430Z"
+      "fetchedAt": "2026-12-20T23:04:56.340Z"
     },
     {
       "id": "surrealkit",
@@ -4337,7 +4337,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:14.578Z"
+      "fetchedAt": "2026-12-20T23:04:56.428Z"
     },
     {
       "id": "surrealmcp",
@@ -4352,7 +4352,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:14.730Z"
+      "fetchedAt": "2026-12-20T23:04:56.501Z"
     },
     {
       "id": "chat-user",
@@ -4367,7 +4367,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:18.559Z"
+      "fetchedAt": "2026-12-20T23:04:58.863Z"
     },
     {
       "id": "cite",
@@ -4382,7 +4382,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:18.741Z"
+      "fetchedAt": "2026-12-20T23:04:58.944Z"
     },
     {
       "id": "edit",
@@ -4397,7 +4397,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:18.893Z"
+      "fetchedAt": "2026-12-20T23:04:59.039Z"
     },
     {
       "id": "execute-one",
@@ -4412,7 +4412,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:19.047Z"
+      "fetchedAt": "2026-12-20T23:04:59.125Z"
     },
     {
       "id": "execute",
@@ -4427,7 +4427,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:19.196Z"
+      "fetchedAt": "2026-12-20T23:04:59.218Z"
     },
     {
       "id": "figure",
@@ -4442,7 +4442,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:19.348Z"
+      "fetchedAt": "2026-12-20T23:04:59.305Z"
     },
     {
       "id": "ph",
@@ -4457,7 +4457,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:19.535Z"
+      "fetchedAt": "2026-12-20T23:04:59.404Z"
     },
     {
       "id": "plot",
@@ -4472,7 +4472,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:19.691Z"
+      "fetchedAt": "2026-12-20T23:04:59.489Z"
     },
     {
       "id": "proofread",
@@ -4487,7 +4487,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:19.859Z"
+      "fetchedAt": "2026-12-20T23:04:59.584Z"
     },
     {
       "id": "resolve",
@@ -4502,7 +4502,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:20.022Z"
+      "fetchedAt": "2026-12-20T23:04:59.669Z"
     },
     {
       "id": "skill-generator",
@@ -4517,7 +4517,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:20.197Z"
+      "fetchedAt": "2026-12-20T23:04:59.760Z"
     },
     {
       "id": "apple-claude-app-store",
@@ -4532,7 +4532,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:36.576Z"
+      "fetchedAt": "2026-12-20T23:05:11.557Z"
     },
     {
       "id": "apple-claude-apple-intelligence",
@@ -4547,7 +4547,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:36.725Z"
+      "fetchedAt": "2026-12-20T23:05:11.639Z"
     },
     {
       "id": "apple-claude-core-ml",
@@ -4562,7 +4562,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:36.874Z"
+      "fetchedAt": "2026-12-20T23:05:11.734Z"
     },
     {
       "id": "apple-claude-design",
@@ -4577,7 +4577,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:37.011Z"
+      "fetchedAt": "2026-12-20T23:05:11.820Z"
     },
     {
       "id": "apple-claude-foundation",
@@ -4592,7 +4592,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:37.154Z"
+      "fetchedAt": "2026-12-20T23:05:11.923Z"
     },
     {
       "id": "apple-claude-generators",
@@ -4607,7 +4607,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:37.323Z"
+      "fetchedAt": "2026-12-20T23:05:12.036Z"
     },
     {
       "id": "apple-claude-growth",
@@ -4622,7 +4622,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:37.484Z"
+      "fetchedAt": "2026-12-20T23:05:12.119Z"
     },
     {
       "id": "apple-claude-ios",
@@ -4637,7 +4637,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:37.636Z"
+      "fetchedAt": "2026-12-20T23:05:12.210Z"
     },
     {
       "id": "apple-claude-legal",
@@ -4652,7 +4652,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:37.781Z"
+      "fetchedAt": "2026-12-20T23:05:12.287Z"
     },
     {
       "id": "apple-claude-macos",
@@ -4667,7 +4667,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:37.948Z"
+      "fetchedAt": "2026-12-20T23:05:12.370Z"
     },
     {
       "id": "apple-claude-mapkit",
@@ -4682,7 +4682,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:38.113Z"
+      "fetchedAt": "2026-12-20T23:05:12.462Z"
     },
     {
       "id": "apple-claude-monetization",
@@ -4697,7 +4697,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:38.306Z"
+      "fetchedAt": "2026-12-20T23:05:12.538Z"
     },
     {
       "id": "apple-claude-performance",
@@ -4712,7 +4712,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:38.479Z"
+      "fetchedAt": "2026-12-20T23:05:12.625Z"
     },
     {
       "id": "apple-claude-product",
@@ -4727,7 +4727,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:38.630Z"
+      "fetchedAt": "2026-12-20T23:05:12.710Z"
     },
     {
       "id": "apple-claude-release-review",
@@ -4742,7 +4742,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:38.780Z"
+      "fetchedAt": "2026-12-20T23:05:12.788Z"
     },
     {
       "id": "apple-claude-security",
@@ -4757,7 +4757,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:38.930Z"
+      "fetchedAt": "2026-12-20T23:05:12.858Z"
     },
     {
       "id": "apple-claude-shared",
@@ -4772,7 +4772,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:39.099Z"
+      "fetchedAt": "2026-12-20T23:05:12.929Z"
     },
     {
       "id": "apple-claude-swift",
@@ -4787,7 +4787,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:39.258Z"
+      "fetchedAt": "2026-12-20T23:05:13.014Z"
     },
     {
       "id": "apple-claude-swiftdata",
@@ -4802,7 +4802,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:39.431Z"
+      "fetchedAt": "2026-12-20T23:05:13.092Z"
     },
     {
       "id": "apple-claude-swiftui",
@@ -4817,7 +4817,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:39.596Z"
+      "fetchedAt": "2026-12-20T23:05:13.163Z"
     },
     {
       "id": "apple-claude-testing",
@@ -4832,7 +4832,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:39.744Z"
+      "fetchedAt": "2026-12-20T23:05:13.227Z"
     },
     {
       "id": "apple-claude-visionos",
@@ -4847,7 +4847,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:39.907Z"
+      "fetchedAt": "2026-12-20T23:05:13.291Z"
     },
     {
       "id": "apple-claude-watchos",
@@ -4862,7 +4862,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:40.062Z"
+      "fetchedAt": "2026-12-20T23:05:13.368Z"
     },
     {
       "id": "apple-openai-ios-ios-app-intents",
@@ -4877,7 +4877,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:40.224Z"
+      "fetchedAt": "2026-12-20T23:05:13.435Z"
     },
     {
       "id": "apple-openai-ios-ios-debugger-agent",
@@ -4892,7 +4892,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:40.374Z"
+      "fetchedAt": "2026-12-20T23:05:13.506Z"
     },
     {
       "id": "apple-openai-ios-swiftui-liquid-glass",
@@ -4907,7 +4907,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:41.014Z"
+      "fetchedAt": "2026-12-20T23:05:13.884Z"
     },
     {
       "id": "apple-openai-ios-swiftui-view-refactor",
@@ -4922,7 +4922,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:41.177Z"
+      "fetchedAt": "2026-12-20T23:05:13.960Z"
     },
     {
       "id": "apple-openai-macos-appkit-interop",
@@ -4937,7 +4937,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:41.333Z"
+      "fetchedAt": "2026-12-20T23:05:14.045Z"
     },
     {
       "id": "apple-openai-macos-build-run-debug",
@@ -4952,7 +4952,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:41.480Z"
+      "fetchedAt": "2026-12-20T23:05:14.114Z"
     },
     {
       "id": "apple-openai-macos-liquid-glass",
@@ -4967,7 +4967,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:41.635Z"
+      "fetchedAt": "2026-12-20T23:05:14.197Z"
     },
     {
       "id": "apple-openai-macos-packaging-notarization",
@@ -4982,7 +4982,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:41.788Z"
+      "fetchedAt": "2026-12-20T23:05:14.260Z"
     },
     {
       "id": "apple-openai-macos-signing-entitlements",
@@ -4997,7 +4997,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:41.942Z"
+      "fetchedAt": "2026-12-20T23:05:14.343Z"
     },
     {
       "id": "apple-openai-macos-swiftpm-macos",
@@ -5012,7 +5012,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:42.115Z"
+      "fetchedAt": "2026-12-20T23:05:14.410Z"
     },
     {
       "id": "apple-openai-macos-swiftui-patterns",
@@ -5027,7 +5027,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:42.269Z"
+      "fetchedAt": "2026-12-20T23:05:14.477Z"
     },
     {
       "id": "apple-openai-macos-telemetry",
@@ -5042,7 +5042,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:42.443Z"
+      "fetchedAt": "2026-12-20T23:05:14.548Z"
     },
     {
       "id": "apple-openai-macos-test-triage",
@@ -5057,7 +5057,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:42.585Z"
+      "fetchedAt": "2026-12-20T23:05:14.610Z"
     },
     {
       "id": "apple-openai-macos-view-refactor",
@@ -5072,7 +5072,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:42.751Z"
+      "fetchedAt": "2026-12-20T23:05:14.671Z"
     },
     {
       "id": "apple-openai-macos-window-management",
@@ -5087,7 +5087,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:42.920Z"
+      "fetchedAt": "2026-12-20T23:05:14.735Z"
     },
     {
       "id": "apple-prisma-appintents",
@@ -5102,7 +5102,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:43.066Z"
+      "fetchedAt": "2026-12-20T23:05:14.802Z"
     },
     {
       "id": "apple-prisma-aso",
@@ -5117,7 +5117,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:43.223Z"
+      "fetchedAt": "2026-12-20T23:05:14.881Z"
     },
     {
       "id": "apple-prisma-backgroundtasks",
@@ -5132,7 +5132,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:43.379Z"
+      "fetchedAt": "2026-12-20T23:05:14.959Z"
     },
     {
       "id": "apple-prisma-combine",
@@ -5147,7 +5147,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:43.524Z"
+      "fetchedAt": "2026-12-20T23:05:15.049Z"
     },
     {
       "id": "apple-prisma-core-animation",
@@ -5162,7 +5162,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:43.671Z"
+      "fetchedAt": "2026-12-20T23:05:15.109Z"
     },
     {
       "id": "apple-prisma-corehaptics",
@@ -5177,7 +5177,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:43.847Z"
+      "fetchedAt": "2026-12-20T23:05:15.173Z"
     },
     {
       "id": "apple-prisma-docs-index",
@@ -5192,7 +5192,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:44.013Z"
+      "fetchedAt": "2026-12-20T23:05:15.238Z"
     },
     {
       "id": "apple-prisma-eventkit",
@@ -5207,7 +5207,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:44.155Z"
+      "fetchedAt": "2026-12-20T23:05:15.316Z"
     },
     {
       "id": "apple-prisma-guide-macos-spm-packaging",
@@ -5222,7 +5222,7 @@
       "hasScriptsHint": true,
       "requiresManualReview": true,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:44.316Z"
+      "fetchedAt": "2026-12-20T23:05:15.407Z"
     },
     {
       "id": "apple-prisma-guide-swift-concurrency",
@@ -5237,7 +5237,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:44.449Z"
+      "fetchedAt": "2026-12-20T23:05:15.477Z"
     },
     {
       "id": "apple-prisma-guide-swift-testing",
@@ -5252,7 +5252,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:44.608Z"
+      "fetchedAt": "2026-12-20T23:05:15.537Z"
     },
     {
       "id": "apple-prisma-guide-swiftdata",
@@ -5267,7 +5267,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:44.729Z"
+      "fetchedAt": "2026-12-20T23:05:15.606Z"
     },
     {
       "id": "apple-prisma-guide-swiftui-animations",
@@ -5282,7 +5282,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:44.889Z"
+      "fetchedAt": "2026-12-20T23:05:15.682Z"
     },
     {
       "id": "apple-prisma-guide-swiftui-charts",
@@ -5297,7 +5297,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:45.063Z"
+      "fetchedAt": "2026-12-20T23:05:15.748Z"
     },
     {
       "id": "apple-prisma-guide-swiftui-performance-audit",
@@ -5312,7 +5312,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:45.211Z"
+      "fetchedAt": "2026-12-20T23:05:15.816Z"
     },
     {
       "id": "apple-prisma-guide-swiftui-ui-patterns",
@@ -5327,7 +5327,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:45.359Z"
+      "fetchedAt": "2026-12-20T23:05:15.880Z"
     },
     {
       "id": "apple-prisma-healthkit",
@@ -5342,7 +5342,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:45.511Z"
+      "fetchedAt": "2026-12-20T23:05:15.947Z"
     },
     {
       "id": "apple-prisma-hig",
@@ -5357,7 +5357,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:45.667Z"
+      "fetchedAt": "2026-12-20T23:05:16.018Z"
     },
     {
       "id": "apple-prisma-ios-dev",
@@ -5372,7 +5372,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:45.812Z"
+      "fetchedAt": "2026-12-20T23:05:16.082Z"
     },
     {
       "id": "apple-prisma-ios-liquid-glass",
@@ -5387,7 +5387,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:45.971Z"
+      "fetchedAt": "2026-12-20T23:05:16.151Z"
     },
     {
       "id": "apple-prisma-mapkit",
@@ -5402,7 +5402,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:46.135Z"
+      "fetchedAt": "2026-12-20T23:05:16.219Z"
     },
     {
       "id": "apple-prisma-photosui",
@@ -5417,7 +5417,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:46.284Z"
+      "fetchedAt": "2026-12-20T23:05:16.305Z"
     },
     {
       "id": "apple-prisma-simulator-utils",
@@ -5432,7 +5432,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:46.433Z"
+      "fetchedAt": "2026-12-20T23:05:16.387Z"
     },
     {
       "id": "apple-prisma-storekit",
@@ -5447,7 +5447,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:46.624Z"
+      "fetchedAt": "2026-12-20T23:05:16.458Z"
     },
     {
       "id": "apple-prisma-swift-concurrency",
@@ -5462,7 +5462,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:46.767Z"
+      "fetchedAt": "2026-12-20T23:05:16.552Z"
     },
     {
       "id": "apple-prisma-swift-testing",
@@ -5477,7 +5477,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:47.004Z"
+      "fetchedAt": "2026-12-20T23:05:16.621Z"
     },
     {
       "id": "apple-prisma-swiftdata",
@@ -5492,7 +5492,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:47.155Z"
+      "fetchedAt": "2026-12-20T23:05:16.684Z"
     },
     {
       "id": "apple-prisma-swiftui",
@@ -5507,7 +5507,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:47.313Z"
+      "fetchedAt": "2026-12-20T23:05:16.747Z"
     },
     {
       "id": "apple-prisma-tipkit",
@@ -5522,7 +5522,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:47.446Z"
+      "fetchedAt": "2026-12-20T23:05:16.806Z"
     },
     {
       "id": "apple-prisma-uikit",
@@ -5537,7 +5537,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:47.586Z"
+      "fetchedAt": "2026-12-20T23:05:16.883Z"
     },
     {
       "id": "apple-prisma-usernotifications",
@@ -5552,7 +5552,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:47.744Z"
+      "fetchedAt": "2026-12-20T23:05:16.958Z"
     },
     {
       "id": "apple-prisma-widgetkit",
@@ -5567,7 +5567,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:47.889Z"
+      "fetchedAt": "2026-12-20T23:05:17.034Z"
     },
     {
       "id": "apple-prisma-xcuitest",
@@ -5582,7 +5582,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:48.032Z"
+      "fetchedAt": "2026-12-20T23:05:17.099Z"
     },
     {
       "id": "apple-uikit-max",
@@ -5597,7 +5597,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:48.182Z"
+      "fetchedAt": "2026-12-20T23:05:17.174Z"
     },
     {
       "id": "phxstack-build",
@@ -5612,7 +5612,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:48.326Z"
+      "fetchedAt": "2026-12-20T23:05:17.250Z"
     },
     {
       "id": "phxstack-check",
@@ -5627,7 +5627,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:48.488Z"
+      "fetchedAt": "2026-12-20T23:05:17.320Z"
     },
     {
       "id": "phxstack-counselors",
@@ -5642,7 +5642,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:48.644Z"
+      "fetchedAt": "2026-12-20T23:05:17.390Z"
     },
     {
       "id": "phxstack-document",
@@ -5657,7 +5657,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:48.789Z"
+      "fetchedAt": "2026-12-20T23:05:17.455Z"
     },
     {
       "id": "phxstack-elixir",
@@ -5672,7 +5672,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:48.947Z"
+      "fetchedAt": "2026-12-20T23:05:17.525Z"
     },
     {
       "id": "phxstack-forward-implementation-first",
@@ -5687,7 +5687,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:49.101Z"
+      "fetchedAt": "2026-12-20T23:05:17.591Z"
     },
     {
       "id": "phxstack-interview",
@@ -5702,7 +5702,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:49.250Z"
+      "fetchedAt": "2026-12-20T23:05:17.677Z"
     },
     {
       "id": "phxstack-learn",
@@ -5717,7 +5717,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:49.404Z"
+      "fetchedAt": "2026-12-20T23:05:17.745Z"
     },
     {
       "id": "phxstack-nail",
@@ -5732,7 +5732,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:49.562Z"
+      "fetchedAt": "2026-12-20T23:05:17.812Z"
     },
     {
       "id": "phxstack-plan",
@@ -5747,7 +5747,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:49.703Z"
+      "fetchedAt": "2026-12-20T23:05:17.886Z"
     },
     {
       "id": "phxstack-push",
@@ -5762,7 +5762,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:49.841Z"
+      "fetchedAt": "2026-12-20T23:05:17.962Z"
     },
     {
       "id": "phxstack-roast",
@@ -5777,7 +5777,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:49.989Z"
+      "fetchedAt": "2026-12-20T23:05:18.034Z"
     },
     {
       "id": "phxstack-simplify",
@@ -5792,7 +5792,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:50.134Z"
+      "fetchedAt": "2026-12-20T23:05:18.096Z"
     },
     {
       "id": "phxstack",
@@ -5807,7 +5807,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:50.278Z"
+      "fetchedAt": "2026-12-20T23:05:18.155Z"
     },
     {
       "id": "prototype",
@@ -5822,7 +5822,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:50.448Z"
+      "fetchedAt": "2026-12-20T23:05:18.207Z"
     },
     {
       "id": "research",
@@ -5837,7 +5837,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:50.603Z"
+      "fetchedAt": "2026-12-20T23:05:18.273Z"
     },
     {
       "id": "resolving-merge-conflicts",
@@ -5852,7 +5852,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:50.748Z"
+      "fetchedAt": "2026-12-20T23:05:18.339Z"
     },
     {
       "id": "tdd",
@@ -5867,7 +5867,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:50.889Z"
+      "fetchedAt": "2026-12-20T23:05:18.401Z"
     },
     {
       "id": "wizard",
@@ -5882,7 +5882,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:51.029Z"
+      "fetchedAt": "2026-12-20T23:05:18.460Z"
     },
     {
       "id": "manim-composer",
@@ -5897,7 +5897,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:54.037Z"
+      "fetchedAt": "2026-12-20T23:05:20.159Z"
     },
     {
       "id": "manimce-best-practices",
@@ -5912,7 +5912,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:54.171Z"
+      "fetchedAt": "2026-12-20T23:05:20.225Z"
     },
     {
       "id": "manimgl-best-practices",
@@ -5927,7 +5927,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:54.316Z"
+      "fetchedAt": "2026-12-20T23:05:20.307Z"
     },
     {
       "id": "compare-runs",
@@ -5942,7 +5942,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:55.482Z"
+      "fetchedAt": "2026-12-20T23:05:21.214Z"
     },
     {
       "id": "diagnose-failed-run",
@@ -5957,7 +5957,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:56.190Z"
+      "fetchedAt": "2026-12-20T23:05:21.303Z"
     },
     {
       "id": "evaluate-run",
@@ -5972,7 +5972,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:56.393Z"
+      "fetchedAt": "2026-12-20T23:05:21.394Z"
     },
     {
       "id": "file-run-issues",
@@ -5987,7 +5987,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:56.555Z"
+      "fetchedAt": "2026-12-20T23:05:21.472Z"
     },
     {
       "id": "run-summary",
@@ -6002,7 +6002,7 @@
       "hasScriptsHint": false,
       "requiresManualReview": false,
       "status": "staging",
-      "fetchedAt": "2026-12-20T16:05:56.703Z"
+      "fetchedAt": "2026-12-20T23:05:21.550Z"
     }
   ],
   "rejected": [
