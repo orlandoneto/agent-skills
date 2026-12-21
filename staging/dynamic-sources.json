@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:02:24.498Z",
+  "updatedAt": "2026-12-21T20:08:25.794Z",
   "policyVersion": 1,
   "note": "Fontes descobertas automaticamente. Crawl mescla com policy.sourcesAllowlist. Postgres = futuro.",
   "sources": [
@@ -46,7 +46,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-14"
+      "discoveredAt": "2026-12-21"
     },
     {
       "id": "discovered-abpaul-phxstack",
@@ -406,7 +406,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-14"
+      "discoveredAt": "2026-12-21"
     },
     {
       "id": "discovered-ark0n-codeman",
@@ -415,7 +415,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-14"
+      "discoveredAt": "2026-12-21"
     },
     {
       "id": "discovered-aronhy-tiktok-agent-skills",
@@ -424,7 +424,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-14"
+      "discoveredAt": "2026-12-21"
     },
     {
       "id": "discovered-arpitg1304-robotics-agent-skills",
@@ -496,7 +496,7 @@
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
-      "discoveredAt": "2026-12-14"
+      "discoveredAt": "2026-12-21"
     },
     {
       "id": "discovered-borenchan-sdkmate",
@@ -505,7 +505,7 @@
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
-      "discoveredAt": "2026-12-14"
+      "discoveredAt": "2026-12-21"
     },
     {
       "id": "discovered-callmetechnophile-skills",
@@ -523,7 +523,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-14"
+      "discoveredAt": "2026-12-21"
     },
     {
       "id": "discovered-carmel-labs-inc-agentstatus-mcp-index",
@@ -577,7 +577,7 @@
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
-      "discoveredAt": "2026-12-14"
+      "discoveredAt": "2026-12-21"
     },
     {
       "id": "discovered-endsi3g-the-uprising--screenrecorder-",
