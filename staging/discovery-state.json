@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T20:08:25.794Z",
+  "updatedAt": "2026-12-22T01:57:14.968Z",
   "note": "Cache de descoberta (repos/queries). Postgres/Redis = futuro se volume exigir.",
   "queries": {
     "code-skill-md-skills-path": {
@@ -32,7 +32,7 @@
   "repos": {
     "addyosmani/agent-skills": {
       "firstSeenAt": "2026-11-12T18:46:12.854Z",
-      "lastCheckedAt": "2026-12-21T20:08:19.553Z",
+      "lastCheckedAt": "2026-12-22T01:57:12.234Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -195,7 +195,7 @@
     },
     "anthropics/skills": {
       "firstSeenAt": "2026-11-12T18:46:29.019Z",
-      "lastCheckedAt": "2026-12-21T20:08:19.553Z",
+      "lastCheckedAt": "2026-12-22T01:57:12.235Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -567,7 +567,7 @@
     },
     "aaron-he-zhu/aaron-marketing-skills": {
       "firstSeenAt": "2026-11-13T18:28:46.044Z",
-      "lastCheckedAt": "2026-12-21T20:08:19.553Z",
+      "lastCheckedAt": "2026-12-22T01:57:12.234Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -1280,13 +1280,13 @@
     },
     "godothub/godot-minigame": {
       "firstSeenAt": "2026-11-15T17:38:18.703Z",
-      "lastCheckedAt": "2026-12-14T08:53:35.687Z",
+      "lastCheckedAt": "2026-12-22T01:57:13.104Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 237,
+      "stars": 242,
       "pushedAt": "2026-09-15T16:19:57Z"
     },
     "halfwhey/claudraband": {
@@ -1302,14 +1302,14 @@
     },
     "hardhackerlabs/podwise-cli": {
       "firstSeenAt": "2026-11-15T17:38:20.397Z",
-      "lastCheckedAt": "2026-12-14T08:53:36.526Z",
+      "lastCheckedAt": "2026-12-22T01:57:13.968Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 422,
-      "pushedAt": "2026-10-18T14:16:46Z"
+      "stars": 423,
+      "pushedAt": "2026-12-21T11:17:19Z"
     },
     "hyaxia/blogwatcher": {
       "firstSeenAt": "2026-11-15T17:38:21.214Z",
@@ -1368,13 +1368,13 @@
     },
     "plurigrid/asi": {
       "firstSeenAt": "2026-11-15T17:38:25.519Z",
-      "lastCheckedAt": "2026-12-14T08:53:37.394Z",
+      "lastCheckedAt": "2026-12-22T01:57:14.963Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 74,
+      "stars": 75,
       "pushedAt": "2026-10-30T06:34:00Z"
     },
     "0xquqi/sun-skill": {
