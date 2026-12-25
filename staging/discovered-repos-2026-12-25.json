@@ -1,120 +1,7 @@
 {
   "date": "2026-12-25",
-  "newDynamic": [
-    {
-      "id": "discovered-agricidaniel-claude-obsidian",
-      "type": "github-repo-skills",
-      "repo": "agricidaniel/claude-obsidian",
-      "path": "skills",
-      "defaultLicense": "MIT",
-      "enabled": true,
-      "discoveredAt": "2026-12-25"
-    },
-    {
-      "id": "discovered-alibaba-open-code-review",
-      "type": "github-repo-skills",
-      "repo": "alibaba/open-code-review",
-      "path": "skills",
-      "defaultLicense": "Apache-2.0",
-      "enabled": true,
-      "discoveredAt": "2026-12-25"
-    },
-    {
-      "id": "discovered-appllama-appllama-skills",
-      "type": "github-repo-skills",
-      "repo": "appllama/appllama-skills",
-      "path": "skills",
-      "defaultLicense": "MIT",
-      "enabled": true,
-      "discoveredAt": "2026-12-25"
-    },
-    {
-      "id": "discovered-ayghri-i-have-adhd",
-      "type": "github-repo-skills",
-      "repo": "ayghri/i-have-adhd",
-      "path": "skills",
-      "defaultLicense": "MIT",
-      "enabled": true,
-      "discoveredAt": "2026-12-25"
-    },
-    {
-      "id": "discovered-backnotprop-pstack",
-      "type": "github-repo-skills",
-      "repo": "backnotprop/pstack",
-      "path": "skills",
-      "defaultLicense": "MIT",
-      "enabled": true,
-      "discoveredAt": "2026-12-25"
-    },
-    {
-      "id": "discovered-benmonopoli-open-recruit",
-      "type": "github-repo-skills",
-      "repo": "benmonopoli/open-recruit",
-      "path": "skills",
-      "defaultLicense": "MIT",
-      "enabled": true,
-      "discoveredAt": "2026-12-25"
-    },
-    {
-      "id": "discovered-sdf-01-gloriousagentskills",
-      "type": "github-repo-skills",
-      "repo": "sdf-01/gloriousagentskills",
-      "path": "skills",
-      "defaultLicense": "MIT",
-      "enabled": true,
-      "discoveredAt": "2026-12-25"
-    }
-  ],
-  "inspected": [
-    {
-      "repo": "agents365-ai/drawio-skill",
-      "skillsPathOk": true,
-      "license": null,
-      "stars": 11493
-    },
-    {
-      "repo": "agricidaniel/claude-obsidian",
-      "skillsPathOk": true,
-      "license": "MIT",
-      "stars": 17324
-    },
-    {
-      "repo": "alibaba/open-code-review",
-      "skillsPathOk": true,
-      "license": "Apache-2.0",
-      "stars": 61174
-    },
-    {
-      "repo": "appllama/appllama-skills",
-      "skillsPathOk": true,
-      "license": "MIT",
-      "stars": 6449
-    },
-    {
-      "repo": "ayghri/i-have-adhd",
-      "skillsPathOk": true,
-      "license": "MIT",
-      "stars": 67747
-    },
-    {
-      "repo": "backnotprop/pstack",
-      "skillsPathOk": true,
-      "license": "MIT",
-      "stars": 9266
-    },
-    {
-      "repo": "benmonopoli/open-recruit",
-      "skillsPathOk": true,
-      "license": "MIT",
-      "stars": 7
-    },
-    {
-      "repo": "sdf-01/gloriousagentskills",
-      "skillsPathOk": true,
-      "license": "MIT",
-      "stars": 8
-    }
-  ],
+  "newDynamic": [],
+  "inspected": [],
   "skipped": [
     {
       "repo": "0x0funky/agent-sprite-forge",
@@ -277,6 +164,10 @@
       "reason": "status=rejected"
     },
     {
+      "repo": "agents365-ai/drawio-skill",
+      "reason": "status=rejected"
+    },
+    {
       "repo": "agentskillexchange/skills",
       "reason": "recheck em 7d"
     },
@@ -298,6 +189,10 @@
     },
     {
       "repo": "agricidaniel/claude-blog",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "agricidaniel/claude-obsidian",
       "reason": "recheck em 7d"
     },
     {
@@ -469,6 +364,10 @@
       "reason": "recheck em 7d"
     },
     {
+      "repo": "alibaba/open-code-review",
+      "reason": "recheck em 7d"
+    },
+    {
       "repo": "alibaba/skill-up",
       "reason": "recheck em 7d"
     },
@@ -569,6 +468,10 @@
       "reason": "status=rejected"
     },
     {
+      "repo": "appllama/appllama-skills",
+      "reason": "recheck em 7d"
+    },
+    {
       "repo": "ar9av/obsidian-wiki",
       "reason": "recheck em 7d"
     },
@@ -649,7 +552,15 @@
       "reason": "status=rejected"
     },
     {
+      "repo": "ayghri/i-have-adhd",
+      "reason": "recheck em 7d"
+    },
+    {
       "repo": "b1rdmania/hinge-profile-optimizer",
+      "reason": "recheck em 7d"
+    },
+    {
+      "repo": "backnotprop/pstack",
       "reason": "recheck em 7d"
     },
     {
@@ -667,6 +578,10 @@
     {
       "repo": "benchflow-ai/skillsbench-trajectories",
       "reason": "status=rejected"
+    },
+    {
+      "repo": "benmonopoli/open-recruit",
+      "reason": "recheck em 7d"
     },
     {
       "repo": "bg-szy/top-skills",
@@ -1245,6 +1160,10 @@
       "reason": "status=rejected"
     },
     {
+      "repo": "sdf-01/gloriousagentskills",
+      "reason": "recheck em 7d"
+    },
+    {
       "repo": "seedds/epub_player",
       "reason": "status=rejected"
     },
@@ -1357,11 +1276,6 @@
       "reason": "status=rejected"
     }
   ],
-  "rejected": [
-    {
-      "repo": "agents365-ai/drawio-skill",
-      "reason": "licença SPDX fora da allowlist / ausente"
-    }
-  ],
+  "rejected": [],
   "note": "Descoberta GitHub-only. Google/SERP = fora. Banco grande = futuro."
 }
