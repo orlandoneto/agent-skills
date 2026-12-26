@@ -2,7 +2,7 @@
 
 - **Novos publicados:** 0
 - **Candidatos staging:** 400
-- **Rejeitados no crawl:** 827
+- **Rejeitados no crawl:** 480
 - **Skipped no publish:** 23
 - **Held (manual/teto):** 1
 
@@ -44,11 +44,7 @@ _Nenhum skill novo SAFE hoje._
 - **2026-11-11** — 70: academy-guide, agent-skill-creator, algorithmic-art, analyze-experiment, api-and-interface-design, brand-guidelines, browser-testing-with-devtools, canvas-design, ci-cd-and-automation, claude-api, code-review-and-quality, code-simplification (+58)
 
 ## Rejeições (top)
-- 321× duplicata
-- 78× HTTP 503 https://raw.githubusercontent.com/davila7/claude-code-templates/HEAD/cl
+- 304× duplicata
+- 90× licença ausente ou fora da allowlist
 - 72× pasta scripts/
-- 70× HTTP 503 https://raw.githubusercontent.com/kostja94/marketing-skills/HEAD/skills
-- 58× licença ausente ou fora da allowlist
-- 45× HTTP 503 https://raw.githubusercontent.com/agent-skills-hub/agent-skills-hub/HEA
-- 33× HTTP 503 https://raw.githubusercontent.com/calesthio/OpenMontage/HEAD/.agents/sk
-- 28× HTTP 503 https://raw.githubusercontent.com/aaron-he-zhu/aaron-marketing-skills/H
+- 14× description curta / ausente (anti-lixo)
