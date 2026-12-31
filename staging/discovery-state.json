@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T00:52:38.001Z",
+  "updatedAt": "2026-12-31T18:33:14.911Z",
   "note": "Cache de descoberta (repos/queries). Postgres/Redis = futuro se volume exigir.",
   "queries": {
     "code-skill-md-skills-path": {
@@ -32,7 +32,7 @@
   "repos": {
     "addyosmani/agent-skills": {
       "firstSeenAt": "2026-11-12T18:46:12.854Z",
-      "lastCheckedAt": "2026-12-31T00:52:37.993Z",
+      "lastCheckedAt": "2026-12-31T18:33:08.028Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -195,7 +195,7 @@
     },
     "anthropics/skills": {
       "firstSeenAt": "2026-11-12T18:46:29.019Z",
-      "lastCheckedAt": "2026-12-31T00:52:37.994Z",
+      "lastCheckedAt": "2026-12-31T18:33:11.496Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -567,7 +567,7 @@
     },
     "aaron-he-zhu/aaron-marketing-skills": {
       "firstSeenAt": "2026-11-13T18:28:46.044Z",
-      "lastCheckedAt": "2026-12-31T00:52:37.993Z",
+      "lastCheckedAt": "2026-12-31T18:33:08.028Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -2028,36 +2028,36 @@
     },
     "aetheria-labs1/storefront-skills": {
       "firstSeenAt": "2026-11-18T02:04:59.980Z",
-      "lastCheckedAt": "2026-12-24T17:36:59.813Z",
+      "lastCheckedAt": "2026-12-31T18:33:08.902Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
       "stars": 8,
-      "pushedAt": "2026-12-24T12:58:06Z"
+      "pushedAt": "2026-12-25T12:11:13Z"
     },
     "agentskillexchange/skills": {
       "firstSeenAt": "2026-11-18T02:05:00.888Z",
-      "lastCheckedAt": "2026-12-24T17:37:00.904Z",
+      "lastCheckedAt": "2026-12-31T18:33:09.818Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 72,
-      "pushedAt": "2026-12-24T13:27:59Z"
+      "stars": 73,
+      "pushedAt": "2026-12-31T14:34:21Z"
     },
     "ahgraber/skills": {
       "firstSeenAt": "2026-11-18T02:05:02.090Z",
-      "lastCheckedAt": "2026-12-24T17:37:01.756Z",
+      "lastCheckedAt": "2026-12-31T18:33:10.680Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "CC0-1.0",
       "skillsPathOk": true,
       "stars": 6,
-      "pushedAt": "2026-12-23T22:24:12Z"
+      "pushedAt": "2026-12-28T02:09:23Z"
     },
     "chimeranext/flutter-boilerplate-monorepo-template": {
       "firstSeenAt": "2026-11-18T02:05:02.986Z",
@@ -2072,7 +2072,7 @@
     },
     "comeonoliver/skillshub": {
       "firstSeenAt": "2026-11-18T02:05:03.904Z",
-      "lastCheckedAt": "2026-12-24T17:37:04.326Z",
+      "lastCheckedAt": "2026-12-31T18:33:13.164Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -2611,7 +2611,7 @@
     },
     "ajtazer/heckit": {
       "firstSeenAt": "2026-12-02T15:56:19.182Z",
-      "lastCheckedAt": "2026-12-24T17:37:02.605Z",
+      "lastCheckedAt": "2026-12-31T18:33:11.496Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -2699,7 +2699,7 @@
     },
     "cockpit-dev/cockpit": {
       "firstSeenAt": "2026-12-02T15:56:26.070Z",
-      "lastCheckedAt": "2026-12-24T17:37:03.496Z",
+      "lastCheckedAt": "2026-12-31T18:33:12.339Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -2765,7 +2765,7 @@
     },
     "esscott1/job-search-assistant": {
       "firstSeenAt": "2026-12-02T15:56:31.173Z",
-      "lastCheckedAt": "2026-12-24T17:37:05.235Z",
+      "lastCheckedAt": "2026-12-31T18:33:13.945Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -2842,7 +2842,7 @@
     },
     "johnalbertini14-glitch/openclaw-skills": {
       "firstSeenAt": "2026-12-02T15:56:36.915Z",
-      "lastCheckedAt": "2026-12-24T17:37:06.075Z",
+      "lastCheckedAt": "2026-12-31T18:33:14.904Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
