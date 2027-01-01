@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T18:33:14.911Z",
+  "updatedAt": "2027-01-01T01:11:06.624Z",
   "note": "Cache de descoberta (repos/queries). Postgres/Redis = futuro se volume exigir.",
   "queries": {
     "code-skill-md-skills-path": {
@@ -32,7 +32,7 @@
   "repos": {
     "addyosmani/agent-skills": {
       "firstSeenAt": "2026-11-12T18:46:12.854Z",
-      "lastCheckedAt": "2026-12-31T18:33:08.028Z",
+      "lastCheckedAt": "2027-01-01T01:10:59.801Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -195,7 +195,7 @@
     },
     "anthropics/skills": {
       "firstSeenAt": "2026-11-12T18:46:29.019Z",
-      "lastCheckedAt": "2026-12-31T18:33:11.496Z",
+      "lastCheckedAt": "2027-01-01T01:10:59.801Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -567,7 +567,7 @@
     },
     "aaron-he-zhu/aaron-marketing-skills": {
       "firstSeenAt": "2026-11-13T18:28:46.044Z",
-      "lastCheckedAt": "2026-12-31T18:33:08.028Z",
+      "lastCheckedAt": "2027-01-01T01:10:59.801Z",
       "status": "allowlisted",
       "reason": "já na policy",
       "path": "skills",
@@ -2116,13 +2116,13 @@
     },
     "kairyou/agent-tools": {
       "firstSeenAt": "2026-11-18T02:05:07.524Z",
-      "lastCheckedAt": "2026-12-24T23:53:15.442Z",
+      "lastCheckedAt": "2027-01-01T01:11:00.943Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 186,
+      "stars": 188,
       "pushedAt": "2026-12-23T06:01:46Z"
     },
     "kali20gakki/msagent": {
@@ -2138,29 +2138,29 @@
     },
     "majiayu000/claude-skill-registry": {
       "firstSeenAt": "2026-11-18T02:05:09.127Z",
-      "lastCheckedAt": "2026-12-24T23:53:16.367Z",
+      "lastCheckedAt": "2027-01-01T01:11:01.906Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "MIT",
       "skillsPathOk": true,
-      "stars": 779,
-      "pushedAt": "2026-12-24T09:08:44Z"
+      "stars": 784,
+      "pushedAt": "2026-12-31T09:42:02Z"
     },
     "meltedinhex/analyst-ai-pack": {
       "firstSeenAt": "2026-11-18T02:05:09.996Z",
-      "lastCheckedAt": "2026-12-24T23:53:17.244Z",
+      "lastCheckedAt": "2027-01-01T01:11:02.866Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "skillsPathOk": true,
-      "stars": 26,
+      "stars": 27,
       "pushedAt": "2026-12-04T09:07:49Z"
     },
     "odinfree/storm-ecdsa-harness": {
       "firstSeenAt": "2026-11-18T02:05:10.952Z",
-      "lastCheckedAt": "2026-12-24T23:53:18.084Z",
+      "lastCheckedAt": "2027-01-01T01:11:03.804Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -3007,7 +3007,7 @@
     },
     "ouros-app/ouros-skills": {
       "firstSeenAt": "2026-12-02T15:56:49.895Z",
-      "lastCheckedAt": "2026-12-24T23:53:18.946Z",
+      "lastCheckedAt": "2027-01-01T01:11:04.737Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -3084,7 +3084,7 @@
     },
     "shivamchopra7/claude-skill-directory": {
       "firstSeenAt": "2026-12-02T15:56:55.852Z",
-      "lastCheckedAt": "2026-12-24T23:53:19.745Z",
+      "lastCheckedAt": "2027-01-01T01:11:05.654Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
@@ -3183,7 +3183,7 @@
     },
     "usmedishetty/antigravity-ecc": {
       "firstSeenAt": "2026-12-02T15:57:03.910Z",
-      "lastCheckedAt": "2026-12-24T23:53:20.574Z",
+      "lastCheckedAt": "2027-01-01T01:11:06.620Z",
       "status": "dynamic",
       "reason": "adicionado a dynamic-sources",
       "path": "skills",
