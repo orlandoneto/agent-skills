@@ -2,63 +2,63 @@
   "date": "2027-01-01",
   "newDynamic": [
     {
-      "id": "discovered-kairyou-agent-tools",
+      "id": "discovered-agricidaniel-claude-obsidian",
       "type": "github-repo-skills",
-      "repo": "kairyou/agent-tools",
+      "repo": "agricidaniel/claude-obsidian",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2027-01-01"
     },
     {
-      "id": "discovered-majiayu000-claude-skill-registry",
+      "id": "discovered-alibaba-open-code-review",
       "type": "github-repo-skills",
-      "repo": "majiayu000/claude-skill-registry",
-      "path": "skills",
-      "defaultLicense": "MIT",
-      "enabled": true,
-      "discoveredAt": "2027-01-01"
-    },
-    {
-      "id": "discovered-meltedinhex-analyst-ai-pack",
-      "type": "github-repo-skills",
-      "repo": "meltedinhex/analyst-ai-pack",
+      "repo": "alibaba/open-code-review",
       "path": "skills",
       "defaultLicense": "Apache-2.0",
       "enabled": true,
       "discoveredAt": "2027-01-01"
     },
     {
-      "id": "discovered-odinfree-storm-ecdsa-harness",
+      "id": "discovered-appllama-appllama-skills",
       "type": "github-repo-skills",
-      "repo": "odinfree/storm-ecdsa-harness",
+      "repo": "appllama/appllama-skills",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2027-01-01"
     },
     {
-      "id": "discovered-ouros-app-ouros-skills",
+      "id": "discovered-ayghri-i-have-adhd",
       "type": "github-repo-skills",
-      "repo": "ouros-app/ouros-skills",
+      "repo": "ayghri/i-have-adhd",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2027-01-01"
     },
     {
-      "id": "discovered-shivamchopra7-claude-skill-directory",
+      "id": "discovered-backnotprop-pstack",
       "type": "github-repo-skills",
-      "repo": "shivamchopra7/claude-skill-directory",
+      "repo": "backnotprop/pstack",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
       "discoveredAt": "2027-01-01"
     },
     {
-      "id": "discovered-usmedishetty-antigravity-ecc",
+      "id": "discovered-benmonopoli-open-recruit",
       "type": "github-repo-skills",
-      "repo": "usmedishetty/antigravity-ecc",
+      "repo": "benmonopoli/open-recruit",
+      "path": "skills",
+      "defaultLicense": "MIT",
+      "enabled": true,
+      "discoveredAt": "2027-01-01"
+    },
+    {
+      "id": "discovered-sdf-01-gloriousagentskills",
+      "type": "github-repo-skills",
+      "repo": "sdf-01/gloriousagentskills",
       "path": "skills",
       "defaultLicense": "MIT",
       "enabled": true,
@@ -67,46 +67,46 @@
   ],
   "inspected": [
     {
-      "repo": "kairyou/agent-tools",
+      "repo": "agricidaniel/claude-obsidian",
       "skillsPathOk": true,
       "license": "MIT",
-      "stars": 188
+      "stars": 17436
     },
     {
-      "repo": "majiayu000/claude-skill-registry",
-      "skillsPathOk": true,
-      "license": "MIT",
-      "stars": 784
-    },
-    {
-      "repo": "meltedinhex/analyst-ai-pack",
+      "repo": "alibaba/open-code-review",
       "skillsPathOk": true,
       "license": "Apache-2.0",
-      "stars": 27
+      "stars": 62472
     },
     {
-      "repo": "odinfree/storm-ecdsa-harness",
+      "repo": "appllama/appllama-skills",
       "skillsPathOk": true,
       "license": "MIT",
-      "stars": 4
+      "stars": 6562
     },
     {
-      "repo": "ouros-app/ouros-skills",
+      "repo": "ayghri/i-have-adhd",
       "skillsPathOk": true,
       "license": "MIT",
-      "stars": 0
+      "stars": 68399
     },
     {
-      "repo": "shivamchopra7/claude-skill-directory",
+      "repo": "backnotprop/pstack",
       "skillsPathOk": true,
       "license": "MIT",
-      "stars": 0
+      "stars": 10613
     },
     {
-      "repo": "usmedishetty/antigravity-ecc",
+      "repo": "benmonopoli/open-recruit",
       "skillsPathOk": true,
       "license": "MIT",
-      "stars": 0
+      "stars": 7
+    },
+    {
+      "repo": "sdf-01/gloriousagentskills",
+      "skillsPathOk": true,
+      "license": "MIT",
+      "stars": 8
     }
   ],
   "skipped": [
@@ -299,10 +299,6 @@
       "reason": "recheck em 7d"
     },
     {
-      "repo": "agricidaniel/claude-obsidian",
-      "reason": "recheck em 7d"
-    },
-    {
       "repo": "ahacker-1/cre-agent-skills",
       "reason": "recheck em 7d"
     },
@@ -471,10 +467,6 @@
       "reason": "recheck em 7d"
     },
     {
-      "repo": "alibaba/open-code-review",
-      "reason": "recheck em 7d"
-    },
-    {
       "repo": "alibaba/skill-up",
       "reason": "recheck em 7d"
     },
@@ -575,10 +567,6 @@
       "reason": "status=rejected"
     },
     {
-      "repo": "appllama/appllama-skills",
-      "reason": "recheck em 7d"
-    },
-    {
       "repo": "ar9av/obsidian-wiki",
       "reason": "recheck em 7d"
     },
@@ -659,15 +647,7 @@
       "reason": "status=rejected"
     },
     {
-      "repo": "ayghri/i-have-adhd",
-      "reason": "recheck em 7d"
-    },
-    {
       "repo": "b1rdmania/hinge-profile-optimizer",
-      "reason": "recheck em 7d"
-    },
-    {
-      "repo": "backnotprop/pstack",
       "reason": "recheck em 7d"
     },
     {
@@ -685,10 +665,6 @@
     {
       "repo": "benchflow-ai/skillsbench-trajectories",
       "reason": "status=rejected"
-    },
-    {
-      "repo": "benmonopoli/open-recruit",
-      "reason": "recheck em 7d"
     },
     {
       "repo": "bg-szy/top-skills",
@@ -1063,6 +1039,10 @@
       "reason": "status=rejected"
     },
     {
+      "repo": "kairyou/agent-tools",
+      "reason": "recheck em 7d"
+    },
+    {
       "repo": "kali20gakki/msagent",
       "reason": "status=rejected"
     },
@@ -1099,6 +1079,10 @@
       "reason": "status=rejected"
     },
     {
+      "repo": "majiayu000/claude-skill-registry",
+      "reason": "recheck em 7d"
+    },
+    {
       "repo": "majiayu000/claude-skill-registry-data",
       "reason": "status=rejected"
     },
@@ -1113,6 +1097,10 @@
     {
       "repo": "meirborowski/lodestone",
       "reason": "status=rejected"
+    },
+    {
+      "repo": "meltedinhex/analyst-ai-pack",
+      "reason": "recheck em 7d"
     },
     {
       "repo": "micsapp/micstec-skills",
@@ -1183,6 +1171,10 @@
       "reason": "status=rejected"
     },
     {
+      "repo": "odinfree/storm-ecdsa-harness",
+      "reason": "recheck em 7d"
+    },
+    {
       "repo": "omega-bred/bluebubbles-chatgpt-agent",
       "reason": "status=rejected"
     },
@@ -1193,6 +1185,10 @@
     {
       "repo": "ostikwhy-blip/claude-code-handoff-skill",
       "reason": "status=rejected"
+    },
+    {
+      "repo": "ouros-app/ouros-skills",
+      "reason": "recheck em 7d"
     },
     {
       "repo": "pearyj/sillytavern-cards-skill",
@@ -1247,10 +1243,6 @@
       "reason": "status=rejected"
     },
     {
-      "repo": "sdf-01/gloriousagentskills",
-      "reason": "recheck em 7d"
-    },
-    {
       "repo": "seedds/epub_player",
       "reason": "status=rejected"
     },
@@ -1261,6 +1253,10 @@
     {
       "repo": "sharepoint/sharepoint-html",
       "reason": "status=rejected"
+    },
+    {
+      "repo": "shivamchopra7/claude-skill-directory",
+      "reason": "recheck em 7d"
     },
     {
       "repo": "smarter-dev/smarter-dev",
@@ -1325,6 +1321,10 @@
     {
       "repo": "uiuc-kang-lab/rlvr_generalization_bounds",
       "reason": "status=rejected"
+    },
+    {
+      "repo": "usmedishetty/antigravity-ecc",
+      "reason": "recheck em 7d"
     },
     {
       "repo": "vinceglakas/receipt-pattern",
